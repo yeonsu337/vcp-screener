@@ -2,8 +2,10 @@ name: Daily VCP Screen
 
 on:
   schedule:
-    # Runs at 23:00 UTC Mon-Fri (= ~19:00 EST, after US market close)
-    - cron: "0 23 * * 1-5"
+    # Runs at 22:17 UTC Mon-Fri (= 07:17 KST Tue-Sat, after US market close).
+    # Kept off the top of the hour on purpose: GitHub delays/drops schedule
+    # events at :00 under high load (observed ~5h delay with "0 23").
+    - cron: "17 22 * * 1-5"
   workflow_dispatch: {}  # manual trigger
 
 # Serialize all runs of this workflow so the commit step never races against
