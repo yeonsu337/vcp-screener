@@ -1,0 +1,266 @@
+{
+  "ticker": "BLMN",
+  "company": "Bloomin' Brands, Inc.",
+  "market": "US",
+  "sector": "Consumer Cyclical",
+  "industry": "Restaurants",
+  "generated_at": "2026-12-01T04:46:02.361101+00:00",
+  "primary_passed": 12,
+  "primary_total": 13,
+  "llm_status": "ok",
+  "yf_metadata": {
+    "market_cap": 1000730432,
+    "shares_outstanding": 85752395,
+    "employees": 64000,
+    "country": "United States",
+    "website": "https://www.bloominbrands.com",
+    "beta": 1.271
+  },
+  "category_a_business": {
+    "overview": "Bloomin' Brands는 미국 및 해외에서 캐주얼, 폴리시드 캐주얼, 파인 다이닝 레스토랑을 운영하는 세계 최대 캐주얼 다이닝 기업 중 하나입니다.",
+    "milestones": [
+      "1988: Bloomin' Brands 설립 (Outback Steakhouse 런칭)",
+      "1991: Carrabba's Italian Grill 인수",
+      "2000: Bonefish Grill 런칭",
+      "2001: Fleming's Prime Steakhouse & Wine Bar 인수",
+      "2024: 브라질 사업부 지분 매각 (프랜차이즈 전환)"
+    ],
+    "business_model": "자사 소유 및 프랜차이즈 레스토랑 운영을 통해 고객에게 식사 경험을 제공하고 수익을 창출합니다.",
+    "revenue_streams": [
+      "미국 내 직영 레스토랑 매출",
+      "해외 프랜차이즈 로열티 및 수수료",
+      "미국 내 프랜차이즈 로열티 및 수수료"
+    ],
+    "value_chain_position": "Downstream: 최종 소비자에게 직접 식사 서비스를 제공하는 레스토랑 운영에 집중합니다.",
+    "products": [
+      "Outback Steakhouse (스테이크, 캐주얼 다이닝)",
+      "Carrabba's Italian Grill (이탈리안 요리, 캐주얼 다이닝)",
+      "Bonefish Grill (해산물, 폴리시드 캐주얼 다이닝)",
+      "Fleming's Prime Steakhouse & Wine Bar (프라임 스테이크, 파인 다이닝)"
+    ],
+    "channels": [
+      "B2C (직영 레스토랑)",
+      "프랜차이즈 (해외 및 미국 내)"
+    ],
+    "key_customers": "고객 집중도는 낮음 (다수의 일반 소비자가 고객)"
+  },
+  "category_b_financials": {
+    "roe": 0.2,
+    "roa": 0.03,
+    "profit_margin": 0.02,
+    "operating_margin": 0.04,
+    "gross_margin": 0.14,
+    "revenue_growth_ttm": 0.02,
+    "earnings_growth_ttm": null,
+    "dividend_yield": 0.0,
+    "payout_ratio": 0.0,
+    "annual_revenue": [
+      3955996000.0,
+      3950475000.0,
+      4168160000.0,
+      4009250000.0,
+      null
+    ],
+    "annual_operating_income": [
+      110488000.0,
+      204099000.0,
+      316343000.0,
+      312046000.0,
+      null
+    ],
+    "annual_eps": [
+      0.1,
+      -1.49,
+      2.56,
+      1.03,
+      null
+    ],
+    "annual_free_cf": [
+      96770000.0,
+      7395000.0,
+      250192000.0,
+      198131000.0,
+      null
+    ],
+    "annual_total_debt": [
+      2010073000.0,
+      2274722000.0,
+      2031796000.0,
+      2160624000.0,
+      null
+    ],
+    "annual_equity": [
+      333602000.0,
+      135510000.0,
+      409122000.0,
+      271369000.0,
+      null
+    ],
+    "annual_periods": [
+      "2025-12-31",
+      "2024-12-31",
+      "2023-12-31",
+      "2022-12-31",
+      "2021-12-31"
+    ],
+    "quarterly_eps": [
+      -0.03,
+      0.36,
+      0.65,
+      -0.16,
+      -0.54,
+      null
+    ],
+    "quarterly_revenue": [
+      944345000.0,
+      1015809000.0,
+      1059673000.0,
+      975223000.0,
+      928813000.0,
+      null
+    ],
+    "quarterly_periods": [
+      "2026-09-30",
+      "2026-06-30",
+      "2026-03-31",
+      "2025-12-31",
+      "2025-09-30",
+      "2025-06-30"
+    ],
+    "sales_yoy_pct": 1.7,
+    "ni_cagr_3y_pct": -56.76,
+    "roe_pct": 19.9
+  },
+  "category_c_market": {
+    "tam_estimate_usd_b": "약 3,000억 달러 (글로벌 캐주얼 다이닝 시장 규모 추정치, 2023년 기준)",
+    "tam_cagr_pct": "3~5% (글로벌 캐주얼 다이닝 시장의 안정적인 성장세 및 소비자 외식 수요 증가에 기반)",
+    "growth_drivers": [
+      "소비자 외식 지출 증가 및 편의성 추구 경향 심화",
+      "프랜차이즈 모델 확장을 통한 글로벌 시장 침투 및 브랜드 인지도 강화",
+      "다양한 가격대와 포맷의 레스토랑 포트폴리오를 통한 광범위한 고객층 확보",
+      "메뉴 혁신 및 고객 경험 개선을 통한 경쟁 우위 확보 노력",
+      "디지털 기술 도입(온라인 주문, 배달 등)을 통한 접근성 및 효율성 증대"
+    ],
+    "market_share_pct": "1% 미만 (글로벌 캐주얼 다이닝 시장은 매우 파편화되어 있으며, BLMN은 특정 세그먼트에서 강점을 가짐)",
+    "competitors": [
+      {
+        "name": "Darden Restaurants (Olive Garden, LongHorn Steakhouse 등)",
+        "differentiation": "다양한 캐주얼 다이닝 브랜드를 보유한 대형 경쟁사로, 규모의 경제와 강력한 브랜드 인지도를 바탕으로 시장을 선도"
+      },
+      {
+        "name": "Texas Roadhouse",
+        "differentiation": "아웃백 스테이크하우스와 유사한 캐주얼 스테이크하우스 컨셉으로, 가성비와 활기찬 분위기를 강조하며 강력한 고객 충성도를 구축"
+      },
+      {
+        "name": "Brinker International (Chili's, Maggiano's Little Italy)",
+        "differentiation": "다양한 캐주얼 다이닝 옵션을 제공하며, 특히 밀레니얼 세대를 겨냥한 마케팅과 디지털 전략에 강점"
+      },
+      {
+        "name": "The Cheesecake Factory",
+        "differentiation": "방대한 메뉴와 독특한 분위기로 차별화되며, 높은 객단가와 강력한 브랜드 충성도를 보유"
+      }
+    ],
+    "porter_five_forces": {
+      "new_entrants": "medium (레스토랑 산업은 진입 장벽이 상대적으로 낮으나, BLMN과 같은 대형 체인은 브랜드 인지도, 규모의 경제, 유통망 측면에서 신규 진입자에게 상당한 도전이 됨)",
+      "substitutes": "high (가정식, 패스트푸드, HMR(가정간편식) 등 다양한 대체재가 존재하며, 소비자들은 가격, 편의성, 건강 등을 고려하여 쉽게 대체재를 선택할 수 있음)",
+      "buyer_power": "high (소비자들은 다양한 외식 옵션을 선택할 수 있으며, 가격 민감도가 높아 구매자 교섭력이 높음)",
+      "supplier_power": "medium (식자재 공급업체는 다수 존재하나, 특정 고품질 식자재나 독점 공급업체의 경우 교섭력이 높아질 수 있음)",
+      "rivalry": "high (캐주얼 다이닝 시장은 경쟁이 매우 치열하며, 유사한 컨셉의 레스토랑이 많아 가격, 프로모션, 메뉴 혁신 등을 통한 경쟁이 상시적으로 발생함)"
+    },
+    "competitive_advantages": [
+      "Outback Steakhouse, Carrabba’s Italian Grill 등 강력한 브랜드 인지도를 가진 다수의 레스토랑 포트폴리오 보유",
+      "캐주얼 다이닝부터 파인 다이닝까지 다양한 가격대와 포맷을 제공하여 광범위한 고객층을 공략",
+      "글로벌 프랜차이즈 네트워크를 통한 해외 시장 확장 및 브랜드 확산",
+      "규모의 경제를 통한 효율적인 운영 및 구매력 확보",
+      "오랜 업력과 운영 노하우를 바탕으로 한 안정적인 사업 기반"
+    ],
+    "competitive_weaknesses": [
+      "캐주얼 다이닝 시장의 높은 경쟁 강도와 소비자 선호도 변화에 대한 민감성",
+      "최근 실적 부진 (2025년 미국 동일 매장 매출 성장률 둔화, 영업 이익 감소) 및 턴어라운드 전략의 성공 여부 불확실성",
+      "인플레이션 압력으로 인한 식자재 및 인건비 상승이 수익성에 미치는 부정적 영향",
+      "브랜드 노후화 및 젊은 세대 고객 유치에 대한 지속적인 도전",
+      "글로벌 시장에서의 현지화 전략 및 경쟁 심화"
+    ]
+  },
+  "category_d_thesis": {
+    "rs_rating": 78,
+    "score": 58.6,
+    "vcp_quality": 0.0,
+    "stage": 2,
+    "stage_name": "Advancing",
+    "peg_ratio": 1.14,
+    "trailing_pe": 13.729411,
+    "forward_pe": 10.592625,
+    "ev_to_ebitda": 8.742,
+    "price_to_sales": 0.2504926,
+    "stop_loss_pct": -7.0,
+    "outperform_1y_vs_nasdaq": 58.0,
+    "outperform_6m_vs_nasdaq": 52.99,
+    "outperform_1m_vs_nasdaq": 15.68,
+    "lynch_category": "Slow Grower",
+    "moat_type": "Intangible Assets",
+    "moat_evidence": [
+      "Bloomin' Brands는 아웃백 스테이크하우스, 카라바스 이탈리안 그릴, 본피쉬 그릴, 플레밍스 프라임 스테이크하우스 & 와인 바 등 강력하고 차별화된 레스토랑 브랜드를 보유하고 있습니다. 이들 브랜드는 캐주얼부터 파인 다이닝까지 다양한 가격대와 형식으로 고객에게 폭넓은 선택지를 제공하며, 각 브랜드는 고유한 고객층과 인지도를 구축하고 있습니다.",
+      "특히 아웃백 스테이크하우스의 시그니처 메뉴인 '블루밍 어니언'과 같은 독점적인 메뉴는 고객들에게 강력한 브랜드 연상 효과를 주며, 이는 모방하기 어려운 무형 자산으로 작용합니다.",
+      "회사는 전 세계적으로 967개의 직영점과 493개의 프랜차이즈 레스토랑을 운영하며 광범위한 시장 침투력을 보여줍니다. 이러한 규모의 경제와 잘 구축된 프랜차이즈 네트워크는 신규 진입자가 쉽게 따라올 수 없는 경쟁 우위를 제공합니다."
+    ],
+    "moat_durability_years": "5~10년",
+    "new_trigger": "2025년 11월, 아웃백 스테이크하우스를 중심으로 한 장기적이고 수익성 있는 성장을 위한 포괄적인 턴어라운드 전략 발표.",
+    "bull_case": "턴어라운드 전략 성공으로 아웃백 매출 및 수익성 개선, 신규 고객 유입 증가, 전반적인 브랜드 가치 상승.",
+    "base_case": "턴어라운드 전략이 점진적으로 효과를 발휘하며 매출 성장은 소폭 개선되고, 수익성은 안정화될 것으로 예상됩니다. 그러나 경쟁 심화와 소비자 지출 둔화 가능성으로 인해 큰 폭의 성장은 제한적일 수 있습니다.",
+    "bear_case": "턴어라운드 전략이 기대에 미치지 못하고, 인플레이션 압력 및 소비자 지출 감소로 인해 매출이 역성장하며, 수익성이 더욱 악화될 수 있습니다. 이는 주가 하락으로 이어질 것입니다.",
+    "key_metrics_to_watch": [
+      "미국 동일 매장 매출 성장률 (특히 아웃백 스테이크하우스)",
+      "레스토랑 수준 영업 마진 (Restaurant-level operating margins)",
+      "신규 고객 유입 및 재방문율"
+    ]
+  },
+  "category_e_risks": {
+    "top_risks": [
+      {
+        "category": "거버넌스",
+        "description": "사이버보안 및 데이터 프라이버시 리스크 관리에 대한 감사가 이사회 감사위원회에 의해 이루어지지만, 외부 기관이 아닌 내부 팀에 전적으로 의존하고 있어 잠재적인 편향이나 감독 부족의 위험이 있습니다.",
+        "severity": "medium"
+      },
+      {
+        "category": "공급망",
+        "description": "대부분의 레스토랑 부동산을 제3자로부터 임차하고 있어 임대료 상승, 계약 갱신 실패 또는 임대인과의 분쟁 발생 시 운영 비용 증가 및 사업 연속성에 부정적인 영향을 미칠 수 있습니다.",
+        "severity": "medium"
+      },
+      {
+        "category": "재무",
+        "description": "2025년 10월 배당금 지급을 중단했으며, 향후 배당금 지급 여부가 재무 약정 준수, 수익성, 자본 지출 요구사항 등 여러 불확실한 요인에 달려 있어 투자자 신뢰도에 영향을 줄 수 있습니다.",
+        "severity": "high"
+      },
+      {
+        "category": "거시",
+        "description": "지난 5년간 주가 성과가 S&P 500 및 S&P 500 소비자 재량 지수에 비해 현저히 저조하여 시장 전반의 성장세에 발맞추지 못하고 있으며, 이는 투자자들의 우려를 증폭시킬 수 있습니다.",
+        "severity": "high"
+      },
+      {
+        "category": "경쟁",
+        "description": "레스토랑 산업은 경쟁이 치열하며, BLMN의 주가 부진은 경쟁사 대비 매력도가 떨어짐을 시사하여 시장 점유율 유지 및 성장에 어려움을 겪을 수 있습니다.",
+        "severity": "medium"
+      },
+      {
+        "category": "재무",
+        "description": "주식 보상 계획에 따라 발행될 수 있는 상당한 수의 주식(8,824천 주)이 잠재적으로 주식 희석을 초래하여 기존 주주 가치를 하락시킬 수 있습니다.",
+        "severity": "low"
+      }
+    ],
+    "inversion_scenarios": [
+      "사이버 공격으로 인해 대규모 고객 데이터 유출이 발생하고, 이로 인해 브랜드 신뢰도가 심각하게 손상되어 매출이 급감하고 소송 비용이 막대하게 발생하여 파산에 이르게 됩니다.",
+      "경기 침체 장기화로 소비자 지출이 급감하고, 임대료 상승 및 인건비 압박이 가중되어 수익성이 지속적으로 악화되고 부채 상환 능력을 상실하여 사업을 유지할 수 없게 됩니다.",
+      "핵심 브랜드의 경쟁력이 상실되고, 새로운 트렌드에 적응하지 못하여 시장 점유율이 급락하며, 이로 인해 투자자들의 자금 회수가 가속화되어 유동성 위기에 직면하게 됩니다."
+    ],
+    "exit_signals": [
+      "분기별 매출 및 순이익이 4분기 연속 시장 기대치를 하회하고, 경영진이 명확한 턴어라운드 전략을 제시하지 못합니다.",
+      "주요 신용 평가 기관이 BLMN의 신용 등급을 하향 조정하고, 이로 인해 자금 조달 비용이 급격히 상승하거나 차입금 상환에 어려움을 겪는다는 소식이 발표됩니다.",
+      "주요 임원(CEO, CFO 등)의 갑작스러운 사임 또는 이사회 구성원의 대규모 교체가 발생하고, 이에 대한 명확하고 긍정적인 설명이 제공되지 않습니다."
+    ]
+  },
+  "wikipedia_summary": "Bloomin' Brands, Inc. is a restaurant holding company that owns several American casual dining restaurant chains. The company was established in 1988 in Tampa, Florida, where it is headquartered.",
+  "translated_at": {
+    "GoogleWebTranslator": "2026-12-01T04:46:25.006158+00:00"
+  }
+}

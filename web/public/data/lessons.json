@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T04:35:24.677549+00:00",
+  "generated_at": "2026-12-01T04:46:02.608004+00:00",
   "schema_version": 1,
   "thresholds": {
     "winner_big_pct": 50.0,
@@ -16,11 +16,11 @@
     "losers": 3
   },
   "performance": {
-    "win_rate_pct": 57.4,
+    "win_rate_pct": 59.6,
     "profit_factor": 3.18,
-    "expectancy": 6.38,
-    "avg_winner_pct": 16.19,
-    "avg_loser_pct": -6.86,
+    "expectancy": 6.37,
+    "avg_winner_pct": 15.59,
+    "avg_loser_pct": -7.22,
     "best": {
       "ticker": "VLO",
       "return_pct": 91.6
@@ -29,8 +29,8 @@
       "ticker": "ERAS",
       "return_pct": -40.4
     },
-    "avg_holding_winner_days": 58.0,
-    "avg_holding_loser_days": 39.1
+    "avg_holding_winner_days": 63.6,
+    "avg_holding_loser_days": 30.1
   },
   "exit_breakdown": {
     "EX0_unknown": 8,
@@ -42,15 +42,15 @@
   "rule_analysis": {
     "primary_pass_buckets": [
       {
-        "primary_passed": 9,
+        "primary_passed": 10,
         "trades": 1,
-        "avg_return_pct": -0.82,
-        "win_rate_pct": 0.0
+        "avg_return_pct": 2.3,
+        "win_rate_pct": 100.0
       },
       {
         "primary_passed": 12,
         "trades": 2,
-        "avg_return_pct": 23.97,
+        "avg_return_pct": 22.21,
         "win_rate_pct": 50.0
       }
     ],
@@ -63,30 +63,30 @@
     {
       "sector": "Unknown",
       "trades": 45,
-      "win_rate_pct": 57.8,
-      "avg_return_pct": 5.6,
+      "win_rate_pct": 60.0,
+      "avg_return_pct": 5.67,
       "best_return_pct": 91.6
     },
     {
       "sector": "Healthcare",
       "trades": 1,
       "win_rate_pct": 100.0,
-      "avg_return_pct": 47.93,
-      "best_return_pct": 47.9
+      "avg_return_pct": 45.09,
+      "best_return_pct": 45.1
     },
     {
       "sector": "Consumer Cyclical",
       "trades": 1,
       "win_rate_pct": 0.0,
-      "avg_return_pct": 0.0,
-      "best_return_pct": 0.0
+      "avg_return_pct": -0.67,
+      "best_return_pct": -0.7
     }
   ],
   "market_breakdown": {
     "US": {
       "trades": 38,
       "win_rate_pct": 52.6,
-      "avg_return_pct": 3.66
+      "avg_return_pct": 3.57
     },
     "KR": {
       "trades": 6,
@@ -95,40 +95,40 @@
     },
     "HK": {
       "trades": 3,
-      "win_rate_pct": 33.3,
-      "avg_return_pct": -1.66
+      "win_rate_pct": 66.7,
+      "avg_return_pct": -0.62
     }
   },
   "rs_distribution": {
     "winner_avg_rs": 83.9,
-    "loser_avg_rs": 82.8,
-    "winner_n": 27,
-    "loser_n": 20
+    "loser_avg_rs": 82.6,
+    "winner_n": 28,
+    "loser_n": 19
   },
   "time_curve": [
     {
       "day": 1,
-      "trades": 46,
-      "avg_return_pct": 6.52,
-      "winners_pct": 58.7
+      "trades": 47,
+      "avg_return_pct": 6.37,
+      "winners_pct": 59.6
     },
     {
       "day": 5,
       "trades": 46,
-      "avg_return_pct": 6.52,
-      "winners_pct": 58.7
+      "avg_return_pct": 6.53,
+      "winners_pct": 60.9
     },
     {
       "day": 21,
       "trades": 35,
-      "avg_return_pct": 10.01,
-      "winners_pct": 71.4
+      "avg_return_pct": 10.02,
+      "winners_pct": 74.3
     },
     {
       "day": 63,
       "trades": 9,
-      "avg_return_pct": 26.22,
-      "winners_pct": 66.7
+      "avg_return_pct": 26.25,
+      "winners_pct": 77.8
     }
   ],
   "llm_insights": {

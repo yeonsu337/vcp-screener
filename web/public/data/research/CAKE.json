@@ -4,12 +4,12 @@
   "market": "US",
   "sector": "Consumer Cyclical",
   "industry": "Restaurants",
-  "generated_at": "2026-11-14T02:57:12.507613+00:00",
+  "generated_at": "2026-12-01T04:45:05.628282+00:00",
   "primary_passed": 13,
   "primary_total": 13,
   "llm_status": "ok",
   "yf_metadata": {
-    "market_cap": 5439724032,
+    "market_cap": 5563864064,
     "shares_outstanding": 49855413,
     "employees": 48000,
     "country": "United States",
@@ -17,36 +17,39 @@
     "beta": 1.126
   },
   "category_a_business": {
-    "overview": "미국 기반의 레스토랑 체인 및 치즈케이크 유통업체로, 다양한 브랜드의 풀서비스 레스토랑을 운영합니다.",
+    "overview": "미국 및 캐나다에서 레스토랑을 운영하고 라이선스를 제공하며, 치즈케이크 등 베이커리 제품을 생산하는 기업입니다.",
     "milestones": [
       "1972: 오스카와 에블린 오버튼이 로스앤젤레스에 작은 베이커리 설립",
-      "1978: 데이비드 오버튼이 첫 번째 치즈케이크 팩토리 레스토랑 개점",
-      "1992: The Cheesecake Factory Incorporated로 델라웨어에 법인 설립",
-      "2026: The Cheesecake Factory 216개, North Italia 48개, Flower Child 43개 등 총 368개 레스토랑 운영 (예상)"
+      "1978: 데이비드 오버튼이 비벌리힐스에 첫 '더 치즈케이크 팩토리' 레스토랑 개점",
+      "1992: 더 치즈케이크 팩토리 법인 설립 (델라웨어)",
+      "2026: 216개 '더 치즈케이크 팩토리' 레스토랑 운영 (미국 및 캐나다)",
+      "2026: '노스 이탈리아', '플라워 차일드' 등 다양한 브랜드 레스토랑 운영",
+      "2026: 국제적으로 35개 '더 치즈케이크 팩토리' 레스토랑 라이선스 운영"
     ],
-    "business_model": "레스토랑 운영 및 라이선스, 베이커리 제품 생산 및 판매를 통해 수익 창출",
+    "business_model": "레스토랑 운영, 베이커리 제품 생산 및 판매, 국제 라이선스 사업을 통해 수익을 창출합니다.",
     "revenue_streams": [
       "레스토랑 식사 및 음료 판매",
-      "레스토랑 테이크아웃 및 배달 판매",
-      "치즈케이크 및 기타 베이커리 제품 판매 (레스토랑, 라이선스, 제3자)",
-      "국제 라이선스 계약 로열티"
+      "테이크아웃 및 배달 서비스",
+      "베이커리 제품 (치즈케이크 등) 판매",
+      "국제 라이선스 수수료",
+      "제3자 베이커리 고객 및 유통업체 판매"
     ],
-    "value_chain_position": "Downstream + 레스토랑 운영 및 베이커리 제품 유통을 통해 최종 소비자에게 직접 서비스를 제공합니다.",
+    "value_chain_position": "Downstream + 레스토랑 운영 및 베이커리 제품 생산을 통해 최종 소비자에게 직접 서비스를 제공합니다.",
     "products": [
-      "The Cheesecake Factory 레스토랑 (풀서비스)",
-      "North Italia 레스토랑 (풀서비스)",
-      "Flower Child 레스토랑 (풀서비스)",
-      "Fox Restaurant Concepts 기타 브랜드 레스토랑",
+      "더 치즈케이크 팩토리 레스토랑 (다양한 메뉴)",
+      "노스 이탈리아 레스토랑",
+      "플라워 차일드 레스토랑",
+      "폭스 레스토랑 컨셉트 (기타 브랜드)",
       "치즈케이크 및 기타 베이커리 제품",
-      "주류 및 비주류 음료"
+      "주류 (레스토랑 내)"
     ],
     "channels": [
-      "B2C (자사 레스토랑 직접 운영)",
-      "B2B (국제 라이선스 계약)",
-      "B2B (제3자 베이커리 고객, 푸드서비스 운영자, 소매업체, 유통업체)",
-      "D2C (온라인 주문 및 테이크아웃)"
+      "B2C (자사 레스토랑)",
+      "B2C (온라인 주문 및 배달)",
+      "B2B (국제 라이선스)",
+      "B2B (제3자 베이커리 고객, 외부 푸드서비스, 소매업체, 유통업체)"
     ],
-    "key_customers": "고객 집중도 낮음. 다양한 연령대의 일반 소비자를 대상으로 하며, 여러 브랜드와 채널을 통해 분산된 고객 기반을 가집니다."
+    "key_customers": "고객 집중도 낮음. 다양한 연령대의 일반 소비자와 국제 라이선스 파트너, 기업 고객으로 구성."
   },
   "category_b_financials": {
     "roe": 0.42,
@@ -56,7 +59,7 @@
     "gross_margin": 0.41,
     "revenue_growth_ttm": 0.14,
     "earnings_growth_ttm": 0.8,
-    "dividend_yield": 1.13,
+    "dividend_yield": 1.08,
     "payout_ratio": 0.28,
     "annual_revenue": [
       3751806000.0,
@@ -112,24 +115,21 @@
       1.41,
       1.02,
       0.6,
-      0.66,
-      null
+      0.66
     ],
     "quarterly_revenue": [
       1033440000.0,
-      null,
+      1029633000.0,
       978833000.0,
       961558000.0,
-      907226000.0,
-      955825000.0
+      907226000.0
     ],
     "quarterly_periods": [
       "2026-09-30",
       "2026-06-30",
       "2026-03-31",
       "2025-12-31",
-      "2025-09-30",
-      "2025-06-30"
+      "2025-09-30"
     ],
     "eps_qoq_yoy_pct": 92.2,
     "sales_yoy_pct": 13.9,
@@ -137,140 +137,140 @@
     "roe_pct": 41.63
   },
   "category_c_market": {
-    "tam_estimate_usd_b": "약 4,000억 달러 (2023년 미국 외식 시장 규모 추정치 기반, Statista)",
-    "tam_cagr_pct": "3~5% (향후 3~5년간 외식 산업의 완만한 성장 및 인플레이션 효과 반영)",
+    "tam_estimate_usd_b": "약 4,000억 달러 (2023년 미국 레스토랑 산업 매출 기준, Statista)",
+    "tam_cagr_pct": "3~5% (향후 3~5년간 미국 외식 산업의 안정적인 성장과 인플레이션 반영)",
     "growth_drivers": [
-      "다양한 브랜드 포트폴리오를 통한 고객층 확대 및 시장 침투력 강화",
-      "경험 지향적 다이닝 트렌드에 부합하는 독특한 콘셉트 및 서비스 제공",
-      "베이커리 사업 확장을 통한 추가 수익원 확보 및 브랜드 시너지 창출",
-      "국제 라이선스 확대를 통한 해외 시장 성장 잠재력 활용",
-      "메뉴 혁신 및 고객 경험 개선을 통한 재방문율 증대"
+      "다양한 브랜드 포트폴리오를 통한 시장 침투 및 고객층 확대 (The Cheesecake Factory, North Italia, Flower Child 등)",
+      "기존 매장의 매출 증대 및 신규 매장 확장 (특히 North Italia, Flower Child 등 성장 브랜드)",
+      "베이커리 사업부의 국제 라이선스 및 제3자 고객 확대를 통한 수익원 다각화",
+      "경험 중심의 다이닝 트렌드에 부합하는 고품질 서비스 및 메뉴 제공"
     ],
-    "market_share_pct": "1% 미만 (미국 전체 외식 시장 규모 대비)",
+    "market_share_pct": "0.1% 미만 (미국 레스토랑 산업의 파편화된 특성 고려 시)",
     "competitors": [
       {
         "name": "Darden Restaurants (Olive Garden, LongHorn Steakhouse 등)",
-        "differentiation": "다수의 캐주얼 다이닝 브랜드를 보유한 대형 경쟁사로, 규모의 경제 및 다양한 고객층 공략"
+        "differentiation": "다양한 캐주얼 다이닝 브랜드 포트폴리오, 규모의 경제를 통한 비용 효율성"
       },
       {
         "name": "Brinker International (Chili's, Maggiano's Little Italy)",
-        "differentiation": "유사한 캐주얼 다이닝 세그먼트에서 경쟁하며, 가격 경쟁력 및 접근성 강조"
+        "differentiation": "다양한 가격대의 캐주얼 다이닝 옵션 제공, 충성도 높은 고객 기반"
       },
       {
         "name": "Texas Roadhouse",
-        "differentiation": "스테이크 중심의 캐주얼 다이닝으로, 특정 메뉴에 대한 전문성과 가성비 강조"
+        "differentiation": "스테이크 중심의 메뉴, 활기찬 분위기, 가성비 좋은 식사 제공"
       },
       {
         "name": "Bloomin' Brands (Outback Steakhouse, Carrabba's Italian Grill)",
-        "differentiation": "다양한 캐주얼 다이닝 브랜드를 통해 시장 점유율 확보 및 고객 선택권 제공"
+        "differentiation": "스테이크 및 이탈리안 요리 전문, 특정 테마에 집중된 브랜드 전략"
       },
       {
         "name": "지역 독립 레스토랑 및 소규모 체인",
-        "differentiation": "지역 특색을 살린 메뉴, 독특한 분위기, 개인화된 서비스로 특정 고객층 공략"
+        "differentiation": "지역 특색을 살린 메뉴, 독특한 분위기, 유연한 운영"
       }
     ],
     "porter_five_forces": {
-      "new_entrants": "medium (외식 산업은 진입 장벽이 비교적 낮으나, 브랜드 인지도, 규모의 경제, 자본력 측면에서 신규 진입자가 CAKE와 같은 대형 체인과 경쟁하기 어려움)",
-      "substitutes": "high (가정식, 배달 음식, 간편식 등 다양한 대체재가 존재하며, 소비자들은 외식 외에도 식사를 해결할 수 있는 많은 선택지를 가짐)",
-      "buyer_power": "high (소비자들은 다양한 외식 옵션을 가지고 있으며, 가격, 메뉴, 서비스 품질에 민감하게 반응하여 구매 결정에 큰 영향력을 행사함)",
-      "supplier_power": "medium (식자재 및 인력 공급업체는 다수 존재하지만, 특정 고품질 식자재나 숙련된 인력에 대한 의존도가 높아질 경우 공급업체의 협상력이 증가할 수 있음)",
-      "rivalry": "high (캐주얼 다이닝 시장은 경쟁이 매우 치열하며, 가격, 메뉴 혁신, 서비스 품질, 마케팅 등 다양한 요소를 통해 경쟁사들이 시장 점유율을 확보하려 함)"
+      "new_entrants": "medium (초기 투자 비용, 브랜드 인지도 구축의 어려움이 있으나, 특정 틈새시장 진입은 비교적 용이)",
+      "substitutes": "high (가정식, 배달 음식, 패스트 캐주얼 등 다양한 외식 대안 존재)",
+      "buyer_power": "high (소비자는 다양한 선택권을 가지며, 가격 및 서비스에 민감하게 반응)",
+      "supplier_power": "medium (식자재 공급업체는 다수 존재하나, 특정 고품질 식자재의 경우 공급업체 영향력 증가 가능)",
+      "rivalry": "high (매우 경쟁이 치열한 시장으로, 가격, 메뉴, 서비스, 분위기 등 다양한 요소로 경쟁)"
     },
     "competitive_advantages": [
-      "강력한 브랜드 인지도 및 충성도 높은 고객층 (The Cheesecake Factory)",
-      "다양한 브랜드 포트폴리오 (The Cheesecake Factory, North Italia, Flower Child 등)를 통한 시장 세분화 및 고객층 확대",
-      "광범위하고 혁신적인 메뉴 제공으로 다양한 고객 선호도 충족",
-      "고품질의 경험 지향적 다이닝 환경 및 서비스 제공",
-      "자체 베이커리 생산 시설을 통한 제품 품질 관리 및 공급망 효율성 확보"
+      "The Cheesecake Factory의 강력한 브랜드 인지도와 충성도 높은 고객 기반",
+      "광범위하고 혁신적인 메뉴 제공으로 다양한 고객 선호도 및 식사 시간대 공략 가능",
+      "고품질의 다이닝 경험을 합리적인 가격에 제공하는 '경험 중심 다이닝' 전략",
+      "다양한 브랜드 포트폴리오 (The Cheesecake Factory, North Italia, Flower Child 등)를 통한 시장 세분화 및 확장",
+      "자체 베이커리 사업부를 통한 치즈케이크 등 핵심 제품의 품질 관리 및 공급 안정성 확보"
     ],
     "competitive_weaknesses": [
-      "매크로 경제 상황 (인플레이션, 공급망 문제)에 대한 취약성",
-      "높은 인건비 및 식자재 비용으로 인한 수익성 압박",
-      "신규 레스토랑 개점 지연 가능성 및 확장 속도 제한",
-      "다양한 브랜드 포트폴리오 관리의 복잡성 및 운영 효율성 저하 가능성",
-      "특정 브랜드 (The Cheesecake Factory)에 대한 높은 의존도"
+      "거시경제적 요인 (인플레이션, 공급망 문제, 인건비 상승)에 대한 취약성",
+      "신규 매장 개설 지연 및 운영 비용 증가 가능성",
+      "광범위한 메뉴로 인한 복잡한 주방 운영 및 재고 관리의 어려움",
+      "경쟁이 치열한 캐주얼 다이닝 시장에서 지속적인 차별화 노력 필요",
+      "특정 브랜드 (The Cheesecake Factory)에 대한 의존도가 여전히 높음"
     ]
   },
   "category_d_thesis": {
-    "rs_rating": 88,
-    "score": 61.9,
+    "rs_rating": 86,
+    "score": 61.1,
     "vcp_quality": 0.0,
     "stage": 2,
     "stage_name": "Advancing",
-    "peg_ratio": 1.4301,
-    "trailing_pe": 25.855452,
-    "forward_pe": 20.846746,
-    "ev_to_ebitda": 19.273,
-    "price_to_sales": 1.3587544,
+    "peg_ratio": 1.8678,
+    "trailing_pe": 26.074764,
+    "forward_pe": 21.305353,
+    "ev_to_ebitda": 19.599,
+    "price_to_sales": 1.3897625,
     "stop_loss_pct": -7.0,
-    "outperform_1y_vs_nasdaq": 133.36,
-    "outperform_6m_vs_nasdaq": 88.56,
-    "outperform_1m_vs_nasdaq": -0.26,
+    "outperform_1y_vs_nasdaq": 131.87,
+    "outperform_6m_vs_nasdaq": 79.94,
+    "outperform_1m_vs_nasdaq": 5.44,
     "lynch_category": "Stalwart",
     "moat_type": "Intangible Assets",
     "moat_evidence": [
-      "The Cheesecake Factory는 1972년부터 시작된 오랜 역사와 '경험적 식사(experiential dining)'를 강조하며, 독특하고 고품질의 식사 경험을 합리적인 가격에 제공하는 브랜드 이미지를 구축했습니다.",
-      "The Cheesecake Factory, North Italia, Flower Child 등 다양한 브랜드를 통해 폭넓은 고객층을 확보하고 있으며, 특히 The Cheesecake Factory는 216개 매장을 운영하며 강력한 브랜드 인지도를 자랑합니다.",
-      "베이커리 사업부를 통해 자체 치즈케이크 및 기타 베이커리 제품을 생산하여 레스토랑, 해외 라이선스 및 제3자 고객에게 공급하며, 이는 제품의 품질 관리와 브랜드 일관성에 기여합니다."
+      "The Cheesecake Factory는 1972년 설립 이후 50년 이상 축적된 브랜드 인지도와 고객 충성도를 보유하고 있으며, 이는 '경험적 다이닝의 리더'라는 설명에서 드러납니다.",
+      "독점적인 치즈케이크 레시피와 자체 베이커리 시설 운영을 통해 경쟁사 대비 차별화된 제품을 제공하며, 이는 '고품질 치즈케이크 및 기타 베이커리 제품 생산'에서 확인됩니다.",
+      "다양한 브랜드 포트폴리오(The Cheesecake Factory, North Italia, Flower Child 등)를 통해 다양한 고객층을 확보하고 있으며, 이는 '368개 레스토랑 운영 및 다양한 브랜드 포트폴리오'에서 나타납니다."
     ],
-    "moat_durability_years": "5~10년",
-    "new_trigger": "거시경제적 역풍 완화 및 상품/임금 인플레이션 안정화로 수익성 개선 기대",
-    "bull_case": "수익성 개선 및 신규 매장 확대로 3년 내 EPS 20% 이상 성장, 주가 50% 상승",
-    "base_case": "거시경제 환경 개선과 효율적인 비용 관리를 통해 매출 성장률을 유지하고, 점진적인 신규 매장 확대로 안정적인 이익 성장을 달성할 것입니다. 브랜드 인지도와 고객 충성도를 바탕으로 시장 점유율을 유지하며, 주가는 현재 수준에서 완만한 상승세를 보일 것으로 예상됩니다.",
-    "bear_case": "예상치 못한 인플레이션 재발, 소비자 지출 감소, 경쟁 심화 등으로 인해 매출 성장 둔화 및 수익성 악화가 발생할 수 있습니다. 이는 신규 매장 오픈 지연과 주가 하락으로 이어질 수 있습니다.",
+    "moat_durability_years": "10년 이상",
+    "new_trigger": "인플레이션 완화 및 공급망 안정화로 인한 수익성 개선 기대",
+    "bull_case": "인플레이션 완화 및 신규 브랜드 확장으로 3년 내 EPS 20% 이상 성장 및 주가 추가 상승",
+    "base_case": "인플레이션 압력 완화와 효율적인 비용 관리로 매출 성장률 유지 및 수익성 개선 지속. 신규 매장 출점 및 기존 브랜드 강화로 꾸준한 성과 기대.",
+    "bear_case": "예상치 못한 인플레이션 재발, 소비자 지출 감소, 노동력 부족 심화로 매출 성장 둔화 및 수익성 악화. 신규 브랜드 확장 실패 시 성장 동력 상실.",
     "key_metrics_to_watch": [
-      "매출 성장률 (동일 매장 매출 성장률 포함)",
-      "영업이익률 (OPM) 및 순이익률 (NPM)",
-      "신규 매장 오픈 수 및 브랜드별 성장 기여도",
-      "상품 및 인건비 인플레이션 추이"
+      "매출 성장률 (YoY)",
+      "영업이익률 (OPM)",
+      "신규 매장 출점 수",
+      "동일 매장 매출 성장률 (SSSGR)",
+      "원자재 및 인건비 동향"
     ]
   },
   "category_e_risks": {
     "top_risks": [
       {
         "category": "거시",
-        "description": "글로벌 및 국내 경제 상황이 소비자 임의 지출과 운영 비용에 미치는 영향으로 인해 고객 트래픽 및 평균 주문 금액이 감소할 수 있습니다.",
+        "description": "글로벌 및 국내 경제 상황, 지정학적 불안정성, 인플레이션 등이 소비자의 외식 지출에 부정적인 영향을 미쳐 매출 감소로 이어질 수 있습니다.",
         "severity": "high"
       },
       {
         "category": "경쟁",
-        "description": "다양한 외식업체 및 가정식 시장과의 경쟁 심화로 인해 고객 트래픽이 감소하고 매출 성장이 둔화될 수 있습니다.",
+        "description": "다양한 외식업체 및 가정 간편식과의 경쟁 심화, 그리고 소비자의 가치 중심 소비 경향으로 인해 고객 유치 및 매출 성장에 어려움을 겪을 수 있습니다.",
         "severity": "medium"
       },
       {
         "category": "재무",
-        "description": "주요 운영 비용(상품 및 인건비)의 인플레이션을 메뉴 가격 인상으로 충분히 상쇄하지 못하거나, 가격 인상이 고객 감소로 이어질 수 있습니다.",
+        "description": "원자재 및 인건비 인플레이션이 지속될 경우, 메뉴 가격 인상으로 이를 상쇄하려 해도 고객 이탈이나 메뉴 믹스 악화로 이어져 수익성에 부정적인 영향을 미칠 수 있습니다.",
         "severity": "high"
       },
       {
         "category": "고객집중도",
-        "description": "편의성 선호로 인한 오프프레미스(배달, 포장) 채널 의존도 증가 및 해당 채널 내 경쟁 심화가 매출에 부정적인 영향을 미칠 수 있습니다.",
+        "description": "배달 채널 경쟁 심화 및 고객의 배달 수수료 지불 의사 변화는 오프프레미스 매출 성장에 부정적인 영향을 미칠 수 있습니다.",
         "severity": "medium"
       },
       {
         "category": "거버넌스",
-        "description": "식품 품질, 위생, 고객 서비스, 노동 관계 등 브랜드 평판에 대한 부정적인 여론이 확산될 경우 브랜드 가치와 매출에 심각한 피해를 줄 수 있습니다.",
+        "description": "식품 안전 문제, 고객 불만, 노동 관계, 차별 논란 등 부정적인 언론 보도나 소셜 미디어 확산은 브랜드 가치와 명성에 심각한 손상을 입힐 수 있습니다.",
         "severity": "high"
       },
       {
         "category": "공급망",
-        "description": "지정학적 불안정, 공급망 중단, 무역 정책 변화 등으로 인해 상품 및 서비스 비용이 증가하고 공급에 차질이 발생할 수 있습니다.",
+        "description": "지정학적 사건, 정부 정책 변화 등으로 인한 공급망 중단 및 원자재 가격 상승은 운영 비용 증가와 신규 매장 개점 지연을 초래할 수 있습니다.",
         "severity": "medium"
       }
     ],
     "inversion_scenarios": [
-      "장기간의 경기 침체로 인해 소비자의 외식 지출이 급격히 감소하고, 동시에 인건비 및 원자재 비용이 통제 불능 수준으로 상승하여 수익성이 완전히 붕괴되는 경우.",
-      "식중독 발생, 심각한 위생 문제 또는 인종/성차별 관련 대규모 소송 등으로 인해 브랜드 이미지가 회복 불가능할 정도로 손상되어 고객들이 등을 돌리는 경우.",
-      "경쟁사들이 더 저렴하고 혁신적인 가치 제안으로 시장을 장악하고, CAKE가 변화하는 소비자 트렌드(예: 건강식, 비건)에 적응하지 못해 시장 점유율을 완전히 잃는 경우."
+      "글로벌 경기 침체가 장기화되어 소비자의 외식 지출이 급감하고, 동시에 인건비 및 원자재 비용이 통제 불능 수준으로 치솟아 모든 매장이 지속적인 적자를 기록할 경우.",
+      "식중독 등 심각한 식품 안전 문제가 발생하여 전국적인 불매 운동으로 이어지고, 브랜드 이미지가 회복 불가능할 정도로 손상될 경우.",
+      "경쟁사들이 혁신적인 메뉴와 가격 전략으로 시장 점유율을 빠르게 잠식하고, CAKE가 이에 효과적으로 대응하지 못해 고객 기반이 붕괴될 경우."
     ],
     "exit_signals": [
-      "분기별 동일 매장 매출(Comparable Restaurant Sales)이 2분기 연속으로 전년 대비 마이너스 성장을 기록하고, 경영진이 명확한 회복 전략을 제시하지 못할 경우.",
-      "주요 원자재(예: 유제품, 육류) 가격이 급등하여 식품 원가율(Cost of Sales)이 3분기 연속으로 35%를 초과하고, 이를 메뉴 가격에 반영하지 못할 경우.",
-      "대규모 노동 쟁의, 집단 소송 또는 심각한 위생 문제로 인해 주요 언론 및 소셜 미디어에서 부정적인 여론이 광범위하게 확산되고, 고객 트래픽이 10% 이상 감소할 경우."
+      "분기별 동일 매장 매출(Comparable Restaurant Sales)이 2분기 연속으로 전년 대비 5% 이상 감소하는 경우.",
+      "핵심 원자재 비용 또는 인건비가 전년 대비 10% 이상 상승하고, 이를 메뉴 가격 인상으로 상쇄하지 못해 영업이익률이 지속적으로 하락하는 경우.",
+      "주요 언론 또는 소셜 미디어에서 브랜드 명성을 심각하게 훼손하는 부정적인 이슈가 발생하고, 이에 대한 회사의 대응이 미흡하여 고객 신뢰가 회복되지 않는 경우."
     ]
   },
-  "wikipedia_summary": "The Cheesecake Factory Incorporated is an American restaurant chain and cheesecake distributor based in the United States. It operates 370 full-service restaurants: 218 under the Cheesecake Factory brand, 47 under the North Italia brand, and 105 under other brands. The Cheesecake Factory also operates two bakery production facilities in Calabasas, California, and Rocky Mount, North Carolina.",
+  "wikipedia_summary": "The Cheesecake Factory Incorporated is a restaurant chain and cheesecake distributor based in the United States. It operates 370 full-service restaurants: 218 under the Cheesecake Factory brand, 47 under the North Italia brand, and 105 under other brands. It has bakery production facilities in Calabasas, California, and Rocky Mount, North Carolina.",
   "translated_at": {
-    "GoogleWebTranslator": "2026-11-28T04:35:42.371495+00:00"
+    "GoogleWebTranslator": "2026-12-01T04:46:25.845592+00:00"
   }
 }

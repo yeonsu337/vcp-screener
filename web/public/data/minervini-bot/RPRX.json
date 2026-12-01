@@ -1,8 +1,8 @@
 {
   "$schema": "minervini-bot.v1",
   "ticker": "RPRX",
-  "generated_at": "2026-11-28T04:34:43.625153+00:00",
-  "source_results_date": "2026-11-28",
+  "generated_at": "2026-12-01T04:43:13.053764+00:00",
+  "source_results_date": "2026-12-01",
   "verdict": "AVOID",
   "verdict_kr": "회피",
   "confidence": 0.2,
@@ -25,7 +25,7 @@
   "framework": {
     "trend_template_score": "8/8",
     "vcp_quality_score": "2/8",
-    "rs_rating": 77,
+    "rs_rating": 72,
     "stage": 0,
     "base_count": 2,
     "late_base_warning": false,

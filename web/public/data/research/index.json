@@ -230,6 +230,16 @@
     "llm_status": "desk-research (no LLM): rate-limited (429)"
   },
   {
+    "ticker": "BLMN",
+    "company": "Bloomin' Brands, Inc.",
+    "market": "US",
+    "sector": "Consumer Cyclical",
+    "primary_passed": 12,
+    "primary_total": 13,
+    "generated_at": "2026-12-01T04:46:02.361101+00:00",
+    "llm_status": "ok"
+  },
+  {
     "ticker": "BMY",
     "company": "Bristol-Myers Squibb Company",
     "market": "US",
@@ -266,7 +276,7 @@
     "sector": "Consumer Cyclical",
     "primary_passed": 13,
     "primary_total": 13,
-    "generated_at": "2026-11-14T02:57:12.507613+00:00",
+    "generated_at": "2026-12-01T04:45:05.628282+00:00",
     "llm_status": "ok"
   },
   {
@@ -717,6 +727,16 @@
     "primary_passed": 13,
     "primary_total": 13,
     "generated_at": "2026-06-20T00:22:55.844882+00:00",
+    "llm_status": "ok"
+  },
+  {
+    "ticker": "GRDN",
+    "company": "Guardian Pharmacy Services, Inc.",
+    "market": "US",
+    "sector": "Healthcare",
+    "primary_passed": 12,
+    "primary_total": 13,
+    "generated_at": "2026-12-01T04:44:10.570585+00:00",
     "llm_status": "ok"
   },
   {
