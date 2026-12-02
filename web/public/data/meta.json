@@ -1,15 +1,19 @@
 {
-  "updated_at": "2026-12-01T04:42:18.940936+00:00",
-  "total_candidates": 94,
+  "updated_at": "2026-12-02T17:35:08.716369+00:00",
+  "total_candidates": 129,
   "vcp_detected": 0,
   "min_rs": 70,
   "markets": {
     "US": {
-      "total": 78,
+      "total": 86,
       "detected": 0
     },
     "HK": {
       "total": 16,
+      "detected": 0
+    },
+    "KR": {
+      "total": 27,
       "detected": 0
     }
   },
@@ -19,7 +23,7 @@
         "MD1_idx_sma21_gt_sma50": {
           "name": "Index SMA21 > SMA50",
           "passed": false,
-          "value": 0.9754,
+          "value": 0.9753,
           "threshold": 1.0,
           "note": ""
         },
@@ -39,7 +43,7 @@
         "MD1_idx_sma21_gt_sma50": {
           "name": "Index SMA21 > SMA50",
           "passed": false,
-          "value": 0.9843,
+          "value": 0.9844,
           "threshold": 1.0,
           "note": ""
         },
@@ -59,7 +63,7 @@
         "MD1_idx_sma21_gt_sma50": {
           "name": "Index SMA21 > SMA50",
           "passed": false,
-          "value": 0.8851,
+          "value": 0.885,
           "threshold": 1.0,
           "note": ""
         },
@@ -75,5 +79,5 @@
       "direction_total": 2
     }
   },
-  "runtime_sec": 467.2
+  "runtime_sec": 512.4
 }

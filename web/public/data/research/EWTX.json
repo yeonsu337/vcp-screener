@@ -1,0 +1,253 @@
+{
+  "ticker": "EWTX",
+  "company": "Edgewise Therapeutics, Inc.",
+  "market": "US",
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
+  "generated_at": "2026-12-02T17:40:05.754752+00:00",
+  "primary_passed": 12,
+  "primary_total": 13,
+  "llm_status": "ok",
+  "yf_metadata": {
+    "market_cap": 5442935296,
+    "shares_outstanding": 109482763,
+    "employees": 133,
+    "country": "United States",
+    "website": "https://edgewisetx.com",
+    "beta": 0.4
+  },
+  "category_a_business": {
+    "overview": "근육 질환 치료제를 연구·개발하는 임상 단계의 바이오제약 기업.",
+    "milestones": [
+      "2017: 에지에이스 테라퓨틱스(Edgewise Therapeutics) 설립",
+      "2023: EDG-7500 임상 1상 진입 및 두 번째 심근 경절 조절제 EDG-15400 식별",
+      "2023년 11월: 세바셈텐(sevasemten)에 대한 미국 FDA 희귀의약품 및 소아희귀질환 지정 획득",
+      "2024년 2월: 세바셈텐에 대한 미국 FDA 패스트트랙(Fast Track) 지정 획득",
+      "현재: 세바셈텐의 듀시엔 및 베커 근이영양증 대상 임상시험 진행 중"
+    ],
+    "business_model": "혁신 신약 개발 성공에 따른 기술 수출 및 상업화 매출 창출",
+    "revenue_streams": [
+      "향후 의약품 상업화에 따른 제품 판매 수익",
+      "제약사와의 라이선스 아웃 및 기술 이전 계약금",
+      "임상 개발 진전에 따른 마일스톤 기술료",
+      "글로벌 파트너십을 통한 공동 연구 개발 수익"
+    ],
+    "value_chain_position": "Upstream / 신약 연구 개발부터 임상시험까지 담당하는 바이오제약 기업",
+    "products": [
+      "세바셈텐 (Sevasemten, 근이영양증 치료 후보물질)",
+      "EDG-7500 (비대성 심근병증 치료 후보물질)",
+      "EDG-15400 (심부전 치료 후보물질)",
+      "EDG-003 (심대사 질환 전임상 파이프라인)"
+    ],
+    "channels": [
+      "B2B (제약사 대상 라이선스 아웃)",
+      "임상시험 네트워크 (병원 및 임상 연구 기관)",
+      "글로벌 제약 유통망 (향후 상업화 단계)"
+    ],
+    "key_customers": "현재 임상 단계 기업으로 상업 매출 및 특정 주요 고객 없음"
+  },
+  "category_b_financials": {
+    "roe": 0.92,
+    "roa": -0.12,
+    "profit_margin": 0.0,
+    "operating_margin": 0.0,
+    "gross_margin": 0.0,
+    "revenue_growth_ttm": null,
+    "earnings_growth_ttm": null,
+    "dividend_yield": 0.0,
+    "payout_ratio": 0.0,
+    "annual_revenue": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "annual_operating_income": [
+      -191406000.0,
+      -158832000.0,
+      -114357000.0,
+      -71658000.0
+    ],
+    "annual_eps": [
+      -1.63,
+      -0.42,
+      -1.57,
+      -0.31
+    ],
+    "annual_free_cf": [
+      -144072000.0,
+      -110340000.0,
+      -97693000.0,
+      -58181000.0,
+      null
+    ],
+    "annual_total_debt": [
+      3990000.0,
+      4737000.0,
+      5414000.0,
+      4408000.0,
+      null
+    ],
+    "annual_equity": [
+      522257000.0,
+      459216000.0,
+      318830000.0,
+      346716000.0,
+      null
+    ],
+    "annual_periods": [
+      "2025-12-31",
+      "2024-12-31",
+      "2023-12-31",
+      "2022-12-31"
+    ],
+    "quarterly_eps": [
+      9.65,
+      -0.53,
+      -0.46,
+      -0.47,
+      -0.39
+    ],
+    "quarterly_revenue": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "quarterly_periods": [
+      "2026-09-30",
+      "2026-06-30",
+      "2026-03-31",
+      "2025-12-31",
+      "2025-09-30"
+    ],
+    "roe_pct": 92.14
+  },
+  "category_c_market": {
+    "tam_estimate_usd_b": "약 3~5 빌리언 USD (미국, EU-5, 일본 기준 듀켄형 및 베커형 근디스트로피 환자 약 47,000명 및 비대성 심근병증 환자 대상 역학 데이터 및 희귀질환 치료제 평균 약가 기반 추정치)",
+    "tam_cagr_pct": "약 10~15% (희귀질환 치료제 시장 성장세 및 신규 표적치료제 도입에 따른 환자 진단율 향상 근거)",
+    "growth_drivers": [
+      "핵심 파이프라인 sevasemten의 듀켄형 및 베커형 근디스트로피(Duchenne/Becker) 후기 임상 개발 및 상용화 진전",
+      "비대성 심근병증(HCM) 적응증을 겨냥한 EDG-7500의 임상 2상 가속화",
+      "근육을 독립된 장기로 보는 독창적 소분자 정밀의학 플랫폼을 통한 신규 파이프라인(예: HFpEF 대상 EDG-15400) 확장",
+      "미국 FDA 패스트트랙, 희귀의약품 지정(ODD), 소아희귀질환 지정(RPDD) 등에 따른 규제 지원 및 개발 가속화"
+    ],
+    "market_share_pct": "임상 단계 기업으로 현재 0% (상용화 제품 부재)",
+    "competitors": [
+      {
+        "name": "Sarepta Therapeutics",
+        "differentiation": "엑스킵(Exon skipping) 및 유전자 치료제 중심의 듀켄형 근디스트로피 포트폴리오 보유"
+      },
+      {
+        "name": "PTC Therapeutics",
+        "differentiation": "정지 코돈 변이 듀켄형 근디스트로피 치료제(Translarna 등) 상용화 및 개발"
+      },
+      {
+        "name": "Bristol Myers Squibb (MyoKardia 인수)",
+        "differentiation": "심장 미오신 저해제(Camzyos 등)를 통한 비대성 심근병증(HCM) 시장 선점"
+      }
+    ],
+    "porter_five_forces": {
+      "new_entrants": "medium - 고도의 근육 생물학 전문성과 대규모 임상 자금이 요구되나, 혁신적 바이오텍의 진입 장벽은 상존함",
+      "substitutes": "low - 희귀 신경근육 질환 및 중증 심장 질환 분야에서 대체할 수 있는 비약물적 혹은 기존 대증요법의 효과가 매우 제한적임",
+      "buyer_power": "medium - 주로 보험자(Payer) 및 병원 체계에 의존하며, 희귀질환 특성상 환자 접근성 및 상환 제도가 가격 결정력에 큰 영향 미침",
+      "supplier_power": "low - 원료의약품(API) 및 임상 시험 수탁기관(CRO) 등은 대체 가능한 공급업체가 다수 존재함",
+      "rivalry": "high - 근디스트로피 및 심근병증 치료제 영역에서 글로벌 빅파마 및 선도 바이오텍 간의 적응증 선점 경쟁이 매우 치열함"
+    },
+    "competitive_advantages": [
+      "근육 생물학 및 소분자 엔지니어링에 특화된 독자적 신약 발굴 플랫폼 보유",
+      "베커형 근디스트로피와 같이 미충족 수요가 극심하고 승인된 치료제가 없는 적응증 선점 (Sevasemten)",
+      "수축기능에 악영향을 주지 않으면서 이완 장애를 개선하는 차별화된 심장 사르코메어 조절제(EDG-7500) 프로파일",
+      "다수의 FDA 신속 심사 지정(Fast Track, ODD, RPDD)을 통한 개발 기간 단축 가능성"
+    ],
+    "competitive_weaknesses": [
+      "상용화된 제품이 없어 매출 창출원(Revenue)이 전무하며 지속적인 자금 조달 필요",
+      "후기 임상 시험 결과 및 규제 기관(FDA 등) 승인 여부에 따른 높은 파이프라인 실패 리스크",
+      "임상 단계 및 상용화 역량 측면에서 글로벌 빅파마 대비 마케팅 및 영업 인프라 열위"
+    ]
+  },
+  "category_d_thesis": {
+    "rs_rating": 78,
+    "score": 57.9,
+    "vcp_quality": 0.0,
+    "stage": 2,
+    "stage_name": "Advancing",
+    "peg_ratio": null,
+    "trailing_pe": 5.9184527,
+    "forward_pe": -25.579876,
+    "ev_to_ebitda": -16.324,
+    "price_to_sales": null,
+    "stop_loss_pct": -7.0,
+    "outperform_1y_vs_nasdaq": 90.35,
+    "outperform_6m_vs_nasdaq": 45.13,
+    "outperform_1m_vs_nasdaq": 32.12,
+    "moat_type": "Intangible Assets",
+    "moat_evidence": [
+      "근육 생물학 및 저분자 화합물 엔지니어링의 기초 전문성을 결합한 독점적인 근육 중심 신약 발굴 플랫폼 구축",
+      "질병 관련 근육 생물학을 조절하는 신규 사코메어 조절제 라이브러리 개발 및 특성화",
+      "뒤셴 및 베커 근이영양증 치료제 세바셈텐(sevasemten)에 대한 다수의 패스트트랙 및 희귀의약품 지정 확보"
+    ],
+    "moat_durability_years": "5~10년",
+    "new_trigger": "세바셈텐(sevasemten)의 베커 근이영양증 환자 대상 피벗 코호트 임상 및 파이프라인 진전",
+    "bull_case": "세바셈텐의 성공적인 임상 완료 및 상용화를 통한 희귀 근육 질환 시장 선점과 신약 가치 급등",
+    "base_case": "주력 파이프라인인 세바셈텐과 EDG-7500의 임상 개발이 계획대로 진행되며 파트너십 및 규제 마일스톤을 달성함.",
+    "bear_case": "핵심 임상 시험의 실패 또는 지연, 규제 당국의 승인 거부 및 추가 자본 조달 필요성으로 인한 주가 하락",
+    "key_metrics_to_watch": [
+      "세바셈텐(sevasemten)의 임상 3상 및 피벗 코호트 결과",
+      "EDG-7500 등 심혈관 파이프라인 임상 진척도",
+      "현금 소모율(Cash Burn Rate) 및 연구개발(R&D) 투자 효율성",
+      "미국 FDA 등 규제 기관의 승인 및 지정 여부"
+    ]
+  },
+  "category_e_risks": {
+    "top_risks": [
+      {
+        "category": "재무",
+        "description": "회사는 영업 이력이 짧고 아직 상용화된 제품이 없으며, 지금까지 매출을 전혀 발생시키지 못한 채 상당한 순손실을 기록하고 있어 추가 자금 조달이 필수적입니다.",
+        "severity": "high"
+      },
+      {
+        "category": "규제",
+        "description": "핵심 파이프라인인 세바셈텐(sevasemten)과 EDG-7500 등의 임상시험 및 규제 기관(FDA, EMA 등)의 승인 과정은 길고 비용이 많이 소요되며 결과가 불확실합니다.",
+        "severity": "high"
+      },
+      {
+        "category": "공급망",
+        "description": "임상시험 및 상용화를 위해 제3자 위탁 제조사에 의존하고 있어, 제조 공정상의 문제나 복잡성으로 인해 공급 차질이나 지연이 발생할 수 있습니다.",
+        "severity": "medium"
+      },
+      {
+        "category": "경쟁",
+        "description": "급변하는 바이오 제약 시장에서 경쟁사들이 더 빠르고 안전하며 효과적인 기술이나 제품을 개발할 경우 회사의 상업적 기회가 크게 제한될 수 있습니다.",
+        "severity": "medium"
+      },
+      {
+        "category": "고객집중도",
+        "description": "듀센 근이영양증, 베커 근이영양증 등 타깃 환자 군이 매우 작고 정확한 추산이 어려워, 목표 시장 점유율을 확보하지 못하면 수익 창출에 타격을 입을 수 있습니다.",
+        "severity": "medium"
+      },
+      {
+        "category": "규제",
+        "description": "임상시험 도중 심각한 부작용이나 독성, 바람직하지 않은 부작용이 발견될 경우 규제 승인이나 시장 수용성이 저하될 수 있습니다.",
+        "severity": "high"
+      }
+    ],
+    "inversion_scenarios": [
+      "핵심 파이프라인(세바셈텐, EDG-7500 등)의 임상시험에서 심각한 안전성 문제나 유효성 입증 실패로 인해 규제 기관 승인이 좌절되는 경우",
+      "추가 자본 조달 실패로 인해 진행 중인 연구개발 프로그램이 중단되거나 대폭 축소되는 경우",
+      "제3자 위탁 제조사의 생산 차질로 인해 임상시험용 의약품 공급이 지연되거나 중단되는 경우",
+      "타깃 질환의 환자 모집 난항 및 시장 규모 축소로 인해 상용화 후 충분한 매출을 확보하지 못하는 경우"
+    ],
+    "exit_signals": [
+      "핵심 후보물질(세바셈텐 또는 EDG-7500)의 주요 임상 3상 또는 핵심 임상 시험에서 1차 유효성 평가변수 달성 실패",
+      "FDA 등 주요 규제 기관으로부터 신약 허가 신청(NDA/BLA)이 거절되거나 중대한 보완 요구(Complete Response Letter) 수령",
+      "자금 부족으로 인한 핵심 파이프라인 개발의 자발적 중단 또는 파산 신청",
+      "경쟁사의 동종 계열(Best-in-class) 약물이 압도적인 임상 결과로 시장을 선점하여 상업화 가능성이 완전히 상실되는 경우"
+    ]
+  },
+  "wikipedia_summary": "",
+  "translated_at": {
+    "GoogleWebTranslator": "2026-12-02T17:41:10.087177+00:00"
+  }
+}
