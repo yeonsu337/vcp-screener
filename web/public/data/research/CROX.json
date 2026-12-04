@@ -4,51 +4,21 @@
   "market": "US",
   "sector": "Consumer Cyclical",
   "industry": "Footwear & Accessories",
-  "generated_at": "2026-11-26T04:46:18.629758+00:00",
+  "generated_at": "2026-12-04T11:11:46.731315+00:00",
   "primary_passed": 12,
   "primary_total": 13,
   "llm_status": "ok",
   "yf_metadata": {
-    "market_cap": 7312805376,
+    "market_cap": 7526798848,
     "shares_outstanding": 45725039,
     "employees": 8010,
     "country": "United States",
     "website": "https://www.crocs.com",
-    "beta": 1.498
+    "beta": 1.457
   },
   "category_a_business": {
-    "overview": "크록스는 캐주얼 신발 및 액세서리를 디자인, 제조, 유통하는 글로벌 기업입니다. 크록스 및 헤이듀드 브랜드를 보유하고 있습니다.",
-    "milestones": [
-      "1999: 회사 설립",
-      "2002: 첫 크록스 클로그 출시",
-      "2006: 나스닥 상장 (CROX)",
-      "2021: 이탈리아 신발 브랜드 HEYDUDE 인수",
-      "2025: 연간 매출 33억 달러 달성"
-    ],
-    "business_model": "독자적인 소재와 디자인으로 캐주얼 신발 및 액세서리를 판매하여 수익을 창출합니다.",
-    "revenue_streams": [
-      "크록스 브랜드 신발 및 액세서리 판매",
-      "HEYDUDE 브랜드 신발 판매",
-      "도매 판매",
-      "직영 소매점 판매",
-      "이커머스 및 제3자 마켓플레이스 판매"
-    ],
-    "value_chain_position": "Downstream + 신발 디자인, 개발, 제조, 마케팅, 유통 및 판매를 모두 수행합니다.",
-    "products": [
-      "클로그 (Classic Clog)",
-      "샌들, 슬라이드, 플립플랍",
-      "HEYDUDE 로퍼 (Wally, Wendy)",
-      "지비츠 참 (Jibbitz™ charms)",
-      "부츠, 스니커즈, 슬리퍼"
-    ],
-    "channels": [
-      "도매 (Wholesale)",
-      "직영 소매점 (Retail stores)",
-      "이커머스 (E-commerce sites)",
-      "제3자 마켓플레이스 (Third-party marketplaces)",
-      "D2C (Direct-to-Consumer)"
-    ],
-    "key_customers": "특정 고객에 대한 매출 집중도는 낮으며, 광범위한 일반 소비자를 대상으로 합니다."
+    "error": "no json",
+    "raw": "{\n  \"overview\": \"크록스와 헤이두드 브랜드를 통해 혁신적이고 편안한 캐주얼 신발을 글로벌 판매하는 기업.\",\n  \"milestones\": [\n    \"1999: Crocs, Inc. 설립\",\n    \"2002: 첫 번째 클래식 클로그 출시\",\n    \"2006: 나스닥 상장\",\n    \"2021: 이탈리아 캐주얼 신발 브랜드 HEYDUDE(헤이두드) 인수\",\n    \"2025: 글로벌 매출 33억 달러 기록\"\n  ],\n  \"business_model\": \"자사 브랜드의 캐주얼 신발 및 액세서리를 도매와 D2C 채널을 통해 판매하여 수익 창출\",\n  \"revenue_streams\": [\n    \"Crocs 브랜드 신발 매출\",\n    \"HEYDUDE 브랜드 신발 매출\",\n    \"지비츠(Jibbitz)"
   },
   "category_b_financials": {
     "roe": 0.49,
@@ -134,153 +104,95 @@
     "roe_pct": 49.06
   },
   "category_c_market": {
-    "tam_estimate_usd_b": "약 3,000억 달러 (글로벌 신발 시장 규모, 2023년 기준 추정치)",
-    "tam_cagr_pct": "5-7% (글로벌 캐주얼 신발 시장 성장률 기반 추정. 캐주얼화, 편안함, 개인화 트렌드 지속)",
+    "tam_estimate_usd_b": "약 $100B ~ $150B (글로벌 캐주얼 및 컴포트 신발 시장 기준 회사 전체 브랜드 포트폴리오 확장성을 고려한 추정치)",
+    "tam_cagr_pct": "약 5% ~ 7% (글로벌 캐주얼화, 편안함 추구, 개인화 메가트렌드에 기반한 성장 전망)",
     "growth_drivers": [
-      "아이코닉 제품(클로그, 샌들, 지비츠 참)의 인지도 및 관련성 강화",
-      "제품군 다각화를 통한 착용 기회 확대 및 신규/기존 소비자 유치 (샌들, 스니커즈, 드레스 캐주얼 등)",
-      "주요 전략 시장(Tier 1 시장: 중국, 인도, 일본, 한국, 미국, 서유럽) 투자 우선순위 지정을 통한 시장 점유율 확대",
-      "디지털 판매 채널(자사 웹사이트, 3자 마켓플레이스, 이테일러) 강화 및 활용",
-      "글로벌 메가트렌드(캐주얼화, 편안함, 개인화)에 부합하는 브랜드 철학 및 비전"
+      "클로그,샌들,지비츠(Jibbitz™) 등 핵심 아이콘 제품군의 인지도 및 관련성 강화",
+      "샌들, 스니커즈, 부츠 등 제품 다각화를 통한 착용 상황(wearing occasion) 및 소비자층 확장",
+      "중국, 인도, 일본 등 Tier 1 해외 시장 중심의 고성장 및 시장 점유율 확대",
+      "HEYDUDE 브랜드의 미국 시장 안정화 및 글로벌 카테고리(슬립온, 스니커즈 등) 확장",
+      "자사몰 및 서드파티 마켓플레이스를 아우르는 디지털 판매 채널 리더십 유지"
     ],
-    "market_share_pct": "5-10% (글로벌 신발 시장 내 캐주얼 신발 부문 점유율 추정)",
+    "market_share_pct": "글로벌 캐주얼 신발 시장 내 약 3% ~ 5% (추정치)",
     "competitors": [
       {
-        "name": "Nike (나이키)",
-        "differentiation": "스포츠웨어 및 라이프스타일 전반을 아우르는 광범위한 제품군, 강력한 브랜드 인지도, 혁신적인 기술력"
+        "name": "Nike",
+        "differentiation": "글로벌 스포츠웨어 리더십, 강력한 마케팅 및 테크니컬 스니커즈 포트폴리오"
       },
       {
-        "name": "Adidas (아디다스)",
-        "differentiation": "스포츠 및 스트리트웨어 패션 트렌드를 선도하는 디자인, 다양한 콜라보레이션, 글로벌 유통망"
+        "name": "Deckers Outdoor (Hoka, UGG)",
+        "differentiation": "기능성 러닝화(Hoka) 및 프리미엄 방한화·캐주얼(UGG)의 강력한 브랜드 충성도"
       },
       {
-        "name": "Skechers (스케쳐스)",
-        "differentiation": "편안함에 중점을 둔 다양한 캐주얼 및 퍼포먼스 신발, 합리적인 가격대, 넓은 소비자층"
+        "name": "Skechers",
+        "differentiation": "대중적인 가격대와 높은 편의성(Slip-ins 등)을 내세운 방대한 글로벌 유통망"
       },
       {
-        "name": "Deckers Brands (UGG, Hoka 등)",
-        "differentiation": "특정 니치 시장(예: 양털 부츠, 러닝화)에서 강력한 브랜드 파워와 프리미엄 포지셔닝"
-      },
-      {
-        "name": "Birkenstock (버켄스탁)",
-        "differentiation": "인체공학적 디자인과 편안함을 강조한 샌들 및 신발, 지속 가능한 브랜드 이미지"
+        "name": "Adidas",
+        "differentiation": "글로벌 스포츠 및 스트리트 패션 헤리티지를 활용한 라이프스타일 스니커즈 강세"
       }
     ],
     "porter_five_forces": {
-      "new_entrants": "medium (신발 산업은 초기 투자 비용이 높지 않을 수 있으나, 브랜드 인지도 구축 및 유통망 확보에 어려움이 있어 진입 장벽이 중간 수준)",
-      "substitutes": "high (다양한 신발 브랜드 및 스타일, 맨발, 양말 등 대체재가 많으며, 소비자 선호도 변화에 민감)",
-      "buyer_power": "high (소비자는 다양한 선택지를 가지고 있으며, 가격 민감도가 높고 브랜드 충성도가 낮아질 수 있음)",
-      "supplier_power": "low (신발 제조는 공급업체가 다양하고 대체 가능성이 높아 공급업체의 협상력이 낮음)",
-      "rivalry": "high (글로벌 및 지역 신발 시장에 수많은 경쟁자가 존재하며, 가격, 디자인, 마케팅 경쟁이 치열함)"
+      "new_entrants": "medium - 진입 장벽은 낮으나 강력한 브랜드 아이덴티티, 지비츠 같은 지적재산 및 독자적 몰딩 기술 모방이 어려움",
+      "substitutes": "high - 캐주얼 신발 및 스니커즈 카테고리 내 대체 가능한 브랜드와 유행 변화가 매우 다양함",
+      "buyer_power": "medium - 접근 가능한 가격대와 높은 대중적 선호도가 있으나, 소비자의 브랜드 전환 비용이 낮음",
+      "supplier_power": "low - 다수의 글로벌 제조 협력업체를 활용하고 있어 특정 공급자에 대한 의존도가 낮음",
+      "rivalry": "high - 글로벌 스포츠 및 캐주얼 신발 브랜드 간의 마케팅, 협업, 유통 선점 경쟁이 극도로 치열함"
     },
     "competitive_advantages": [
-      "독특하고 즉시 인지 가능한 아이코닉 제품(클로그, 지비츠 참)을 통한 강력한 브랜드 정체성",
-      "편안함과 스타일을 결합한 혁신적인 캐주얼 신발이라는 핵심 가치 제안",
-      "HEYDUDE 브랜드 인수를 통한 캐주얼 신발 시장 내 포트폴리오 확장 및 다각화",
-      "글로벌 메가트렌드(캐주얼화, 편안함, 개인화)에 부합하는 제품 및 브랜드 전략",
-      "전략적 콜라보레이션 및 라이선스 파트너십을 통한 브랜드 관련성 및 매력도 유지"
+      "크록스 클로그 및 HEYDUDE의 Wally/Wendy 등 독보적인 아이콘 실루엣 보유",
+      "지비츠(Jibbitz™) 참을 통한 차별화된 개인화(Personalization) 경험 제공",
+      "캐주얼화, 컴포트(편안함), 가성비를 아우르는 글로벌 메가트렌드와의 완벽한 부합",
+      "독자적인 컴포트 몰딩 기술을 활용한 샌들 및 라이프스타일 카테고리 확장 역량",
+      "중국, 인도 등 주요 해외 시장에서의 높은 성장성과 다각화된 디지털 판매 비중(~38%)"
     ],
     "competitive_weaknesses": [
-      "특정 아이코닉 제품(클로그)에 대한 높은 의존도로 인한 트렌드 변화에 취약성",
-      "계절성 및 소비자 선호도 변화에 따른 분기별 매출 및 영업 실적 변동성",
-      "해외 현금 보유 비중이 높아 미국 내 현금 흐름 활용에 제약 가능성",
-      "세금 법규 변경 및 세무 감사 결과에 따른 수익성 영향 가능성",
-      "HEYDUDE 브랜드의 미국 시장 안정화 및 글로벌 확장에 대한 지속적인 투자 및 노력 필요"
+      "HEYDUDE 브랜드의 미국 시장 실적 변동성 및 안정화 필요성",
+      "계절성 및 급격한 소비자 선호도 변화에 따른 분기별 실적 변동 위험",
+      "해외 자회사 보유 현금의 본국 송환 시 세제 및 현지 법적 제한에 따른 유동성 제약 가능성",
+      "단일 아이콘(클로그) 의존도가 높아 이를 넘어서는 제품 다각화 지속 성과 입증 필요"
     ]
   },
   "category_d_thesis": {
-    "rs_rating": 88,
-    "score": 78.6,
-    "vcp_quality": 13.4,
+    "rs_rating": 83,
+    "score": 79.6,
+    "vcp_quality": 13.9,
     "stage": 2,
     "stage_name": "Advancing",
-    "peg_ratio": 4.09,
-    "trailing_pe": 12.115909,
-    "forward_pe": 9.988776,
-    "ev_to_ebitda": 9.305,
-    "price_to_sales": 1.7831118,
+    "peg_ratio": 4.32,
+    "trailing_pe": 12.470455,
+    "forward_pe": 10.281076,
+    "ev_to_ebitda": 9.531,
+    "price_to_sales": 1.8352908,
     "stop_loss_pct": -7.0,
-    "outperform_1y_vs_nasdaq": 95.97,
-    "outperform_6m_vs_nasdaq": 47.2,
-    "outperform_1m_vs_nasdaq": 44.76,
+    "outperform_1y_vs_nasdaq": 87.29,
+    "outperform_6m_vs_nasdaq": 43.13,
+    "outperform_1m_vs_nasdaq": 9.52,
     "lynch_category": "Slow Grower",
     "moat_type": "Intangible Assets",
     "moat_evidence": [
-      "Crocs 브랜드의 'Classic Clog'와 HEYDUDE 브랜드의 'Wally' 및 'Wendy'는 독특하고 혁신적인 디자인으로 강력한 브랜드 아이콘을 형성하고 있습니다. (ITEM 1. Business)",
-      "Jibbitz™ 참을 통한 개인화 기회 제공은 소비자들에게 브랜드에 대한 높은 참여도와 충성도를 유도하며, 이는 단순한 신발을 넘어선 경험을 제공합니다. (ITEM 1. Business)",
-      "캐주얼화, 편안함, 개인화 등 글로벌 메가트렌드에 부합하는 브랜드 철학과 비전은 소비자들에게 지속적인 매력을 제공하며, 이는 브랜드 가치를 높이는 무형 자산입니다. (ITEM 1. Business)"
+      "클래식 클로그, 샌들, 지비츠(Jibbitz™) 참 등 독보적인 아이콘 제품군을 통한 브랜드 인지도 및 관련성 확보",
+      "글로벌 메가트렌드인 캐주얼화, 편안함, 개인화에 부합하는 민주적 매력과 접근 가능한 가격대 보유",
+      "독자적인 몰딩 기술을 활용하여 다양한 착용 상황에 맞는 캐주얼하고 편안한 신발 제공"
     ],
     "moat_durability_years": "5~10년",
-    "new_trigger": "샌들 및 라이프스타일 제품군 확장, HEYDUDE 브랜드의 글로벌 시장 진출 가속화",
-    "bull_case": "글로벌 시장 확장과 제품 다각화 성공으로 EPS 20% 이상 성장, 주가 2배 상승 전망",
-    "base_case": "Crocs와 HEYDUDE 브랜드의 꾸준한 성장과 효율적인 비용 관리를 통해 안정적인 수익성을 유지하며, EPS는 한 자릿수 후반대 성장을 기록할 것으로 예상됩니다.",
-    "bear_case": "소비자 선호도 변화, 신제품 실패, HEYDUDE 브랜드의 미국 시장 안정화 지연으로 매출 성장 둔화 및 수익성 악화",
+    "new_trigger": "중국 및 인도 등 Tier 1 해외 시장의 급격한 매출 비중 확대와 HEYDUDE 브랜드 안정화",
+    "bull_case": "글로벌 캐주얼화 트렌드 속에서 해외 시장 고성장과 HEYDUDE 브랜드 턴어라운드가 맞물려 주가 밸류에이션 리레이팅 달성",
+    "base_case": "크록스 본진의 견조한 이익 창출력을 바탕으로 안정적인 현금 흐름을 유지하나, HEYDUDE 브랜드의 회복 속도에 따라 완만한 주가 흐름을 보일 것으로 예상됩니다.",
+    "bear_case": "소비자 선호도 변화 및 거시경제 악화로 인해 핵심 제품군의 수요가 감소하고, 해외 시장 확장과 HEYDUDE 브랜드 안정화 전략이 실패할 경우 실적 부진과 주가 하락이 발생할 수 있습니다.",
     "key_metrics_to_watch": [
-      "Crocs 및 HEYDUDE 브랜드별 매출 성장률",
-      "샌들 및 라이프스타일 제품군 매출 비중",
-      "Tier 1 시장(중국, 인도, 일본, 한국, 미국, 서유럽)의 국제 매출 성장률",
-      "마케팅 비용 대비 브랜드 인지도 및 판매 전환율",
-      "재고 수준 및 재고 회전율"
+      "해외 시장(특히 중국 및 인도) 매출 비중",
+      "HEYDUDE 브랜드의 미국 시장 안정화 및 마케팅 효과",
+      "영업이익률(OPM) 및 순이익률(NPM) 추이",
+      "재고 자산 회전율 및 현금 흐름"
     ]
   },
   "category_e_risks": {
-    "top_risks": [
-      {
-        "category": "경쟁",
-        "description": "신발 산업의 치열한 경쟁 환경에서 더 큰 재정 자원과 광범위한 제품 라인을 가진 경쟁사들로 인해 시장 점유율과 수익성이 하락할 수 있습니다.",
-        "severity": "high"
-      },
-      {
-        "category": "고객집중도",
-        "description": "Crocs 및 HEYDUDE 브랜드 가치에 대한 의존도가 높아, 브랜드 이미지가 구식으로 인식되거나 소비자 선호도 변화에 적절히 대응하지 못하면 매출에 부정적인 영향을 미칠 수 있습니다.",
-        "severity": "medium"
-      },
-      {
-        "category": "재무",
-        "description": "과거 급성장 후 매출 감소와 손실을 겪은 전례가 있으며, HEYDUDE 브랜드의 가치 하락 및 미국 소비자 수요 약화로 인해 향후에도 유사한 재무적 어려움을 겪을 수 있습니다.",
-        "severity": "medium"
-      },
-      {
-        "category": "거시",
-        "description": "약한 미국 소비자 수요, 인플레이션 압력, 관세 등 거시경제적 요인이 HEYDUDE 브랜드의 성장과 전반적인 수익성에 부정적인 영향을 미칠 수 있습니다.",
-        "severity": "medium"
-      },
-      {
-        "category": "규제",
-        "description": "규제 또는 법적 조치에 대한 부정적인 홍보나 제품 안전 문제와 같은 사건은 브랜드 평판을 손상시키고 소비자 신뢰를 약화시켜 장기적인 수요 감소로 이어질 수 있습니다.",
-        "severity": "medium"
-      },
-      {
-        "category": "경쟁",
-        "description": "경쟁사들이 Crocs 제품과 유사한 디자인과 소재의 제품을 출시하고 있어, 가격 경쟁 심화 및 시장 점유율 하락 위험이 있습니다.",
-        "severity": "medium"
-      },
-      {
-        "category": "고객집중도",
-        "description": "소셜 미디어는 부정적인 주장이나 홍보의 확산을 가속화하고 증폭시켜 브랜드 평판과 이미지에 심각한 손상을 입힐 수 있습니다.",
-        "severity": "low"
-      },
-      {
-        "category": "규제",
-        "description": "상표권 침해 및 위조품 유통은 브랜드 이미지를 손상시키고 매출을 감소시켜 사업에 부정적인 영향을 미칠 수 있습니다.",
-        "severity": "low"
-      }
-    ],
-    "inversion_scenarios": [
-      "Crocs와 HEYDUDE 브랜드가 소비자들에게 구식으로 인식되어 매출이 급감하고, 경쟁사들의 공격적인 마케팅과 유사 제품 출시로 시장 점유율을 완전히 상실하여 파산에 이르는 경우.",
-      "HEYDUDE 브랜드의 가치 하락이 지속되고, 예상치 못한 대규모 재고 손실 및 감가상각으로 인해 재무 건전성이 심각하게 악화되어 사업을 유지할 수 없게 되는 경우.",
-      "제품 안전 문제나 비윤리적 행위로 인한 대규모 부정적 여론이 소셜 미디어를 통해 확산되어 브랜드 신뢰도가 완전히 무너지고, 규제 당국의 강력한 제재로 사업 운영이 불가능해지는 경우.",
-      "글로벌 경기 침체와 소비자 구매력 감소가 장기화되고, 주요 생산국의 관세 인상 및 공급망 불안정으로 인해 원가 상승 압박을 견디지 못하고 수익성이 완전히 붕괴되는 경우."
-    ],
-    "exit_signals": [
-      "Crocs 및 HEYDUDE 브랜드의 분기별 매출이 2분기 연속 전년 동기 대비 10% 이상 감소하는 경우.",
-      "HEYDUDE 브랜드의 무형자산 손상차손이 추가로 발생하거나, HEYDUDE 브랜드의 시장 점유율이 20% 이상 하락하는 경우.",
-      "주요 경쟁사들이 Crocs의 핵심 제품 라인과 직접적으로 경쟁하는 신제품을 출시하여 시장에서 상당한 성공을 거두는 경우.",
-      "소셜 미디어 또는 주류 언론을 통해 Crocs 또는 HEYDUDE 브랜드에 대한 대규모 부정적 캠페인이 확산되어 소비자 신뢰 지수가 급격히 하락하는 경우."
-    ]
+    "error": "parse: Expecting ',' delimiter: line 7 column 6 (char 207)",
+    "raw": "{\n  \"top_risks\": [\n    {\n      \"category\": \"경쟁\",\n      \"description\": \"신발 산업은 매우 경쟁이 치열하며, 경쟁사들이 더 큰 재무적 자원과 강력한 브랜드 인지도를 바탕으로 공격적으로 가격을 책정하거나 유사 제품을 출시하여 시장 점유율을 위협할 수 있습니다.\",\n      \"severity\": \"high\"\n    },\n    {\n      \"category\": \"고객집중도\",\n      \"description\": \"크록스와 헤이두드(HEYDUDE) 브랜드에 대한 의존도가 높은 상황에서, 헤이두드 브랜드의 실적 부진 및 가치 하락으로 인해 무형자산 손상차손이 발생하며 재무적 부담"
   },
   "wikipedia_summary": "Crocs, Inc. is an American footwear company based in Broomfield, Colorado, which manufactures and markets the Crocs brand of foam footwear. Crocs, Inc. terms these \"clogs\", but they do not contain wood like traditional clogs. In 2021, they acquired the Italian footwear brand HEYDUDE for $2.5 billion. In 2025, Crocs revenue stood at $3.3 billion, an increase of 1.5% from the previous year.",
   "translated_at": {
-    "GoogleWebTranslator": "2026-12-03T21:36:02.346554+00:00"
+    "GoogleWebTranslator": "2026-12-04T11:16:03.045429+00:00"
   }
 }

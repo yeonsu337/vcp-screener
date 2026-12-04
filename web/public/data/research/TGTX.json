@@ -4,45 +4,27 @@
   "market": "US",
   "sector": "Healthcare",
   "industry": "Biotechnology",
-  "generated_at": "2026-11-27T04:48:40.149596+00:00",
+  "generated_at": "2026-12-04T11:13:45.178668+00:00",
   "primary_passed": 12,
   "primary_total": 13,
-  "llm_status": "ok",
+  "llm_status": "desk-research (no LLM): server-busy (503)",
   "yf_metadata": {
-    "market_cap": 10333977600,
+    "market_cap": 10652899328,
     "shares_outstanding": 151147827,
     "employees": 399,
     "country": "United States",
     "website": "https://www.tgtherapeutics.com",
-    "beta": 1.808
+    "beta": 1.758
   },
   "category_a_business": {
-    "overview": "B-세포 매개 질환 치료제 개발 및 상업화에 주력하는 상업 단계 바이오 제약 회사입니다.",
-    "milestones": [
-      "1993: 회사 설립",
-      "2022: FDA, 재발성 다발성 경화증(RMS) 치료제 BRIUMVI 승인",
-      "2023: 미국 내 BRIUMVI 상업적 출시",
-      "2023: Neuraxpharm과 BRIUMVI의 미국 외 지역 상업화 계약 체결",
-      "2024: 유럽 시장(독일)에 BRIUMVI 출시"
-    ],
-    "business_model": "자체 개발 및 인라이선싱을 통해 B-세포 질환 치료제를 개발, 판매하여 수익 창출",
-    "revenue_streams": [
-      "BRIUMVI 판매 (미국)",
-      "BRIUMVI 판매 (미국 외 지역, 파트너십)",
-      "라이선스 계약 및 파트너십 수익"
-    ],
-    "value_chain_position": "Midstream + 신약 개발부터 상업화까지 아우르는 통합 바이오 제약 회사입니다.",
+    "overview": "TG Therapeutics, Inc., a commercial stage biopharmaceutical company, focuses on the acquisition, development, and commercialization of novel treatments for B-cell mediated diseases in the United States and internationally. The company provides BRIUMVI, an anti-CD20 monoclonal antibody for the treatment of adult patients with relapsing forms of multiple sclerosis (RMS), including clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease in adults. The company's development pipeline comprises Ublituximab IV, glycoengineered anti-CD20 mAb for the treatmen",
+    "business_model": "TG Therapeutics, Inc., a commercial stage biopharmaceutical company, focuses on the acquisition, development, and commercialization of novel treatments for B-cell mediated diseases in the United State",
     "products": [
-      "BRIUMVI (ublituximab-xiiy)",
-      "Ublituximab IV (개발 중)",
-      "TG-1701 (개발 중)",
-      "TG-1801 (개발 중)"
+      "BRIUMVI, an anti-CD20 monoclonal antibody for the treatment of adult patients with relapsing forms of multiple sclerosis"
     ],
     "channels": [
-      "B2B (의료기관, 약국)",
-      "B2B (해외 파트너사)"
-    ],
-    "key_customers": "특정 고객에 대한 집중도 정보는 제공되지 않았습니다."
+      "B2B / Enterprise"
+    ]
   },
   "category_b_financials": {
     "roe": 0.18,
@@ -132,140 +114,72 @@
     "roe_pct": 17.99
   },
   "category_c_market": {
-    "tam_estimate_usd_b": "약 25-30 billion USD (다발성 경화증(MS) 치료제 시장 규모 추정치 기반)",
-    "tam_cagr_pct": "7-9% (만성 질환 유병률 증가, 신약 개발 및 접근성 확대, 고령화 사회 진입에 따른 환자 수 증가)",
-    "growth_drivers": [
-      "BRIUMVI의 다발성 경화증(RMS) 치료제 시장 침투 및 점유율 확대",
-      "Next In MS™ 플랫폼을 통한 환자 및 의료 전문가 대상 인식 제고 및 커뮤니케이션 강화",
-      "유럽 등 미국 외 지역으로 BRIUMVI의 상업화 확장 (Neuraxpharm과의 파트너십)",
-      "근무력증(MG) 및 진행성 다발성 경화증(PMS) 등 파이프라인 확장 및 임상 성공",
-      "피하주사형 ublituximab 개발을 통한 환자 편의성 증대 및 시장 경쟁력 강화"
-    ],
-    "market_share_pct": "1-3% (초기 상업화 단계로 시장 점유율은 아직 미미하나, 점진적 증가 예상)",
-    "competitors": [
-      {
-        "name": "Roche (Ocrevus)",
-        "differentiation": "CD20 표적 치료제의 선두 주자이며, 광범위한 임상 데이터와 시장 점유율을 보유하고 있음."
-      },
-      {
-        "name": "Novartis (Kesimpta)",
-        "differentiation": "자가 투여 가능한 피하주사형 CD20 표적 치료제로 환자 편의성 측면에서 강점을 가짐."
-      },
-      {
-        "name": "Sanofi (Aubagio)",
-        "differentiation": "경구용 치료제로 복용 편의성이 높으며, 장기간 사용 데이터가 축적되어 있음."
-      },
-      {
-        "name": "Biogen (Tysabri, Tecfidera)",
-        "differentiation": "다발성 경화증 치료제 시장에서 다양한 포트폴리오를 보유하고 있으며, 오랜 기간 시장을 선도해왔음."
-      }
-    ],
-    "porter_five_forces": {
-      "new_entrants": "medium (바이오 의약품 개발의 높은 R&D 비용과 규제 장벽이 존재하나, 혁신적인 치료제 개발 시 진입 가능성은 상존)",
-      "substitutes": "medium (다발성 경화증 치료제는 다양한 기전의 경구용, 주사제 등이 존재하며, 환자 상태에 따라 대체 가능성이 있음)",
-      "buyer_power": "medium (환자 및 의료기관은 치료 효과, 부작용, 투여 편의성 등을 고려하여 선택하며, 보험사의 약가 협상력도 존재)",
-      "supplier_power": "low (원료의약품 및 제조 공정의 공급업체는 다변화되어 있으며, 특정 공급업체에 대한 의존도가 낮음)",
-      "rivalry": "high (다발성 경화증 치료제 시장은 Roche, Novartis, Sanofi, Biogen 등 다수의 대형 제약사가 경쟁하고 있으며, 신약 개발 경쟁이 치열함)"
-    },
+    "tam_estimate_usd_b": "추정 불가 (LLM 미가동)",
+    "tam_cagr_pct": "—",
+    "market_share_pct": "—",
     "competitive_advantages": [
-      "BRIUMVI의 6개월 1회 1시간 정맥주사라는 투여 편의성 (경쟁 약물 대비 짧은 주입 시간)",
-      "ULTIMATE I & II 임상 3상에서 teriflunomide 대비 우월한 연간 재발률 감소 효과 입증",
-      "Christina Applegate와의 협력을 통한 'Next In MS™' 플랫폼으로 환자 인식 제고 및 브랜드 인지도 강화",
-      "Neuraxpharm과의 파트너십을 통한 유럽 시장으로의 상업화 확장",
-      "피하주사형 ublituximab 개발을 통한 투여 편의성 개선 및 시장 경쟁력 강화 잠재력"
-    ],
-    "competitive_weaknesses": [
-      "다발성 경화증 치료제 시장에서 후발 주자로서 낮은 시장 점유율 및 브랜드 인지도",
-      "경쟁사 대비 제한적인 제품 포트폴리오 및 파이프라인 (현재 BRIUMVI에 대한 의존도가 높음)",
-      "대형 제약사에 비해 상대적으로 작은 영업 및 마케팅 규모",
-      "경쟁 약물 대비 장기적인 안전성 및 유효성 데이터 부족 (신규 출시 약물의 한계)",
-      "글로벌 상업화 경험 및 인프라 부족 (미국 외 지역은 파트너십에 의존)"
+      "Healthcare / Biotechnology 카테고리 — yfinance peer 비교 권장"
     ]
   },
   "category_d_thesis": {
     "rs_rating": 91,
-    "score": 65.1,
+    "score": 65.5,
     "vcp_quality": 0.0,
     "stage": 2,
     "stage_name": "Advancing",
-    "peg_ratio": 0.15,
-    "trailing_pe": 102.04478,
-    "forward_pe": 26.776798,
-    "ev_to_ebitda": 50.913,
-    "price_to_sales": 11.510808,
+    "peg_ratio": 0.16,
+    "trailing_pe": 105.19403,
+    "forward_pe": 31.116999,
+    "ev_to_ebitda": 52.444,
+    "price_to_sales": 11.866049,
     "stop_loss_pct": -7.0,
-    "outperform_1y_vs_nasdaq": 110.34,
-    "outperform_6m_vs_nasdaq": 88.5,
-    "outperform_1m_vs_nasdaq": 32.06,
-    "lynch_category": "Stalwart",
-    "moat_type": "Intangible Assets",
-    "moat_evidence": [
-      "BRIUMVI는 FDA 승인을 받은 다발성 경화증(RMS) 치료제로, 임상 3상 시험(ULTIMATE I & II)에서 테리플루노마이드 대비 우월성을 입증했습니다.",
-      "BRIUMVI는 24주마다 1시간 투여라는 편리한 투여 스케줄을 제공하여 환자 순응도를 높일 수 있습니다.",
-      "Christina Applegate과의 'Next In MS™' 플랫폼 협업은 브랜드 인지도와 환자 참여를 높이는 데 기여하고 있습니다."
-    ],
-    "moat_durability_years": "5~10년",
-    "new_trigger": "BRIUMVI 유럽 출시 및 피하주사 제형 임상 3상 개시",
-    "bull_case": "BRIUMVI의 글로벌 시장 침투 가속화 및 피하주사 제형 성공적 출시로 매출 급증",
-    "base_case": "BRIUMVI의 미국 및 유럽 시장 점유율 점진적 확대와 파이프라인 개발 지속으로 안정적인 성장 예상",
-    "bear_case": "BRIUMVI의 경쟁 심화로 인한 시장 점유율 하락 및 파이프라인 개발 지연 또는 실패로 성장 동력 상실",
-    "key_metrics_to_watch": [
-      "BRIUMVI 매출 성장률",
-      "BRIUMVI 유럽 시장 침투율",
-      "피하주사 ublituximab 임상 3상 결과"
-    ]
+    "outperform_1y_vs_nasdaq": 124.3,
+    "outperform_6m_vs_nasdaq": 81.44,
+    "outperform_1m_vs_nasdaq": 18.38,
+    "lynch_category": "Stalwart"
   },
   "category_e_risks": {
     "top_risks": [
       {
-        "category": "경쟁",
-        "description": "BRIUMVI가 경쟁 제품 대비 효능, 안전성, 편의성 등에서 우위를 점하지 못하거나, 시장에 먼저 출시된 경쟁 제품으로 인해 시장 점유율 확보에 어려움을 겪을 수 있습니다.",
-        "severity": "high"
-      },
-      {
-        "category": "고객집중도",
-        "description": "BRIUMVI가 의사, 환자, 보험사 등 의료 커뮤니티로부터 광범위한 시장 수용을 얻지 못하면 제품 판매 수익이 제한될 수 있습니다.",
-        "severity": "high"
-      },
-      {
-        "category": "재무",
-        "description": "BRIUMVI의 시장 수용도가 낮거나 예상 매출을 달성하지 못할 경우, 수익성이 저하되어 재무 상태에 부정적인 영향을 미칠 수 있습니다.",
-        "severity": "high"
-      },
-      {
-        "category": "규제",
-        "description": "규제 당국의 시판 후 요구사항(예: 4상 임상시험, 안전성 감시)을 충족하지 못하거나, 제품 라벨링 제한 또는 승인 취소 등의 조치를 받을 수 있습니다.",
+        "category": "10-K Item 1A",
+        "description": "If any of the following risks occur, our business, financial condition or operating results could be materially harmed.",
         "severity": "medium"
       },
       {
-        "category": "거시",
-        "description": "면역억제제에 대한 전 세계적인 건강 우려(예: 바이러스 감염 위험 증가)가 BRIUMVI의 상업적 잠재력에 부정적인 영향을 미칠 수 있습니다.",
+        "category": "10-K Item 1A",
+        "description": "Additional risks not currently known to us or that we currently deem to be immaterial may adversely impact our business in the future.",
         "severity": "medium"
       },
       {
-        "category": "거버넌스",
-        "description": "회사는 상업화 경험이 제한적이며, 바이오 제약 산업에서 의약품 상업화와 관련된 위험을 성공적으로 극복할 능력이 불확실합니다.",
+        "category": "10-K Item 1A",
+        "description": "BRIUMVI, as well as other drugs that we may bring to the market in the future, may not gain market acceptance by physicians, patients, third-party payors and others in the healthcare community.",
         "severity": "medium"
       },
       {
-        "category": "공급망",
-        "description": "제품의 안정적인 공급을 유지하지 못하거나 제조 공정상의 문제 발생 시 시장 수요를 충족시키지 못할 수 있습니다.",
-        "severity": "low"
+        "category": "10-K Item 1A",
+        "description": "As a result, we may not generate significant revenues or meet our revenue and operating expenses projections or guidance and may not become profitable.",
+        "severity": "medium"
+      },
+      {
+        "category": "10-K Item 1A",
+        "description": "These or other similar concerns may impact the commercial potential for BRIUMVI and other immunosuppressive products that we have in development.",
+        "severity": "medium"
+      },
+      {
+        "category": "10-K Item 1A",
+        "description": "Although we believe our estimates are reasonable, many factors may limit their accuracy.",
+        "severity": "medium"
       }
     ],
-    "inversion_scenarios": [
-      "BRIUMVI가 시장에서 경쟁 제품에 밀려 매출이 급감하고, 후속 파이프라인 개발도 실패하여 회사의 재정적 지속 가능성이 상실됩니다.",
-      "규제 당국이 BRIUMVI의 안전성 또는 효능에 대한 중대한 우려를 제기하며 시판 승인을 취소하거나 판매를 크게 제한하여 회사의 주력 제품이 시장에서 퇴출됩니다.",
-      "예상치 못한 심각한 부작용이 발견되어 BRIUMVI에 대한 부정적인 여론이 형성되고, 이로 인해 제품 판매가 중단되며 회사의 평판이 치명적으로 손상됩니다."
-    ],
     "exit_signals": [
-      "BRIUMVI의 분기별 매출이 예상치를 지속적으로 하회하고 시장 점유율이 감소하는 추세가 2분기 이상 지속될 경우.",
-      "FDA 또는 기타 주요 규제 기관이 BRIUMVI의 시판 승인을 취소하거나, 라벨링에 심각한 제한을 추가하여 상업적 가치가 크게 하락할 경우.",
-      "경쟁사의 신약이 BRIUMVI 대비 월등한 효능 또는 안전성 데이터를 발표하며 시장을 빠르게 잠식하는 것이 확인될 경우."
+      "데일리 스캔에서 detected=False 로 전환 (룰 깨짐)",
+      "EX1: -8% 초기 손절 라인 도달",
+      "EX5: 피크에서 -15% 트레일링",
+      "EX7: 단일세션 -10%↓ 급락"
     ]
   },
   "wikipedia_summary": "",
   "translated_at": {
-    "GoogleWebTranslator": "2026-12-03T21:37:01.936606+00:00"
+    "GoogleWebTranslator": "2026-12-04T11:17:02.612446+00:00"
   }
 }
