@@ -4,46 +4,64 @@
   "market": "US",
   "sector": "Consumer Cyclical",
   "industry": "Specialty Retail",
-  "generated_at": "2026-11-12T03:43:38.146415+00:00",
+  "generated_at": "2026-12-05T03:50:30.550722+00:00",
   "primary_passed": 12,
   "primary_total": 13,
-  "llm_status": "desk-research (no LLM): rate-limited (429)",
+  "llm_status": "ok",
   "yf_metadata": {
-    "market_cap": 22054965248,
-    "shares_outstanding": 209727698,
+    "market_cap": 22037884928,
+    "shares_outstanding": 208672334,
     "employees": 82000,
     "country": "United States",
     "website": "https://corporate.bestbuy.com",
-    "beta": 1.208
+    "beta": 1.168
   },
   "category_a_business": {
-    "overview": "Best Buy Co., Inc. offers technology products and solutions in the United States, Canada, and internationally. The company provides computing and mobile phone products, such as desktops, notebooks, and peripherals; mobile phones comprising related mobile network carrier commissions; networking products; tablets covering e-readers; smartwatches; and consumer electronics consisting of digital imaging, health and fitness products, portable audio comprising headphones and portable speakers, and smart home products, as well as home theaters that includes home theater accessories, soundbars, and tel",
-    "business_model": "Best Buy Co., Inc.",
+    "overview": "미국과 캐나다를 중심으로 가전제품, 컴퓨팅 기기, 기술 솔루션을 제공하는 글로벌 선도 가전 유통 기업입니다.",
+    "milestones": [
+      "1966: 리차드 슐츠 등에 의해 오디오 전문점 'Sound of Music'으로 설립",
+      "1983: 사명을 'Best Buy'로 변경하고 가전제품 중심으로 사업 확장",
+      "1989: 'Concept II' 매장 도입을 통해 대형 창고형 매장 모델 구축",
+      "2001: 기술 지원 및 수리 서비스 제공 업체인 'Geek Squad' 인수",
+      "2018: 옴니채널 전략 강화 및 디지털 전환 추진",
+      "2021: 헬스케어 부문 확장(Lively 인수 등)으로 원격 의료 및 고령층 케어 진출"
+    ],
+    "business_model": "온·오프라인 옴니채널과 멤버십 및 수리·설치 서비스를 통해 가전 및 기술 제품을 판매하여 수익을 창출합니다.",
+    "revenue_streams": [
+      "컴퓨팅 및 모바일폰 판매",
+      "가전제품(대형 및 소형) 판매",
+      "소비자가전 및 엔터테인먼트 기기 판매",
+      "멤버십, 기술 지원 및 수리 등 서비스",
+      "설치, 배송 및 보증 관련 서비스",
+      "광고 및 마켓플레이스 수수료"
+    ],
+    "value_chain_position": "Downstream + 제조사로부터 가전 및 기술 제품을 소싱하여 온·오프라인 매장 및 옴니채널 서비스를 통해 최종 소비자에게 판매",
     "products": [
-      "technology products and solutions in the United States, Canada, and internationally",
-      "computing and mobile phone products, such as desktops, notebooks, and peripherals",
-      "appliances, such as dishwashers, laundry, ovens, refrigerators, blenders, coffee makers, vacuums, and personal care",
-      "delivery, installation, marketplace commissions, memberships, repair, set-up, technical support, health-related, and war",
-      "its products through stores and websites under the Best Buy, Best Buy Ads, Best Buy Business, Best Buy Essentials, Best"
+      "컴퓨터, 태블릿 및 모바일폰",
+      "TV, 홈시어터 및 오디오 제품",
+      "대형 및 소형 가전제품",
+      "게임, 엔터테인먼트 및 스마트홈 기기",
+      "Geek Squad 기술 지원 및 수리 서비스",
+      "My Best Buy 멤버십 및 보증 서비스"
     ],
     "channels": [
-      "B2C / Retail"
+      "B2C 온라인 이커머스 (bestbuy.com, bestbuy.ca)",
+      "B2C 오프라인 리테일 매장",
+      "D2C 방문 설치 및 인홈(In-home) 서비스",
+      "B2B 비즈니스 판매"
     ],
-    "wikipedia_excerpt": "Best Buy Co., Inc. is an American multinational consumer electronics retailer headquartered in Richfield, Minnesota. Originally founded by Richard M. Schulze and James Wheeler in 1966 as an audio specialty store called Sound of Music, it was rebranded under its current name with an emphasis on consumer electronics in 1983.",
-    "milestones": [
-      "1966: as an audio specialty store called Sound of Music, it was rebranded under its current name with an e"
-    ]
+    "key_customers": "특정 대형 고객에 대한 의존도가 낮고 일반 대중 및 가구 소비자를 대상으로 하는 B2C 분산형 고객 구조"
   },
   "category_b_financials": {
-    "roe": 0.43,
-    "roa": 0.07,
+    "roe": 0.5,
+    "roa": 0.06,
     "profit_margin": 0.03,
     "operating_margin": 0.04,
     "gross_margin": 0.23,
-    "revenue_growth_ttm": 0.04,
-    "earnings_growth_ttm": 0.7,
-    "dividend_yield": 3.69,
-    "payout_ratio": 0.64,
+    "revenue_growth_ttm": 0.06,
+    "earnings_growth_ttm": 1.51,
+    "dividend_yield": 3.68,
+    "payout_ratio": 0.55,
     "annual_revenue": [
       41691000000.0,
       41528000000.0,
@@ -110,78 +128,139 @@
       "2025-10-31",
       "2025-07-31"
     ],
-    "eps_qoq_yoy_pct": 69.4,
-    "sales_yoy_pct": 3.6,
+    "eps_qoq_yoy_pct": 152.1,
+    "sales_yoy_pct": 5.8,
     "ni_cagr_3y_pct": -9.01,
-    "roe_pct": 43.13
+    "roe_pct": 50.48
   },
   "category_c_market": {
-    "tam_estimate_usd_b": "추정 불가 (LLM 미가동)",
-    "tam_cagr_pct": "—",
-    "market_share_pct": "—",
+    "tam_estimate_usd_b": "약 450~500 billion USD (미국 및 캐나다 소비자 가전, 컴퓨팅, 모바일, 가전제품 소매 시장 규모 기준, industry estimates)",
+    "tam_cagr_pct": "2.5% ~ 4.0% (향후 3~5년, 기술 교체 주기 및 스마트홈/헬스케어 기기 수요 기반 추정)",
+    "growth_drivers": [
+      "AI PC 및 차세대 스마트폰 등 신기술 도입에 따른 기기 업그레이드 수요",
+      "고령화 추세에 맞춘 Best Buy Health 및 원격 헬스케어 서비스 확장",
+      "옴니채널(온라인, 오프라인 매장, 인홈 서비스) 통합 경험 강화",
+      "멤버십 프로그램(My Best Buy Memberships)을 통한 고객 충성도 및 반복 매출 증대"
+    ],
+    "market_share_pct": "약 6% ~ 8% (미국 소비자 가전 및 가구 전문 소매 시장 내 추정 점유율)",
+    "competitors": [
+      {
+        "name": "Amazon",
+        "differentiation": "압도적인 온라인 플랫폼, 광범위한 상품 구색, 빠른 배송 인프라"
+      },
+      {
+        "name": "Walmart",
+        "differentiation": "대형 할인마트 기반의 가격 경쟁력과 전국적인 오프라인 매장망"
+      },
+      {
+        "name": "Costco",
+        "differentiation": "회원제 기반 창고형 할인매장으로 가전 및 IT 제품의 높은 가성비 제공"
+      },
+      {
+        "name": "Target",
+        "differentiation": "라이프스타일 중심의 매장 디자인과 편리한 옴니채널(Drive Up 등) 쇼핑 경험"
+      }
+    ],
+    "porter_five_forces": {
+      "new_entrants": "medium - 막대한 물류 인프라, 공급망 관계, 옴니채널 구축 비용이 진입 장벽으로 작용하나 이커머스 신규 진입은 가능",
+      "substitutes": "medium - 디지털 서비스 및 스트리밍 플랫폼의 보편화로 하드웨어 구매 성향에 일부 영향",
+      "buyer_power": "high - 소비자가 온라인을 통해 가격 비교를 쉽게 하고 대체 유통채널이 풍부함",
+      "supplier_power": "medium - 주요 가전 및 IT 제조사(Apple, Samsung 등)의 영향력이 크지만 Best Buy의 유통 채널 중요성도 공존",
+      "rivalry": "high - 대형 이커머스 기업 및 전통 종합 소매업체들과의 가격, 서비스 경쟁이 치열함"
+    },
     "competitive_advantages": [
-      "Consumer Cyclical / Specialty Retail 카테고리 — yfinance peer 비교 권장"
+      "Geek Squad를 통한 전문적인 기술 지원, 설치 및 인홈(In-home) 서비스 역량",
+      "온라인, 오프라인 매장, 가정 방문을 아우르는 차별화된 옴니채널 플랫폼",
+      "컴퓨팅, 가전, 모바일 등 주요 기술 카테고리에서 오랜 기간 구축해 온 브랜드 신뢰도",
+      "Best Buy Health 및 Pacific Kitchen and Home 등 틈새 시장을 공략하는 전문화된 브랜드 포트폴리오"
+    ],
+    "competitive_weaknesses": [
+      "아마존 등 대형 이커머스 플레이어와의 가격 경쟁력 열위 가능성",
+      "거시경제 변동 및 가전 제품 교체 주기에 민감하게 노출된 사업 구조",
+      "전통적인 오프라인 매장 운영에 따른 높은 고정비 부담",
+      "홀리데이 시즌(4분기)에 편중된 계절적 매출 구조"
     ]
   },
   "category_d_thesis": {
-    "rs_rating": 80,
-    "score": 64.1,
+    "rs_rating": 71,
+    "score": 63.7,
     "vcp_quality": 0.0,
     "stage": 2,
     "stage_name": "Advancing",
-    "peg_ratio": 1.8497,
-    "trailing_pe": 17.324547,
-    "forward_pe": 14.568548,
-    "ev_to_ebitda": 9.086,
-    "price_to_sales": 0.5226171,
+    "peg_ratio": 1.7235,
+    "trailing_pe": 15.06562,
+    "forward_pe": 14.316875,
+    "ev_to_ebitda": 9.141,
+    "price_to_sales": 0.51532525,
     "stop_loss_pct": -7.0,
-    "outperform_1y_vs_nasdaq": 33.49,
-    "outperform_6m_vs_nasdaq": 97.49,
-    "outperform_1m_vs_nasdaq": 25.94,
-    "lynch_category": "Slow Grower"
+    "outperform_1y_vs_nasdaq": 46.43,
+    "outperform_6m_vs_nasdaq": 57.08,
+    "outperform_1m_vs_nasdaq": 10.21,
+    "lynch_category": "Slow Grower",
+    "moat_type": "Switching Costs",
+    "moat_evidence": [
+      "Geek Squad를 통한 전문적인 기술 지원 및 홈 서비스로 차별화된 고객 유지 효과 확보",
+      "온·오프라인 옴니채널과 멤버십(My Best Buy Memberships) 프로그램을 통한 고객 록인(Lock-in) 구축",
+      "Best Buy Health 및 가전 설치 서비스를 통해 가정 내 지속적인 IT/헬스케어 생태계 통합 제공"
+    ],
+    "moat_durability_years": "5~10년",
+    "new_trigger": "AI PC 및 스마트 가전 등 신기술 도입에 따른 교체 주기 도래와 옴니채널 효율화",
+    "bull_case": "AI 가전 교체 주기의 본격화와 헬스케어 사업 확장을 통한 마진 개선으로 3년 내 주가 재평가 및 배당 매력 부각",
+    "base_case": "매출 성장은 정체되나 옴니채널 비용 절감과 자사주 매입 등을 통해 안정적인 14배 수준의 Fwd PE를 유지하며 지수 수익률에 수렴",
+    "bear_case": "경기 침체에 따른 고가 가전 소비 위축과 이커머스 경쟁 심화로 수익성이 악화되고 3년 NI CAGR 부진이 지속됨",
+    "key_metrics_to_watch": [
+      "동일점포 매출 성장률 (Comparable Sales)",
+      "온라인 및 앱(Digital) 채널 매출 비중",
+      "Geek Squad 및 멤버십 서비스 가입자 추이",
+      "영업이익률 (OPM) 및 재고 회전율"
+    ]
   },
   "category_e_risks": {
     "top_risks": [
       {
-        "category": "10-K Item 1A",
-        "description": "These risks could cause our future results to differ materially from historical results and from guidance we may provide regarding our expectations of future financial performance.",
+        "category": "거시",
+        "description": "인플레이션, 금리 변동, 고용 수준 등 거시경제적 압박은 소비자의 가처분 소득과 가전제품에 대한 재량적 지출을 감소시켜 재무 성과에 악영향을 미칠 수 있습니다.",
+        "severity": "high"
+      },
+      {
+        "category": "공급망",
+        "description": "중국, 멕시코 등 해외 공급망에 대한 높은 의존도로 인해 관세 인상, 무역 갈등, 지정학적 긴장이 발생할 경우 제품 원가 상승 및 물류 차질이 빚어질 수 있습니다.",
+        "severity": "high"
+      },
+      {
+        "category": "경쟁",
+        "description": "소비자 가전 시장 내 가격 경쟁이 치열하며, 공급업체의 가격 인상 압박을 판매가에 온전히 전용하지 못할 경우 마진이 축소될 수 있습니다.",
         "severity": "medium"
       },
       {
-        "category": "10-K Item 1A",
-        "description": "There may be others that we have not identified or that we have deemed to be immaterial.",
+        "category": "거시",
+        "description": "기후 변화로 인한 자연재해 및 극단적 날씨가 캘리포니아, 텍사스, 플로리다 등 주요 시장에서 발생할 경우 매장 운영이 중단되고 물류 차질이 발생할 수 있습니다.",
         "severity": "medium"
       },
       {
-        "category": "10-K Item 1A",
-        "description": "External Risks Macroeconomic pressures may adversely affect consumer spending and our financial results.",
+        "category": "공급망",
+        "description": "홍해, 파나마 운하 등 주요 해상 무역 루로의 차단 및 지정학적 충돌은 배송 시간과 운송 비용을 증가시켜 운영 효율성을 저하시킬 수 있습니다.",
         "severity": "medium"
       },
       {
-        "category": "10-K Item 1A",
-        "description": "Any decrease in consumer demand due to macroeconomic conditions may negatively impact our financial results.",
-        "severity": "medium"
-      },
-      {
-        "category": "10-K Item 1A",
-        "description": "We are subject to specific pressures that may increase our product prices, including high consumer demand, inflation, governmental actions (e.g., tariffs) and supply chain disruptions.",
-        "severity": "medium"
-      },
-      {
-        "category": "10-K Item 1A",
-        "description": "Additionally, price increases in the products we purchase for resale may require us to adjust our sales prices.",
-        "severity": "medium"
+        "category": "재무",
+        "description": "생활비 상승과 인플레이션 압박으로 인해 경쟁력 있는 임금 및 복리후생 제공 비용이 증가하여 전반적인 운영 비용에 부담을 줄 수 있습니다.",
+        "severity": "low"
       }
     ],
+    "inversion_scenarios": [
+      "극심한 글로벌 무역 전쟁 및 대중국 관세 폭탄으로 인해 핵심 가전제품의 조달 비용이 감당 불가능할 정도로 폭등하는 경우",
+      "장기 경기 침체와 소비 심리 악화로 인해 소비자들이 가전제품 업그레이드 및 멤버십 서비스를 대거 포기하여 매출이 급감하는 경우",
+      "주요 물류 허브 및 공급망의 구조적 붕괴로 인해 핵심 제품의 만성적 품귀 현상이 발생하고 시장 점유율을 경쟁사에 완전히 빼앗기는 경우"
+    ],
     "exit_signals": [
-      "데일리 스캔에서 detected=False 로 전환 (룰 깨짐)",
-      "EX1: -8% 초기 손절 라인 도달",
-      "EX5: 피크에서 -15% 트레일링",
-      "EX7: 단일세션 -10%↓ 급락"
+      "핵심 제품군 및 멤버십 서비스(My Best Buy Plus/Total)의 가입자 수와 고객 유지율이 지속적으로 2개 분기 이상 하락할 때",
+      "관세 및 공급망 비용 상승분을 판매 가격에 반영하지 못해 총이익률(Gross Margin)이 구조적으로 하락 추세에 진입할 때",
+      "주요 거시경제 지표 악화와 소비재 수요 감소로 인해 연간 가이던스를 연속으로 하향 조정할 때"
     ]
   },
   "wikipedia_summary": "Best Buy Co., Inc. is an American multinational consumer electronics retailer headquartered in Richfield, Minnesota. Originally founded by Richard M. Schulze and James Wheeler in 1966 as an audio specialty store called Sound of Music, it was rebranded under its current name with an emphasis on consumer electronics in 1983.",
   "translated_at": {
-    "GoogleWebTranslator": "2026-12-04T11:15:56.062972+00:00"
+    "GoogleWebTranslator": "2026-12-05T03:50:45.200684+00:00"
   }
 }

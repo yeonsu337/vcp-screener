@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:15:42.147757+00:00",
+  "generated_at": "2026-12-05T03:50:37.141402+00:00",
   "schema_version": 1,
   "thresholds": {
     "winner_big_pct": 50.0,
@@ -16,11 +16,11 @@
     "losers": 3
   },
   "performance": {
-    "win_rate_pct": 61.7,
-    "profit_factor": 3.25,
-    "expectancy": 6.53,
-    "avg_winner_pct": 15.29,
-    "avg_loser_pct": -7.58,
+    "win_rate_pct": 59.6,
+    "profit_factor": 3.23,
+    "expectancy": 6.5,
+    "avg_winner_pct": 15.81,
+    "avg_loser_pct": -7.21,
     "best": {
       "ticker": "VLO",
       "return_pct": 91.6
@@ -29,8 +29,8 @@
       "ticker": "ERAS",
       "return_pct": -40.4
     },
-    "avg_holding_winner_days": 61.8,
-    "avg_holding_loser_days": 31.6
+    "avg_holding_winner_days": 63.8,
+    "avg_holding_loser_days": 30.3
   },
   "exit_breakdown": {
     "EX0_unknown": 8,
@@ -49,135 +49,37 @@
       },
       {
         "primary_passed": 12,
-        "trades": 2,
-        "avg_return_pct": 26.27,
-        "win_rate_pct": 100.0
+        "trades": 1,
+        "avg_return_pct": -0.57,
+        "win_rate_pct": 0.0
       }
     ],
     "rule_hit_rate_diff": [],
-    "big_winners_common_rules": [
-      {
-        "rule_id": "A1_ud_vol_ratio",
-        "rule_name": "U/D Volume Ratio ≥ 1.0 (50d)",
-        "passed_count": 1,
-        "passed_pct": 50.0
-      },
-      {
-        "rule_id": "B1_price_above_150_200",
-        "rule_name": "Price > SMA150 & SMA200",
-        "passed_count": 1,
-        "passed_pct": 50.0
-      },
-      {
-        "rule_id": "B2_sma150_gt_sma200",
-        "rule_name": "SMA150 > SMA200",
-        "passed_count": 1,
-        "passed_pct": 50.0
-      },
-      {
-        "rule_id": "B3_sma50_gt_150_200",
-        "rule_name": "SMA50 > SMA150 & SMA200",
-        "passed_count": 1,
-        "passed_pct": 50.0
-      },
-      {
-        "rule_id": "B4_price_above_sma50",
-        "rule_name": "Price > SMA50",
-        "passed_count": 1,
-        "passed_pct": 50.0
-      },
-      {
-        "rule_id": "B5_sma200_rising_5mo",
-        "rule_name": "200d SMA rising 4-5 months",
-        "passed_count": 1,
-        "passed_pct": 50.0
-      },
-      {
-        "rule_id": "B6_30pct_above_52w_low",
-        "rule_name": "≥ 30% above 52W low",
-        "passed_count": 1,
-        "passed_pct": 50.0
-      },
-      {
-        "rule_id": "B7_within_25pct_high",
-        "rule_name": "Within 25% of 52W high",
-        "passed_count": 1,
-        "passed_pct": 50.0
-      },
-      {
-        "rule_id": "B8_within_10pct_high",
-        "rule_name": "Within 10% of 52W high (bonus)",
-        "passed_count": 1,
-        "passed_pct": 50.0
-      },
-      {
-        "rule_id": "B9_stage2",
-        "rule_name": "Weinstein Stage 2 (Advancing)",
-        "passed_count": 1,
-        "passed_pct": 50.0
-      },
-      {
-        "rule_id": "R1_rs_70",
-        "rule_name": "RS Rating ≥ 70 (Minervini gate)",
-        "passed_count": 1,
-        "passed_pct": 50.0
-      },
-      {
-        "rule_id": "V2_short_term_tightening",
-        "rule_name": "Near-term volatility tightening (30d/60d < 1.0)",
-        "passed_count": 1,
-        "passed_pct": 50.0
-      },
-      {
-        "rule_id": "L1_liquidity_gate",
-        "rule_name": "Daily $ volume ≥ market threshold",
-        "passed_count": 1,
-        "passed_pct": 50.0
-      },
-      {
-        "rule_id": "L2_liquidity_50m",
-        "rule_name": "Daily $ volume ≥ 2.5× threshold (institutional)",
-        "passed_count": 1,
-        "passed_pct": 50.0
-      },
-      {
-        "rule_id": "L3_share_volume",
-        "rule_name": "Avg shares ≥ 400K (50d)",
-        "passed_count": 1,
-        "passed_pct": 50.0
-      }
-    ],
+    "big_winners_common_rules": [],
     "loser_threshold_pct": -10.0,
     "big_winner_threshold_pct": 50.0
   },
   "sector_breakdown": [
     {
       "sector": "Unknown",
-      "trades": 45,
-      "win_rate_pct": 60.0,
-      "avg_return_pct": 5.65,
+      "trades": 46,
+      "win_rate_pct": 60.9,
+      "avg_return_pct": 6.66,
       "best_return_pct": 91.6
-    },
-    {
-      "sector": "Healthcare",
-      "trades": 1,
-      "win_rate_pct": 100.0,
-      "avg_return_pct": 50.94,
-      "best_return_pct": 50.9
     },
     {
       "sector": "Consumer Cyclical",
       "trades": 1,
-      "win_rate_pct": 100.0,
-      "avg_return_pct": 1.6,
-      "best_return_pct": 1.6
+      "win_rate_pct": 0.0,
+      "avg_return_pct": -0.57,
+      "best_return_pct": -0.6
     }
   ],
   "market_breakdown": {
     "US": {
       "trades": 38,
-      "win_rate_pct": 55.3,
-      "avg_return_pct": 3.78
+      "win_rate_pct": 52.6,
+      "avg_return_pct": 3.75
     },
     "KR": {
       "trades": 6,
@@ -192,62 +94,60 @@
   },
   "rs_distribution": {
     "winner_avg_rs": 83.8,
-    "loser_avg_rs": 82.5,
-    "winner_n": 29,
-    "loser_n": 18
+    "loser_avg_rs": 82.4,
+    "winner_n": 28,
+    "loser_n": 19
   },
   "time_curve": [
     {
       "day": 1,
       "trades": 47,
-      "avg_return_pct": 6.53,
-      "winners_pct": 61.7
+      "avg_return_pct": 6.5,
+      "winners_pct": 59.6
     },
     {
       "day": 5,
       "trades": 47,
-      "avg_return_pct": 6.53,
-      "winners_pct": 61.7
+      "avg_return_pct": 6.5,
+      "winners_pct": 59.6
     },
     {
       "day": 21,
       "trades": 35,
-      "avg_return_pct": 10.16,
+      "avg_return_pct": 10.19,
       "winners_pct": 74.3
     },
     {
       "day": 63,
       "trades": 9,
-      "avg_return_pct": 26.83,
+      "avg_return_pct": 26.93,
       "winners_pct": 77.8
     }
   ],
   "llm_insights": {
-    "generated_at": "2026-11-27T04:49:23.498926+00:00",
+    "generated_at": "2026-12-05T03:50:37.141371+00:00",
     "winner_patterns": [
-      "RS 90 이상 고평가 종목 다수",
-      "미국 시장 종목이 수익률 상위권에 다수 포진",
-      "홀딩 기간 200일 내외 장기 보유 시 고수익 가능성",
-      "한국 시장 종목은 단기 고수익 후 청산 경향",
-      "EX6_absent가 다수, 시스템 외 청산 또는 미청산"
+      "승자 탑10 평균 보유기간 76.5일로 장기 추세 추종에 유리함",
+      "RS Rating 평균 89로 시장 주도주 특성 명확히 반영",
+      "미국과 한국 시장 모두에서 높은 수익률 달성 사례 존재",
+      "EX6_absent 청산 유형이 다수 포함되어 추세 연장 확인",
+      "[가설] 충분한 볼륨 기반의 변동성 축소 패턴(VCP) 완성 직후 진입"
     ],
     "loser_traps": [
-      "RS 99 종목도 큰 손실 가능성 (ERAS)",
-      "8% 손절매 규칙(EX1)이 자주 발동",
-      "50일 이동평균선 이탈(EX4)이 손실 청산의 주요 원인",
-      "홀딩 기간 10~20일 내 단기 손실 발생 빈번",
-      "RS 70대 종목에서 손실 발생 다수"
+      "패자 탑10 중 다수가 EX1_stop_8pct로 빠르게 손절됨",
+      "보유기간이 평균 20.8일로 승자에 비해 현저히 짧음",
+      "RS Rating이 73까지 하락한 종목에서 손실 발생",
+      "EX4_50dma_break로 인한 50일 이평선 이탈 손절 빈번",
+      "[가설] 가짜 돌파(False Breakout) 구간 진입으로 인한 노이즈 손실"
     ],
     "rule_suggestions": [
-      "RS 90 이상 종목에 대한 추가 분석 필요",
-      "8% 손절매 규칙의 유효성 재검토 또는 조정",
-      "50일 이평선 이탈 시 매도 규칙 강화",
-      "홀딩 기간 20일 미만 손실 종목 패턴 분석",
-      "EX6_absent 청산 사유에 대한 추적 시스템 도입"
+      "RS Rating 최소 기준을 85 이상으로 상향 조정 필요",
+      "EX1 손절폭(8%) 도달 전 거래량 기반 필터 강화 [가설]",
+      "50일 이평선 이탈(EX4) 전 선제적 트레일링 스탑 적용 검토",
+      "섹터 데이터 다양화 및 섹터별 모멘텀 강도 필터 추가"
     ],
     "model": "gemini-2.5-flash",
-    "trades_analyzed": 46,
-    "last_error": "gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAV"
+    "trades_analyzed": 47
   },
   "data_status": {
     "exited_trades_count": 44,
