@@ -1,11 +1,11 @@
 {
   "ticker": "BOX",
   "metrics": {
-    "eps_ttm": 0.69,
-    "eps_forward": 1.74,
-    "pe_ttm": 72.65,
-    "pe_forward": 28.82,
-    "market_cap": 6928643072.0,
+    "eps_ttm": 0.81,
+    "eps_forward": 1.71,
+    "pe_ttm": 61.54,
+    "pe_forward": 29.09,
+    "market_cap": 6889943040.0,
     "roe": 0.75,
     "roa": 0.05,
     "profit_margin": 0.12,
@@ -29,10 +29,10 @@
       "2022-01-31"
     ],
     "revenue": [
-      1177253000.0,
-      1090130000.0,
-      1037741000.0,
-      990874000.0,
+      null,
+      null,
+      null,
+      null,
       null
     ],
     "gross_profit": [
@@ -50,10 +50,10 @@
       null
     ],
     "operating_margin": [
-      7.07,
-      7.31,
-      4.89,
-      3.72,
+      null,
+      null,
+      null,
+      null,
       null
     ],
     "net_income": [
@@ -64,10 +64,10 @@
       null
     ],
     "eps": [
-      0.58,
-      1.36,
-      0.67,
-      0.06,
+      null,
+      null,
+      null,
+      null,
       null
     ],
     "total_assets": [
@@ -183,9 +183,9 @@
       null
     ],
     "revenue_yoy": [
-      8.0,
-      5.0,
-      4.7,
+      null,
+      null,
+      null,
       null,
       null
     ],
@@ -197,9 +197,9 @@
       null
     ],
     "eps_yoy": [
-      -57.4,
-      103.0,
-      1016.7,
+      null,
+      null,
+      null,
       null,
       null
     ],
@@ -220,11 +220,18 @@
       "2025-07-31"
     ],
     "revenue": [
-      321147000.0,
-      305941000.0,
-      305875000.0,
-      301107000.0,
-      293999000.0
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ],
     "net_income": [
       19221000.0,
@@ -234,11 +241,18 @@
       13445000.0
     ],
     "eps": [
-      0.09,
-      0.08,
-      0.47,
-      0.05,
-      0.05
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ],
     "gross_profit": [
       253965000.0,
@@ -255,11 +269,11 @@
       20578000.0
     ],
     "operating_margin": [
-      10.16,
-      8.97,
-      10.2,
-      8.32,
-      7.0
+      null,
+      null,
+      null,
+      null,
+      null
     ],
     "total_debt": [
       525358000.0,
@@ -379,14 +393,28 @@
       null
     ],
     "eps_yoy": [
-      80.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null,
       null,
       null
     ],
     "revenue_yoy": [
-      9.2,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null,
       null,

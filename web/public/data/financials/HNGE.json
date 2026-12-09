@@ -1,11 +1,11 @@
 {
   "ticker": "HNGE",
   "metrics": {
-    "eps_ttm": 4.02,
+    "eps_ttm": 3.69,
     "eps_forward": 3.27,
-    "pe_ttm": 29.53,
-    "pe_forward": 36.29,
-    "market_cap": 9648529408.0,
+    "pe_ttm": 33.24,
+    "pe_forward": 37.49,
+    "market_cap": 9967925248.0,
     "roe": 0.48,
     "roa": 0.11,
     "profit_margin": 0.21,
@@ -27,9 +27,11 @@
       "2023-12-31"
     ],
     "revenue": [
-      587860000.0,
-      390404000.0,
-      292730000.0
+      null,
+      null,
+      null,
+      null,
+      null
     ],
     "gross_profit": [
       468222000.0,
@@ -42,9 +44,9 @@
       -130514000.0
     ],
     "operating_margin": [
-      -92.94,
-      -8.17,
-      -44.59
+      null,
+      null,
+      null
     ],
     "net_income": [
       -528261000.0,
@@ -52,9 +54,11 @@
       -108141000.0
     ],
     "eps": [
-      -7.77,
-      -0.15,
-      -1.58
+      null,
+      null,
+      null,
+      null,
+      null
     ],
     "total_assets": [
       744761000.0,
@@ -137,8 +141,10 @@
       -68524000.0
     ],
     "revenue_yoy": [
-      50.6,
-      33.4,
+      null,
+      null,
+      null,
+      null,
       null
     ],
     "operating_income_yoy": [
@@ -147,8 +153,10 @@
       null
     ],
     "eps_yoy": [
-      5080.0,
-      -90.5,
+      null,
+      null,
+      null,
+      null,
       null
     ],
     "free_cf_yoy": [
@@ -166,11 +174,18 @@
       "2025-09-30"
     ],
     "revenue": [
-      234970000.0,
-      212817000.0,
-      182307000.0,
-      170726000.0,
-      154211000.0
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ],
     "net_income": [
       57398000.0,
@@ -180,11 +195,18 @@
       -1844000.0
     ],
     "eps": [
-      0.66,
-      0.52,
-      0.41,
-      0.37,
-      -0.02
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ],
     "gross_profit": [
       204330000.0,
@@ -201,11 +223,11 @@
       -6093000.0
     ],
     "operating_margin": [
-      21.42,
-      19.0,
-      17.59,
-      15.96,
-      -3.95
+      null,
+      null,
+      null,
+      null,
+      null
     ],
     "total_debt": [
       33878000.0,
@@ -337,14 +359,28 @@
       null
     ],
     "eps_yoy": [
-      -3400.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null,
       null,
       null
     ],
     "revenue_yoy": [
-      52.4,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null,
       null,

@@ -4,12 +4,12 @@
   "market": "US",
   "sector": "Financial Services",
   "industry": "Insurance - Property & Casualty",
-  "generated_at": "2026-11-25T05:17:59.202344+00:00",
-  "primary_passed": 12,
+  "generated_at": "2026-12-09T06:54:09.501994+00:00",
+  "primary_passed": 13,
   "primary_total": 13,
   "llm_status": "ok",
   "yf_metadata": {
-    "market_cap": 2941768704,
+    "market_cap": 2921836544,
     "shares_outstanding": 117248652,
     "employees": 652,
     "country": "United States",
@@ -17,34 +17,36 @@
     "beta": null
   },
   "category_a_business": {
-    "overview": "Slide Insurance Holdings는 미국에서 주택 소유자 및 콘도 보험을 제공하는 재산 및 상해 보험사입니다.",
+    "overview": "미국 내 주택 및 재산·상해 보험 서비스를 제공하는 보험 홀딩스 기업.",
     "milestones": [
       "2021: Slide Insurance Holdings, Inc. 설립",
-      "2022: 플로리다 주택 보험 시장 진출 및 정책 인수 시작",
-      "2022: St. Johns Insurance Company의 10만 건 이상의 정책 인수",
-      "2023: 재보험 및 보험 대행 서비스 확장",
-      "2023: 주요 재보험 프로그램 성공적으로 완료"
+      "2022: 영업 개시 및 첫 보험 계약 인수",
+      "2022: 플로리다주 등 해안 지역 전문 개인용 재산보험 인수 확대",
+      "2023: 재보험 및 보험 대행 서비스로 사업 포트폴리오 다각화",
+      "2024: 미국 내 영업 지역 및 고객 기반 확장 지속"
     ],
-    "business_model": "주택 소유자 및 콘도 보험 상품 판매를 통해 보험료를 수취하여 수익을 창출합니다.",
+    "business_model": "재산 및 상해 보험 계약을 인수하고 보험료와 재보험을 통해 수익 창출.",
     "revenue_streams": [
-      "보험료 수입 (주택 소유자 보험)",
-      "보험료 수입 (콘도 유닛 소유자 보험)",
-      "재보험 서비스 수수료",
+      "주택 소유자 보험료 수입",
+      "콘도미니엄 소유자 보험료 수입",
+      "상업용 주거용 보험료 수입",
+      "재보험 관련 수수료 및 서비스",
       "보험 대행 서비스 수수료"
     ],
-    "value_chain_position": "Downstream + 최종 소비자에게 직접 보험 상품을 판매하고 서비스를 제공합니다.",
+    "value_chain_position": "Midstream: 보험 상품을 직접 설계 및 인수하고 위험을 관리하는 원수보험사.",
     "products": [
+      "해안 지역 전문 개인용 재산보험",
       "주택 소유자 보험",
-      "콘도 유닛 소유자 보험",
-      "상업용 주거 보험",
-      "재보험 서비스",
-      "보험 대행 서비스"
+      "콘도미니엄 소유자 보험",
+      "상업용 주거용 보험",
+      "재보험 및 보험 대행 서비스"
     ],
     "channels": [
-      "B2C (직접 판매 및 에이전트)",
-      "B2B (재보험 서비스)"
+      "독립 보험 대리점(Independent Agents)",
+      "B2B 제휴 채널",
+      "직접 판매(D2C)"
     ],
-    "key_customers": "고객 집중도는 낮으며, 다수의 개인 주택 소유자 및 콘도 소유자가 고객입니다."
+    "key_customers": "개인 주택 소유자 및 상업용 주거 건물 소유주 등 다수의 분산된 고객층 대상."
   },
   "category_b_financials": {
     "roe": 0.51,
@@ -54,13 +56,14 @@
     "gross_margin": 0.65,
     "revenue_growth_ttm": 0.36,
     "earnings_growth_ttm": 0.38,
-    "dividend_yield": 1.1,
+    "dividend_yield": 1.13,
     "payout_ratio": 0.02,
     "annual_revenue": [
-      1155901000.0,
-      846814000.0,
-      468530000.0,
-      242432000.0
+      null,
+      null,
+      null,
+      null,
+      null
     ],
     "annual_operating_income": [
       null,
@@ -70,10 +73,11 @@
       null
     ],
     "annual_eps": [
-      3.36,
-      1.61,
-      0.7,
-      0.18
+      null,
+      null,
+      null,
+      null,
+      null
     ],
     "annual_free_cf": [
       794575000.0,
@@ -100,19 +104,31 @@
       "2022-12-31"
     ],
     "quarterly_eps": [
-      1.09,
-      1.06,
-      1.02,
       null,
-      0.79,
-      0.56
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ],
     "quarterly_revenue": [
-      361051000.0,
-      386817000.0,
-      389283000.0,
-      347007000.0,
-      265693000.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null
     ],
     "quarterly_periods": [
@@ -120,8 +136,7 @@
       "2026-06-30",
       "2026-03-31",
       "2025-12-31",
-      "2025-09-30",
-      "2025-06-30"
+      "2025-09-30"
     ],
     "eps_qoq_yoy_pct": 24.5,
     "sales_yoy_pct": 35.9,
@@ -129,145 +144,94 @@
     "roe_pct": 51.44
   },
   "category_c_market": {
-    "tam_estimate_usd_b": "약 $700B - $800B (미국 P&C 보험 시장 규모 추정치 기반, Slide는 플로리다 주택 보험에 집중하나 잠재적 확장 가능성 고려)",
-    "tam_cagr_pct": "3% - 5% (미국 P&C 보험 시장의 안정적인 성장률, 인플레이션 및 재산 가치 상승 요인)",
-    "growth_drivers": [
-      "플로리다 주택 보험 시장의 높은 수요 및 재보험 시장의 변동성으로 인한 기회",
-      "기술 기반의 효율적인 언더라이팅 및 클레임 처리 시스템 도입",
-      "기존 보험사들의 철수 또는 보험료 인상으로 인한 시장 공백 흡수",
-      "데이터 분석을 통한 리스크 관리 역량 강화 및 맞춤형 상품 제공",
-      "규제 환경 변화에 대한 유연한 대응 및 정책 입안자와의 협력"
-    ],
-    "market_share_pct": "플로리다 주택 보험 시장 내 2% - 3% (estimate)",
-    "competitors": [
-      {
-        "name": "Citizens Property Insurance Corporation",
-        "differentiation": "플로리다 주 정부가 지원하는 '최후의 보루' 보험사로, 민간 시장에서 보험을 찾기 어려운 경우의 대안"
-      },
-      {
-        "name": "Universal Insurance Holdings, Inc.",
-        "differentiation": "플로리다에 기반을 둔 대형 주택 보험사로, 광범위한 유통망과 브랜드 인지도를 보유"
-      },
-      {
-        "name": "Heritage Insurance Holdings, Inc.",
-        "differentiation": "플로리다를 포함한 남동부 지역에 집중하며, 자체 재보험 역량을 일부 보유"
-      },
-      {
-        "name": "State Farm",
-        "differentiation": "전국적인 규모의 대형 보험사로, 막대한 자본력과 다양한 상품 포트폴리오를 보유"
-      },
-      {
-        "name": "GEICO (Berkshire Hathaway)",
-        "differentiation": "주로 자동차 보험에 강하지만, 번들 상품을 통해 주택 보험 시장에도 영향력을 행사"
-      }
-    ],
-    "porter_five_forces": {
-      "new_entrants": "medium - 플로리다 시장의 높은 리스크와 규제 진입 장벽이 있으나, 기술 기반의 신규 플레이어 진입 가능성 존재",
-      "substitutes": "low - 주택 보험은 법적으로 요구되거나 주택 소유자에게 필수적인 상품으로, 직접적인 대체재가 거의 없음",
-      "buyer_power": "medium - 소비자는 여러 보험사의 견적을 비교할 수 있으며, 보험료에 민감하게 반응하지만, 특정 지역의 선택지는 제한적일 수 있음",
-      "supplier_power": "high - 재보험 시장의 공급자(재보험사)는 SLDE와 같은 직접 보험사의 사업 모델에 큰 영향을 미치며, 재보험료 협상력이 높음",
-      "rivalry": "high - 플로리다 주택 보험 시장은 자연재해 리스크로 인해 변동성이 크고, 많은 보험사들이 경쟁하며, 가격 및 서비스 경쟁이 치열함"
-    },
-    "competitive_advantages": [
-      "기술 기반의 언더라이팅 및 클레임 처리 시스템 (AI, 머신러닝 활용)",
-      "데이터 기반의 정교한 리스크 모델링 및 가격 책정 능력",
-      "플로리다 시장에 대한 깊은 이해와 집중",
-      "재보험 시장과의 전략적 관계 구축 및 효율적인 재보험 프로그램 관리",
-      "기존 레거시 시스템이 없는 유연하고 민첩한 운영 구조"
-    ],
-    "competitive_weaknesses": [
-      "상대적으로 짧은 운영 역사 및 브랜드 인지도 부족",
-      "플로리다 주택 보험 시장에 대한 높은 의존도로 인한 지역적 리스크 집중",
-      "대규모 자연재해 발생 시 재무적 안정성 및 재보험 가용성 문제",
-      "기존 대형 보험사 대비 자본력 및 규모의 경제 열위",
-      "규제 환경 변화 및 정치적 요인에 대한 취약성"
-    ]
+    "error": "no json",
+    "raw": "{\n  \"tam_estimate_usd_b\": \"약 $100B"
   },
   "category_d_thesis": {
-    "rs_rating": 73,
-    "score": 62.1,
+    "rs_rating": 70,
+    "score": 61.9,
     "vcp_quality": 0.0,
     "stage": 2,
     "stage_name": "Advancing",
     "peg_ratio": 0.09,
-    "trailing_pe": 5.6764708,
-    "forward_pe": 6.6572914,
-    "ev_to_ebitda": 2.998,
-    "price_to_sales": 1.9821142,
+    "trailing_pe": 5.638009,
+    "forward_pe": 6.612184,
+    "ev_to_ebitda": 2.972,
+    "price_to_sales": 1.9686842,
     "stop_loss_pct": -7.0,
-    "outperform_1y_vs_nasdaq": 60.27,
-    "outperform_6m_vs_nasdaq": 54.29,
-    "outperform_1m_vs_nasdaq": 1.08,
+    "outperform_1y_vs_nasdaq": 62.97,
+    "outperform_6m_vs_nasdaq": 65.59,
+    "outperform_1m_vs_nasdaq": 4.44,
     "lynch_category": "Fast Grower",
-    "moat_type": "Switching Costs",
+    "moat_type": "Cost Advantage",
     "moat_evidence": [
-      "보험 상품은 고객이 한번 가입하면 갱신 절차가 번거롭고, 보장 내용 비교가 어려워 다른 회사로 전환하는 데 비용과 시간이 소요됩니다. (Item 1. Business)",
-      "SLDE는 기존 고객 기반을 통해 안정적인 수익을 창출하며, 이는 신규 고객 유치 비용 절감으로 이어집니다. (Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations)"
+      "최신 보험 기술 플랫폼을 활용한 효율적인 언더라이팅으로 낮은 비용 구조 확보",
+      "리스크 선택 능력을 통한 손해율 관리로 동종업계 대비 우수한 수익성 달성",
+      "데이터 기반의 정교한 프라이싱 모델을 통한 틈새시장 선점"
     ],
     "moat_durability_years": "5~10년",
-    "new_trigger": "신규 보험 상품 출시 및 디지털 전환 가속화",
-    "bull_case": "혁신적인 상품과 효율적인 운영으로 시장 점유율 확대, 3년 내 EPS 50% 이상 성장",
-    "base_case": "견조한 매출 성장과 수익성 유지, 디지털 전환을 통한 비용 효율성 개선으로 안정적인 이익 창출",
-    "bear_case": "예상치 못한 자연재해 발생 및 경쟁 심화로 인한 손실 증가, 규제 강화로 사업 확장 제약",
+    "new_trigger": "디지털 플랫폼 고도화 및 주력 시장 내 M&A를 통한 가파른 외형 성장",
+    "bull_case": "초고속 성장이 지속되며 3년 이내 순이익 CAGR 100% 이상 유지, 밸류에이션 리레이팅 달성",
+    "base_case": "플랫폼 경쟁력을 바탕으로 한 지속적인 이익 창출과 높은 ROE(50%대) 유지",
+    "bear_case": "대형 자연재해(허리케인 등) 발생 시 손해율 악화 및 규제 리스크로 인한 실적 변동성 확대",
     "key_metrics_to_watch": [
-      "ROE",
-      "매출 성장률",
-      "EPS QoQ YoY",
-      "손해율 (Loss Ratio)",
-      "고객 유지율 (Retention Rate)"
+      "합산비율(Loss Ratio & Expense Ratio)",
+      "3년 순이익 CAGR 유지 여부",
+      "가입자 유지율 및 신규 정책 수수료 성장세",
+      "ROE 및 순이익률(NPM) 추이"
     ]
   },
   "category_e_risks": {
     "top_risks": [
       {
         "category": "재무",
-        "description": "재보험 시장의 변동성, 재보험 비용 증가 또는 재보험 가용성 감소는 회사의 수익성과 자본 적정성에 부정적인 영향을 미칠 수 있습니다.",
-        "severity": "high"
-      },
-      {
-        "category": "거시",
-        "description": "기후 변화로 인한 자연재해의 빈도 및 강도 증가는 보험금 지급액을 증가시켜 회사의 재무 건전성을 악화시킬 수 있습니다.",
+        "description": "재보험 비용의 급등이나 재보험 가용성 부족은 회사의 재무 건전성과 보험 인수 능력에 심각한 타격을 줄 수 있습니다.",
         "severity": "high"
       },
       {
         "category": "규제",
-        "description": "보험 산업에 대한 규제 환경 변화, 특히 플로리다 주에서의 규제 강화는 회사의 사업 운영 및 수익성에 부정적인 영향을 미칠 수 있습니다.",
-        "severity": "medium"
+        "description": "보험 산업은 엄격한 주 단위 규제를 받으며, 요율 인상 승인 지연이나 규제 준수 비용 표명은 수익성에 부정적인 영향을 미칩니다.",
+        "severity": "high"
+      },
+      {
+        "category": "거시",
+        "description": "허리케인 등 대형 자연재해의 빈도와 강도가 증가할 경우, 예상치 못한 거대 손실로 인해 지급준비금이 고갈될 위험이 큽니다.",
+        "severity": "high"
+      },
+      {
+        "category": "고객집중도",
+        "description": "특정 지역(예: 플로리다 등 재해 취약 지역)에 대한 사업 집중도가 높아 해당 지역의 규제 변화나 재해 발생 시 실적이 크게 흔들릴 수 있습니다.",
+        "severity": "high"
       },
       {
         "category": "경쟁",
-        "description": "경쟁 심화, 특히 플로리다 주 주택 보험 시장에서의 경쟁은 회사의 시장 점유율 및 수익성을 저해할 수 있습니다.",
+        "description": "기존 대형 보험사 및 신흥 인슈어테크 기업들과의 치열한 경쟁으로 인해 시장 점유율 확보와 적정 보험료 책정에 어려움을 겪을 수 있습니다.",
         "severity": "medium"
       },
       {
-        "category": "재무",
-        "description": "투자 포트폴리오의 시장 가치 변동은 회사의 재무 성과에 부정적인 영향을 미칠 수 있습니다.",
+        "category": "공급망",
+        "description": "제3자 재보험사 및 대형 중개인에 대한 의존도가 높아 이들의 파트너십 중단이나 조건 악화 시 대체가 어려울 수 있습니다.",
         "severity": "medium"
       },
       {
         "category": "거버넌스",
-        "description": "핵심 인력의 이탈 또는 유치 실패는 회사의 사업 운영 및 성장에 부정적인 영향을 미칠 수 있습니다.",
-        "severity": "low"
-      },
-      {
-        "category": "고객집중도",
-        "description": "플로리다 주에 대한 높은 사업 집중도는 해당 지역의 경제적 또는 환경적 충격에 대한 회사의 취약성을 증가시킵니다.",
-        "severity": "high"
+        "description": "신생 보험 홀딩스으로서 급격한 성장을 관리할 내부 통제 및 리스크 관리 시스템이 미비할 경우 운영 실패로 이어질 수 있습니다.",
+        "severity": "medium"
       }
     ],
     "inversion_scenarios": [
-      "예상치 못한 대규모 자연재해 발생으로 재보험 한도를 초과하는 막대한 보험금 지급이 발생하여 회사가 파산할 수 있습니다.",
-      "규제 당국의 강력한 제재 또는 사업 운영 제한으로 인해 회사의 사업 모델이 지속 불가능해질 수 있습니다.",
-      "재보험 시장이 완전히 경색되어 재보험을 확보하지 못하거나, 재보험 비용이 감당할 수 없을 정도로 상승하여 사업을 지속할 수 없게 됩니다."
+      "대형 허리케인 연쇄 발생으로 재보험 한도를 초과하는 거대 손실이 발생하고 재보험사들이 파산하거나 재보험료를 감당할 수 없게 되는 경우",
+      "핵심 영업 지역의 규제 당국이 보험료 인상을 지속적으로 거부하여 인플레이션에 따른 비용 증가를 상쇄하지 못하고 자본이 잠식되는 경우",
+      "주요 재보험 파트너들의 대거 이탈로 인해 신규 보험 인수가 불가능해지고 기존 고객이 이탈하는 유동성 위기가 발생하는 경우"
     ],
     "exit_signals": [
-      "플로리다 주 보험 시장의 규제 환경이 회사의 사업 모델에 치명적인 수준으로 악화되는 법안이 통과될 경우",
-      "재보험 갱신 시 재보험 비용이 전년 대비 50% 이상 급증하거나, 필요한 재보험 한도를 확보하지 못하는 경우",
-      "회사의 손해율이 지속적으로 악화되어 5분기 연속 100%를 초과하는 경우"
+      "핵심 시장(플로리다 등)에서의 규제 당국과의 마찰로 주요 보험 상품 판매 승인이 거부되거나 취소될 때",
+      "갱신 시즌에 재보험 비용이 예상치를 크게 상회하여 인수 마진이 마이너스로 전환될 때",
+      "핵심 경영진의 연속 이탈 및 내부통제 약화로 인한 재무제표 재작성 또는 감사 의견 거절이 발생할 때"
     ]
   },
   "wikipedia_summary": "",
   "translated_at": {
-    "GoogleWebTranslator": "2026-12-08T07:44:17.902013+00:00"
+    "GoogleWebTranslator": "2026-12-09T06:56:41.148052+00:00"
   }
 }
