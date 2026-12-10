@@ -4,49 +4,47 @@
   "market": "US",
   "sector": "Healthcare",
   "industry": "Diagnostics & Research",
-  "generated_at": "2026-12-02T17:37:59.655020+00:00",
+  "generated_at": "2026-12-10T10:33:23.221794+00:00",
   "primary_passed": 12,
   "primary_total": 13,
   "llm_status": "ok",
   "yf_metadata": {
-    "market_cap": 4519204864,
+    "market_cap": 4438288896,
     "shares_outstanding": 52542786,
     "employees": 761,
     "country": "United States",
     "website": "https://caredx.com",
-    "beta": 2.487
+    "beta": 2.501
   },
   "category_a_business": {
-    "overview": "CareDx는 장기 이식 환자를 위한 정밀 의료 및 유전체 기반 진단 솔루션을 제공하는 선도 기업입니다.",
+    "overview": "장기 이식 환자를 위한 정밀 의료 및 유전체 기반 진단 솔루션을 제공하는 선도 기업.",
     "milestones": [
-      "1998: 회사 설립 (Hippocratic Engineering)",
-      "2007: 사명을 XDx로 변경",
-      "2014: 현재 사명인 CareDx로 변경",
-      "2017: AlloSure 신장 이식 검사 출시",
-      "2019: AlloMap 및 AlloSure 통합 HeartCare 솔루션 도입",
-      "2023: 디지털 헬스 및 환자 관리 솔루션 확장"
+      "1998: Hippocratic Engineering 설립",
+      "2002: 사명을 Expression Diagnostics로 변경",
+      "2007: 사명을 XDx, Inc.로 변경",
+      "2014: 현재 사명인 CareDx로 사명 변경",
+      "2019: AlloSure 및 AlloMap 등 핵심 장기 이식 진단 제품 포트폴리오 확장"
     ],
-    "business_model": "장기 이식 센터에 비침습적 분자 진단 검사와 디지털 관리 소프트웨어를 판매하여 수익 창출",
+    "business_model": "장기 이식 센터에 분자 진단 검사 및 디지털 솔루션을 판매하여 수익 창출",
     "revenue_streams": [
-      "AlloSure (이식 장기 거부반응 모니터링 검사)",
-      "AlloMap (심장 이식 유전자 발현 프로파일링)",
-      "실험실 검사 서비스 및 제품",
-      "장기 이식 환자 관리 소프트웨어(Ottr)"
+      "장기 이식 관련 분자 진단 검사 서비스 매출",
+      "이식 환자 모니터링 및 유전자 발현 프로파일링 제품",
+      "HLA 타이핑 및 실험실용 제품 판매",
+      "이식 환자 관리 소프트웨어 및 디지털 헬스케어 서비스"
     ],
-    "value_chain_position": "Midstream / 이식 전문 분자 진단 검사 개발 및 실험실 검사 서비스를 직접 제공",
+    "value_chain_position": "Midstream / 연구개발부터 임상 진단 실험실 검사 및 데이터 분석 서비스를 직접 수행하는 통합 제공자",
     "products": [
-      "AlloSure Kidney",
-      "AlloMap Heart",
-      "HeartCare",
-      "QTYPE 및 Olerup SSP (HLA 타이핑)",
+      "AlloSure (신장·심장·폐 이식 환자용 dd-cfDNA 솔루션)",
+      "AlloMap Heart (심장 이식 환자용 유전자 발현 프로파일링)",
+      "HeartCare (심장 이식 면역 상태 및 거부반응 통합 솔루션)",
+      "QTYPE 및 Olerup SSP (HLA 타이핑 제품)",
       "Ottr (이식 환자 관리 소프트웨어)"
     ],
     "channels": [
-      "직접 영업 (Direct Sales Force)",
-      "B2B (이식 센터 및 병원)",
-      "실험실 자체 개발 테스트(LDT) 채널"
+      "B2B (전국 장기 이식 센터 및 병원)",
+      "직접 영업 채널 (Direct Sales Force)"
     ],
-    "key_customers": "주요 장기 이식 센터 및 이식 전문 임상의 (특정 소수 기관에 집중된 형태)"
+    "key_customers": "전국의 주요 장기 이식 센터 및 이식 전문 임상의"
   },
   "category_b_financials": {
     "roe": 0.33,
@@ -59,10 +57,10 @@
     "dividend_yield": 0.0,
     "payout_ratio": 0.0,
     "annual_revenue": [
-      379805000.0,
-      333785000.0,
-      280324000.0,
-      321793000.0,
+      null,
+      null,
+      null,
+      null,
       null
     ],
     "annual_operating_income": [
@@ -73,10 +71,10 @@
       null
     ],
     "annual_eps": [
-      -0.4,
-      0.93,
-      -3.54,
-      -1.44,
+      null,
+      null,
+      null,
+      null,
       null
     ],
     "annual_free_cf": [
@@ -108,20 +106,30 @@
       "2021-12-31"
     ],
     "quarterly_eps": [
-      0.35,
-      2.07,
-      0.05,
-      -0.08,
-      0.03,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null
     ],
     "quarterly_revenue": [
-      139362000.0,
-      131948000.0,
-      117700000.0,
-      108386000.0,
-      100055000.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null
     ],
@@ -139,128 +147,128 @@
     "roe_pct": 33.04
   },
   "category_c_market": {
-    "tam_estimate_usd_b": "약 $2.0B ~ $3.0B (미국 및 유럽 장기 이식 환자 모니터링 및 유전체 검사 시장 기준 추정치)",
-    "tam_cagr_pct": "약 8.5% ~ 10.5% (장기 이식 건수 증가 및 비침습적 분자 진단 도입 확대 근거)",
+    "tam_estimate_usd_b": "약 2.0~3.0 빌리주 달러 (미국 및 유럽 장기 이식 환자 모니터링 시장 기준 추정치)",
+    "tam_cagr_pct": "약 8~12% (고령화 인구 증가 및 장기 이식 건수 증가에 기반한 추정)",
     "growth_drivers": [
-      "심장, 신장, 폐 이식 환자를 위한 비침습적 분자 진단 솔루션의 채택 증가",
-      "동일한 이식 센터 내 신제품 교차 판매(Cross-selling)를 통한 영업 효율성 극대화",
-      "디지털 헬스케어 기술 및 데이터 기반 솔루션을 통한 이식 센터 운영 효율화 지원",
-      "이식 전후 환자 케어 솔루션 확장을 통한 토털 서비스 제공"
+      "심장, 신장, 폐 이식 환자를 위한 비침습적 분자 진단 검사의 수요 증가",
+      "동일한 이식 센터 내 신제품 교차 판매(Cross-selling)를 통한 상업적 채널 효율성 극대화",
+      "이식 센터의 운영 효율성을 지원하는 디지털 건강 기술 및 환자 솔루션 확장",
+      "이식 전후 관리 과정을 지원하는 종합적 생태계 구축"
     ],
-    "market_share_pct": "이식 환자 유전체 기반 정보 제공 분야 선도 기업 (정확한 점유율 수치는 10-K에 미기재되어 '선도적 위치'로 추정)",
+    "market_share_pct": "이식 환자 유전체 기반 정보 제공 분야 선도 기업 (정확한 전체 시장 점유율 수치는 10-K에 미공개이나 해당 틈새시장 내 리더 위치)",
     "competitors": [
       {
-        "name": "Natera (Organ Health division)",
-        "differentiation": "Prospera 테스트를 통한 이식 거부 반응 모니터링 시장에서의 강력한 기술 경쟁 및 광범위한 영업망"
+        "name": "Natera (Signatera 등)",
+        "differentiation": "광범위한 oncologic 및 장기 이식 분야(Prospera 등)에서의 강력한 cfDNA 검사 플랫폼 및 영업망"
       },
       {
         "name": "Eurofins Viracor",
-        "differentiation": "감염 및 장기 이식 관련 특화된 실험실 검사 서비스 제공"
+        "differentiation": "감염 및 장기 이식 거부 반응 Monitoring을 위한 전문 진단 서비스 제공"
       },
       {
-        "name": "Tempus / 기타 유전체 진단 기업",
-        "differentiation": "광범위한 NGS 플랫폼 및 데이터 분석 역량을 활용한 맞춤형 진단 접근"
+        "name": "기타 대형 임상 실험실 (Labcorp, Quest Diagnostics)",
+        "differentiation": "대규모 검사 네트워크와 가격 경쟁력을 바탕으로 한 범용 진단 서비스 제공"
       }
     ],
     "porter_five_forces": {
-      "new_entrants": "medium - 높은 규제 장벽과 임상 유효성 입증 필요성이 존재하나, 신생 LDT(Laboratory Developed Test) 기업의 진입 가능성 상존",
-      "substitutes": "low - 조직 생검(Biopsy) 등 전통적 침습 방식 대비 비침습적 분자 진단의 우위가 확실하나, 대체 진단 기술 발전 지속",
-      "buyer_power": "high - 이식 센터 및 임상의들이 전환 비용이 낮고 선택의 폭이 넓어 가격 및 서비스 협상력을 보유",
-      "supplier_power": "low - 유전체 시퀀싱 장비 및 시약 공급업체가 존재하나 특정 업체에 대한 과도한 종속성은 상대적으로 낮음",
-      "rivalry": "high - Natera 등 주요 분자 진단 기업들과의 이식 센터 내 점유율 경쟁이 치열함"
+      "new_entrants": "medium / LDT 시장 특성상 규제와 높은 R&D 비용이 존재하나, 소규모 유전체 스타트업의 진입 가능성은 상존함",
+      "substitutes": "low / 이식 거부 반응 모니터링을 대체할 수 있는 비침습적 분자 진단 외의 대안적 검사 수단이 제한적임",
+      "buyer_power": "medium / 이식 센터 및 임상의들이 전환 비용이 낮다고 느낄 수 있으나, CareDx는 집중화된 포트폴리오와 서비스 통합으로 대응함",
+      "supplier_power": "low / 유전체 시퀀싱 장비 및 시약 공급업체에 의존하나 다수의 대체 공급선 확보 가능",
+      "rivalry": "high / 정밀 의료 및 장기 이식 진단 시장 내 선도 자리를 차지하기 위한 전문 진단 기업들 간의 경쟁 심화"
     },
     "competitive_advantages": [
-      "장기 이식 센터에 특화된 고유의 GTM(Go-to-Market) 모델 및 교차 판매(Cross-selling) 역량",
-      "이식 센터 내 인력 지원 서비스(Staff augmentation)를 통한 깊은 파트너십 구축",
-      "디지털 비즈니스를 통해 축적된 방대한 운영 데이터(Terabytes of data)를 활용한 혁신 역량",
-      "심장, 신장, 폐 이식을 아우르는 포괄적인 비침습적 분자 진단 포트폴리오"
+      "이식 센터에 집중된 고유의 시장 진출(Go-to-market) 모델 및 교차 판매 역량",
+      "이식 센터 내 인력 파견(Staff augmentation) 서비스를 통한 깊은 파트너십 구축",
+      "디지털 사업을 통해 수집된 방대한 운영 데이터 기반의 지속적인 혁신 가능성",
+      "심장, 신장, 폐 이식을 아우르는 종합적인 비침습적 분자 진단 포트폴리오 보유"
     ],
     "competitive_weaknesses": [
-      "미국 및 유럽 시장에 편중된 매출 구조로 인한 지역적 다각화 부족",
-      "LDT 시장 특유의 높은 매출 획득 비용(Revenue acquisition cost) 및 규제 리스크",
-      "경쟁사의 공격적인 시장 진입으로 인한 마진 압박 가능성"
+      "매출의 대부분이 특정 지역(미국 및 유럽)과 특정 질환군(장기 이식)에 집중된 구조",
+      "높은 영업 및 연구개발 비용 구조로 인한 지속적인 수익성 확보의 도전 과제",
+      "낮은 전환 비용으로 인한 경쟁사의 고객 이탈 시도 위험"
     ]
   },
   "category_d_thesis": {
     "rs_rating": 99,
-    "score": 74.1,
+    "score": 71.9,
     "vcp_quality": 0.0,
     "stage": 2,
     "stage_name": "Advancing",
-    "peg_ratio": 0.39,
-    "trailing_pe": 36.29114,
-    "forward_pe": 54.98341,
-    "ev_to_ebitda": 153.457,
-    "price_to_sales": 9.085729,
+    "peg_ratio": 0.42,
+    "trailing_pe": 35.641354,
+    "forward_pe": 53.99894,
+    "ev_to_ebitda": 164.571,
+    "price_to_sales": 8.923049,
     "stop_loss_pct": -7.0,
-    "outperform_1y_vs_nasdaq": 394.8,
-    "outperform_6m_vs_nasdaq": 293.76,
-    "outperform_1m_vs_nasdaq": 2.05,
+    "outperform_1y_vs_nasdaq": 344.73,
+    "outperform_6m_vs_nasdaq": 264.45,
+    "outperform_1m_vs_nasdaq": 4.77,
     "lynch_category": "Fast Grower",
     "moat_type": "Switching Costs",
     "moat_evidence": [
-      "장기이식 센터라는 집중된 시장을 타겟으로 포트폴리오를 제공하여 고객 이탈을 방지하고 진단 제품 채택 및 순응도를 높임.",
-      "동일한 이식 센터에 신제품을 교차 판매(Cross-sell)함으로써 영업 채널의 레버리지를 확보하고 수익 획득 비용을 절감함.",
-      "심장, 신장, 폐 이식에 걸친 비침습적 분자 검사부터 디지털 헬스까지 통합된 솔루션을 제공하여 높은 진입 장벽 구축."
+      "이식 센터라는 집중된 시장에 다각화된 솔루션을 제공하여 진단 제품의 채택과 순응도를 높임",
+      "신규 제품을 동일한 이식 센터에 교차 판매(Cross-selling)함으로써 상업 채널의 영업 레버리지 확보",
+      "환자 치료 전후를 아우르는 통합 솔루션과 유전체 기반 정보 제공으로 높은 고객 락인(Lock-in) 효과 구축"
     ],
     "moat_durability_years": "5~10년",
-    "new_trigger": "통합 솔루션 포트폴리오 확대 및 이식 센터 대상 교차 판매를 통한 영업 효율성 극대화",
-    "bull_case": "지속적인 이식 센터 내 점유율 확대와 신제품 채택 가속화로 높은 매출 성장률과 수익성 개선 달성 (PEG 0.39 반영)",
-    "base_case": "기존 장기이식 진단 시장에서의 리더십을 유지하며 안정적인 매출 성장과 이익률 개선을 지속하는 시나리오",
-    "bear_case": "경쟁사의 진입 및 전환 비용 극복 실패로 인한 영업 비용 증가 및 수익성 개선 지연",
+    "new_trigger": "이식 환자 맞춤형 정밀 의료 솔루션 상용화 및 영업 채널 효율화를 통한 수익성 개선",
+    "bull_case": "매출 고성장 지속 및 이식 센터 네트워크 장악력 강화로 영업이익률 급증 (80자 이내)",
+    "base_case": "핵심 이식 센터 대상 교차 판매가 안착하며 안정적인 매출 성장세와 수익성 개선이 동반되는 시나리오",
+    "bear_case": "경쟁 심화로 인한 고객 이탈 및 진단 서비스 단가 하락으로 수익성 회복이 지연되는 시나리오",
     "key_metrics_to_watch": [
-      "매출 성장률 (TTM)",
-      "영업이익률 (OPM) 및 순이익률 (NPM)",
-      "이식 센터 고객 유지 및 교차 판매율",
-      "EPS QoQ / YoY 성장 추이"
+      "매출 성장률 (TTM 및 QoQ)",
+      "영업이익률(OPM) 및 순이익률(NPM)",
+      "이식 센터 고객 유지 및 교차 판매 침투율",
+      "EPS QoQ/YoY 성장 추이"
     ]
   },
   "category_e_risks": {
     "top_risks": [
       {
         "category": "재무",
-        "description": "회사는 누적 결손금이 크고 과거 손실 기록이 있으며, 향후 수년간 순손실을 지속할 것으로 예상되어 추가 자본 조달이나 비용 절감이 필요할 수 있습니다.",
-        "severity": "high"
-      },
-      {
-        "category": "규제",
-        "description": "매출의 상당 부분이 메디케어(Medicare)에 의존하고 있어, 메디케어의 상환율 삭감이나 보장 범위 축소는 회사의 재무 성과에 심각한 악영향을 미칠 수 있습니다.",
+        "description": "회사는 누적 결손금이 7억 3,540만 달러에 달하는 등 오랜 적자 역사를 가지고 있으며, 향후 수년간 순손실이 지속될 것으로 예상되어 추가 자본 조달이나 비용 감축이 필요할 수 있습니다.",
         "severity": "high"
       },
       {
         "category": "고객집중도",
-        "description": "AlloSure와 AlloMap 등 소수의 핵심 장기 이식 진단 제품군에 매출이 과도하게 집중되어 있어 이들 제품의 성과에 전체 실적이 좌우됩니다.",
+        "description": "매출의 상당 부분이 메디케어(Medicare)에 의존하고 있으며, 메디케어의 상환율 삭감이나 보장 범위 축소는 재무 성과에 심각한 악영향을 미칠 수 있습니다.",
+        "severity": "high"
+      },
+      {
+        "category": "고객집중도",
+        "description": "AlloSure Kidney, AlloMap Heart 등 소수의 핵심 이식 진단 제품군에 매출이 과도하게 집중되어 있어 해당 제품들의 판매 부진이 전사 실적에 치명적입니다.",
         "severity": "high"
       },
       {
         "category": "규제",
-        "description": "FDA 및 CLIA 등 엄격한 규제 기관의 임상 실험실 및 자체 개발 검사(LDT) 관련 규제를 준수해야 하며, 규제 환경 변화에 대응하지 못할 경우 사업 운영에 차질이 생길 수 있습니다.",
-        "severity": "medium"
-      },
-      {
-        "category": "공급망",
-        "description": "미국 내 단일 실험실 시설의 가동 중단이나 주요 물류 운송 업체의 서비스 중단 발생 시 진단 서비스 제공이 불가능해져 사업에 큰 타격을 입을 수 있습니다.",
+        "description": "미국 식품의약국(FDA) 규정, 임상실험실개선법(CLIA) 및 각종 의료 사기 방지 법률을 준수해야 하며, 규제 환경 변화나 미준수 시 영업 정지 및 벌금 리스크가 존재합니다.",
         "severity": "medium"
       },
       {
         "category": "경쟁",
-        "description": "급변하는 이식 진단 기술 시장에서 의료진과 병원의 채택을 이끌어내지 못하거나 경쟁사의 유리한 상환 정책에 밀릴 경우 매출 성장이 둔화될 수 있습니다.",
+        "description": "이식 진단 분야는 기술 변화가 매우 빠른 시장으로, 의료진과 병원이 당사의 진단 솔루션을 채택하지 않거나 경쟁사의 우수 정책을 따를 경우 성장이 제한됩니다.",
+        "severity": "medium"
+      },
+      {
+        "category": "공급망",
+        "description": "미국 내 단일 실험실 시설이 작동 불능 상태가 되거나, 배송 업체의 서비스 중단 및 제3자 서비스 제공업체의 계약 불이행 시 검사 서비스 제공에 차질이 발생할 수 있습니다.",
         "severity": "medium"
       }
     ],
     "inversion_scenarios": [
-      "메디케어 및 주요 민간 보험사들이 AlloSure 및 AlloMap 등 핵심 검사에 대한 상환을 대폭 삭감하거나 중단하여 매출이 급감하는 경우",
-      "단일 핵심 실험실 시설에 화재, 자연재해 또는 규제 위반으로 인한 치명적인 가동 중단 사고가 발생하는 경우",
-      "경쟁사가 더 우수한 임상 데이터를 확보하거나 유리한 상환 정책을 선점하여 이식 센터들이 CareDx의 제품 채택을 대거 포기하는 경우"
+      "메디케어가 주요 진단 검사에 대한 급여 상환을 대폭 축소하거나 중단하여 현금 창출 능력이 완전히 상실되는 경우",
+      "핵심 실험실 시설에 화재, 재난 또는 치명적인 보안 사고가 발생하여 검사 수행이 장기간 불가능해지는 경우",
+      "신제품 개발 실패 및 의료진의 이탈로 인해 핵심 제품군의 매출이 급감하고 자금 조달마저 실패하여 파산에 직면하는 경우"
     ],
     "exit_signals": [
-      "핵심 진단 제품군(AlloSure, AlloMap 등)의 메디케어 상환율 인하 또는 보장 철회 발표",
-      "주요 이식 센터들의 이탈로 인한 분기별 진단 검사 건수 및 매출의 연속적 역성장",
-      "실험실 규제 미준수 또는 데이터 보안 사고로 인한 정부의 영업 정지 처분이나 대규모 소송 발생"
+      "메디케어 또는 주요 민간 보험사들의 AlloSure 및 AlloMap 검사에 대한 상환 거부 또는 대규모 삭감 조치 발표",
+      "핵심 제품 매출의 지속적인 역성장 및 영업현금흐름의 영구적 적자 전환",
+      "규제 기관(FDA 등)의 핵심 진단 제품 판매 금지 명령 또는 강제 리콜 발생"
     ]
   },
   "wikipedia_summary": "",
   "translated_at": {
-    "GoogleWebTranslator": "2026-12-09T06:55:52.831869+00:00"
+    "GoogleWebTranslator": "2026-12-10T10:38:45.105947+00:00"
   }
 }

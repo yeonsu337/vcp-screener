@@ -4,47 +4,21 @@
   "market": "US",
   "sector": "Healthcare",
   "industry": "Drug Manufacturers - General",
-  "generated_at": "2026-12-02T17:39:02.370549+00:00",
+  "generated_at": "2026-12-10T10:37:55.757240+00:00",
   "primary_passed": 12,
   "primary_total": 13,
   "llm_status": "ok",
   "yf_metadata": {
-    "market_cap": 3659631872,
+    "market_cap": 3650439936,
     "shares_outstanding": 262621584,
     "employees": 10000,
     "country": "United States",
     "website": "https://www.organon.com",
-    "beta": 1.494
+    "beta": 1.473
   },
   "category_a_business": {
-    "overview": "여성 건강 및 일반 의약품에 주력하는 글로벌 헬스케어 기업",
-    "milestones": [
-      "2021: 머크(Merck)로부터 분사하여 독립 기업으로 출범",
-      "2022: 바이오시밀러 및 여성 건강 포트폴리오 글로벌 확장",
-      "2023: 신제품 도입 및 파트너십을 통한 포트폴리오 다각화",
-      "2025: 부채 감축 및 비용 구조 개선을 위한 구조조정 단행",
-      "2026: 재무 건전성 강화를 위해 자사 제품(Jada 시스템) 매각"
-    ],
-    "business_model": "처방약 및 바이오시밀러 판매를 통한 글로벌 제약 수익 창출",
-    "revenue_streams": [
-      "여성 건강 제품(피임 및 난임 치료제)",
-      "바이오시밀러(면역학 및 종양학 치료제)",
-      "제네릭 및 확립된 브랜드 의약품(심혈관, 호흡기 등)"
-    ],
-    "value_chain_position": "downstream + 글로벌 유통망과 자체 제조시설을 통해 완제 의약품을 의료기관 및 환자에게 공급",
-    "products": [
-      "넥스플레논(Nexplanon)",
-      "누바링(NuvaRing)",
-      "렌플렉시스(Renflexis)",
-      "하다리마(Hadlima)",
-      "아토젯(Atozet)"
-    ],
-    "channels": [
-      "의약품 도매상 및 소매상",
-      "병원 및 의료기관",
-      "정부 기관 및 관리의료 제공자"
-    ],
-    "key_customers": "특정 고객 집중도 낮음, 의약품 도매상 및 의료기관 중심의 다변화된 고객층"
+    "error": "no json",
+    "raw": "{\n  \"overview\": \"여성 건강 및 일반 의약품에 특화된 글로벌 헬스케어 기업\",\n  \"milestones\": [\n    \"2021: 머크(MSD)로부터 분할되어 독립 기업으로 출범\",\n    \"2022: 바이오시밀러 및 여성 건강 포트폴리오 글로벌 확장\",\n    \"2023: 신흥 시장 및 파트너십을 통한 포트폴리오 다각화\",\n    \"2025: 부인과 출혈 치료제 Jada 시스템 매각 발표 및 부채 감축 추진\",\n    \"2026: 노동(Laborie)에 Jada 시스템 매각 최종 완료\"\n  ],\n  \"business_model\": \"처방 의약품 및 의료기기 판매를 통한 수익 창출\",\n  \"revenue_streams\": [\n    \"여성 건강 제품(피임 및 난임 치료제)\",\n    \"바이오시밀러(면역학 및 종양학)\",\n    \"일반 의약품 및 확립된 브랜드(심혈관, 호흡기 등)\"\n  ],\n  \"value_chain_position\": \"Downstream + 자체 제조"
   },
   "category_b_financials": {
     "roe": 0.2,
@@ -54,13 +28,13 @@
     "gross_margin": 0.54,
     "revenue_growth_ttm": -0.02,
     "earnings_growth_ttm": -0.02,
-    "dividend_yield": 0.58,
+    "dividend_yield": 0.57,
     "payout_ratio": 0.1,
     "annual_revenue": [
-      6216000000.0,
-      6403000000.0,
-      6263000000.0,
-      6174000000.0,
+      null,
+      null,
+      null,
+      null,
       null
     ],
     "annual_operating_income": [
@@ -71,10 +45,10 @@
       null
     ],
     "annual_eps": [
-      0.72,
-      3.33,
-      3.99,
-      3.59,
+      null,
+      null,
+      null,
+      null,
       null
     ],
     "annual_free_cf": [
@@ -106,19 +80,31 @@
       "2021-12-31"
     ],
     "quarterly_eps": [
-      0.6,
-      0.4,
-      0.55,
-      -0.79,
-      0.61,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null
     ],
     "quarterly_revenue": [
-      1574000000.0,
-      1558000000.0,
-      1460000000.0,
-      1507000000.0,
-      1602000000.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null
     ],
     "quarterly_periods": [
@@ -135,132 +121,93 @@
     "roe_pct": 20.29
   },
   "category_c_market": {
-    "tam_estimate_usd_b": "약 $150B ~ $200B (추정) - 글로벌 여성 건강(피임, 난임 등), 바이오시밀러(면역·종양학), 만성질환 중심의 일반 의약품(심혈관, 호흡기 등) 140개국 이상 시장 통합 규모 기준",
-    "tam_cagr_pct": "4% ~ 6% (추정) - 글로벌 고령화, 여성 건강 및 장기 지속형 피임제 수요 증가, 바이오시밀러 시장의 가파른 확대에 기인",
-    "growth_drivers": [
-      "여성 건강(Nexplanon, Jada 등) 및 미충족 의료 수요에 특화된 포트폴리오 확장",
-      "글로벌 바이오시밀러 시장(Hadlima, Tofidence, 새로 런칭된 Prolia/Xgeva 바이오시밀러 등)의 침투율 가속화",
-      "140개국 이상의 광범위한 글로벌 유통망과 제3자 바이오파마 혁신가들과의 상업화 파트너십",
-      "배당 성향 축소 및 자산 최적화를 통한 재무 건전성 개선 및 부채 감축"
-    ],
-    "market_share_pct": "글로벌 제약 시장 전체 기준 1% 미만 (추정), 단 특정 여성 건강(피임 임플란트 등) 및 특정 바이오시밀러 틈새 시장에서는 유의미한 점유율 보유",
-    "competitors": [
-      {
-        "name": "Pfizer Inc.",
-        "differentiation": "압도적인 R&D 파이프라인 및 대규모 글로벌 영업망을 통한 제약 전 분야 리더십"
-      },
-      {
-        "name": "Viatris Inc.",
-        "differentiation": "광범위한 제네릭 및 의약품 포트폴리오를 보유한 유사한 비즈니스 모델의 경쟁사"
-      },
-      {
-        "name": "Sandoz Group AG",
-        "differentiation": "글로벌 바이오시밀러 및 제네릭 시장에서의 강력한 브랜드 파워와 규모의 경제"
-      }
-    ],
-    "porter_five_forces": {
-      "new_entrants": "medium - 엄격한 규제와 대규모 제조 시설 필요성으로 진입 장벽이 높으나, 바이오시밀러 및 제네릭 부문에서는 신규 진입자가 꾸준히 증가함",
-      "substitutes": "medium - Established Brands의 경우 제네릭 의약품 및 대체 치료법으로 인한 대체 압력이 큼",
-      "buyer_power": "high - 대형 유통업체, PBM(의약품관리업체), 정부 기관 등 바이어의 협상력이 강력함",
-      "supplier_power": "low - 원료의약품(API) 공급업체는 다변화되어 있으나, 자체 제조 시설(6개소) 운영으로 공급망 통제력을 확보함",
-      "rivalry": "high - 글로벌 제약사 및 대형 제네릭·바이오시밀러 기업들과의 치열한 가격 및 영업 경쟁"
-    },
-    "competitive_advantages": [
-      "Nexplanon, NuvaRing 등 진입 장벽이 높은 여성 건강 및 피임 분야의 강력한 글로벌 브랜드 인지도",
-      "140개국 이상을 커버하는 탄탄한 글로벌 상업화 및 유통 인프라",
-      "면역학 및 종양학을 아우르는 경쟁력 있는 바이오시밀러 파이프라인(Hadlima, Tofidence 등)",
-      "Established Brands 포트폴리오에서 창출되는 안정적인 현금 흐름"
-    ],
-    "competitive_weaknesses": [
-      "많은 Established Brands가 이미 독점권을 상실하여 제네릭 경쟁에 직면함",
-      "타 대형 제약사에 비해 상대적으로 높은 재무적 레버리지 및 부채 부담",
-      "R&D 자체 개발보다는 파트너십이나 기성 제품 포트폴리오(분사 유산)에 의존하는 경향"
-    ]
+    "error": "parse: Expecting ',' delimiter: line 27 column 6 (char 1086)",
+    "raw": "{\n  \"tam_estimate_usd_b\": \"약 $150B ~ $200B (추정) - 여성 건강(피임, 난임), 바이오시밀러(면역학 및 종양학), 그리고 심혈관·호흡기 등 제너릭/기존 의약품 시장을 포함한 글로벌 헬스케어 및 전문 제약 시장 기준\",\n  \"tam_cagr_pct\": \"약 4% ~ 6% (추정) - 글로벌 여성 건강 관리 수요 증가 및 바이오시밀러 시장의 빠른 침투율에 근거\",\n  \"growth_drivers\": [\n    \"여성 건강(피임 및 난임 치료제 등)에 특화된 미충족 의료 수요 공략\",\n    \"면역학 및 종양학 분야의 글로벌 바이오시밀러(예: Hadlima, Renflexis, 신규 출시된 Denosumab 바이오시밀러 등) 포트폴리오 확장\",\n    \"글로벌 140개국 이상의 광범위한 유통망을 활용한 필수 치료제 접근성 확대\",\n    \"바이오제약 혁신가들과의 전략적 상업화 협력(코프로모션 및 파트너십) 추구\"\n  ],\n  \"market_share_p"
   },
   "category_d_thesis": {
-    "rs_rating": 72,
-    "score": 57.0,
+    "rs_rating": 74,
+    "score": 57.8,
     "vcp_quality": 0.0,
     "stage": 0,
     "stage_name": "Unknown",
     "peg_ratio": null,
-    "trailing_pe": 17.865385,
-    "forward_pe": 3.8203623,
-    "ev_to_ebitda": 6.941,
-    "price_to_sales": 0.60003805,
+    "trailing_pe": 17.820513,
+    "forward_pe": 3.8107667,
+    "ev_to_ebitda": 6.94,
+    "price_to_sales": 0.5985309,
     "stop_loss_pct": -7.0,
-    "outperform_1y_vs_nasdaq": 78.49,
-    "outperform_6m_vs_nasdaq": 12.31,
-    "outperform_1m_vs_nasdaq": 2.82,
+    "outperform_1y_vs_nasdaq": 89.79,
+    "outperform_6m_vs_nasdaq": 8.58,
+    "outperform_1m_vs_nasdaq": 5.07,
     "lynch_category": "Cyclical / Turnaround?",
     "moat_type": "Intangible Assets",
     "moat_evidence": [
-      "Nexplanon, NuvaRing 등 여성 건강 분야의 독점적 특허 및 글로벌 브랜드 인지도 보유",
-      "전 세계 140개국 이상에 걸친 광범위한 의약품 유통망 및 규제 승인 자산",
-      "오랜 기간 신뢰받아 온 심혈관, 호흡기 등 Established Brands 포트폴리오 구축"
+      "넥스플레논(Nexplanon), 누바링(NuvaRing) 등 여성 건강 분야의 핵심 지식재산권 및 글로벌 브랜드 인지도 보유",
+      "전 세계 140개국 이상에서 의약품을 유통하는 광범위한 글로벌 상업 인프라와 규제 승인 자산",
+      "바이오시밀러(Hadlima, Renflexis 등) 및 확립된 브랜드 포트폴리오를 뒷받침하는 글로벌 제조 시설 운영 능력"
     ],
     "moat_durability_years": "5~10년",
-    "new_trigger": "2025~2026년 바이오시밀러(Bildyos, Poherdy 등) 신제품 출시 및 파이프라인 확장",
-    "bull_case": "초저평가된 Fwd PE(3.8배) 속 바이오시밀러 성장과 부채 감축을 통한 턴어라운드 달성 (80자 이내)",
-    "base_case": "기존 제네릭 및 Established Brands의 매출 감소를 여성 건강 및 바이오시밀러 신제품이 방어하며 완만한 실적 유지",
-    "bear_case": "주력 제품의 특허 만료 가속화 및 제네릭 경쟁 심화로 수익성 악화 및 순이익 감소세 지속",
+    "new_trigger": "2025~2026년 신규 바이오시밀러(Bildyos, Bilprevda, Poherdy) 출시 및 Jada 시스템 매각",
+    "bull_case": "초저평가된 밸류에이션(Fwd PE 3.8배) 속에서 바이오시밀러 포트폴리오 확장이 실적 턴어라운드를 견인함.",
+    "base_case": "여성 건강 및 일반 의약품의 안정적인 현금 창출을 바탕으로 부채 감축 및 수익성 개선을 달성한다.",
+    "bear_case": "확립된 브랜드들의 제네릭 경쟁 심화로 매출 역성장이 지속되고, 순이익 감소 추세가 반전되지 못한다.",
     "key_metrics_to_watch": [
-      "순이익률(NPM) 및 영업이익률(OPM) 개선 추이",
-      "여성 건강(Nexplanon 등) 및 바이오시밀러 부문 매출 성장률",
-      "부채 비율 및 3년 순이익 CAGR(3Y NI CAGR) 회복 여부"
+      "3년 순이익 CAGR (현재 -41.14%) 개선 추이",
+      "바이오시밀러 및 여성 건강 부문 매출 성장률",
+      "잉여현금흐름(FCF) 및 부채 상환 진행 상황"
     ]
   },
   "category_e_risks": {
     "top_risks": [
       {
         "category": "재무",
-        "description": "막대한 부채와 엄격한 재무 약정으로 인해 재무적 유연성이 제한되고, 부채 감축 계획 실패 시 현금 흐름 및 기업 가치에 악영향을 미칠 수 있습니다.",
+        "description": "과도한 부채와 엄격한 재무 약정으로 인해 경영 유연성이 제한되고 부채 감축 계획 실행에 차질이 생길 수 있습니다.",
         "severity": "high"
       },
       {
         "category": "고객집중도",
-        "description": "회사의 주요 수익과 현금 흐름을 창출하는 소수의 핵심 제품에 대한 의존도가 높아, 해당 제품들의 시장 상황 악화 시 실적에 치명적일 수 있습니다.",
+        "description": "핵심 제품군이 회사의 이익과 현금흐름의 상당 부분을 창출하므로, 해당 제품 시장의 악화는 실적에 큰 타격을 줍니다.",
         "severity": "high"
       },
       {
         "category": "규제",
-        "description": "특허 만료 및 시장 독점권 상실로 인해 주요 제품의 매출이 급감할 위험이 크며, 제한된 자체 연구 개발 역량으로 이를 대체할 신제품 파이프라인 확보가 어려울 수 있습니다.",
-        "severity": "high"
+        "description": "글로벌 헬스케어 개혁 및 엄격한 약가 규제로 인해 향후 수익성과 마진이 악화될 위험이 있습니다.",
+        "severity": "medium"
       },
       {
         "category": "거버넌스",
-        "description": "재무보고 내부통제의 중요 취약점이 발견되고 자체 감사위원회 조사 및 시정 조치에 막대한 비용과 시간이 소요되었으며, 추가 소송 위험이 존재합니다.",
+        "description": "내부회계관리제도 비효율성과 감사위원회 조사로 인해 추가 비용 발생 및 재무 보고 지연 위험이 존재합니다.",
+        "severity": "medium"
+      },
+      {
+        "category": "경쟁",
+        "description": "주요 제품의 특허 만료 시 제네릭 및 바이오시밀러로 인한 급격한 매출 감소와 치열한 경쟁에 직면해 있습니다.",
+        "severity": "high"
+      },
+      {
+        "category": "공급망",
+        "description": "핵심 원료 조달의 어려움, 공급망 차질, 그리고 제3자 위탁 제조업체와의 의존도로 인해 제품 공급에 차질이 생길 수 있습니다.",
         "severity": "medium"
       },
       {
         "category": "거시",
-        "description": "글로벌 관세 부과, 무역 제한, 환율 및 금리 변동성, 그리고 글로벌 경제 악화가 수익성과 현금 흐름에 부정적인 영향을 미칠 수 있습니다.",
-        "severity": "medium"
-      },
-      {
-        "category": "공급망",
-        "description": "원료 및 부품의 적시 조달 실패, 제3자 공급업체 및 아웃소싱 파트너 의존도로 인해 제조 및 제품 공급 차질이 발생할 수 있습니다.",
-        "severity": "medium"
-      },
-      {
-        "category": "규제",
-        "description": "글로벌 헬스케어 개혁, 엄격한 약가 규정, 그리고 각국 규제 기관의 승인 지연이나 규정 미준수로 인한 제재 위험이 존재합니다.",
+        "description": "글로벌 관세 부과, 무역 장벽, 그리고 환율 및 금리 변동성이 재무 건전성과 현금흐름에 부정적인 영향을 미칠 수 있습니다.",
         "severity": "medium"
       }
     ],
     "inversion_scenarios": [
-      "과도한 부채 상환 부담과 금리 상승이 맞물려 유동성 위기가 발생하고, 핵심 제품의 특허 만료에 따른 매출 급감을 방어하지 못해 채무 불이행에 빠지는 시나리오",
-      "내부통제 부실 및 회계 조사 관련 리스크가 대규모 소송과 투자자 신뢰 상실로 이어져 자본 조달 비용이 폭등하고 기업 운영이 마비되는 시나리오",
-      "글로벌 규제 환경의 급격한 악화와 주요 국가의 약가 인하 압박으로 인해 핵심 캐시카우 제품들의 수익성이 급감하고 파이프라인 부재로 턴어라운드에 실패하는 시나리오"
+      "과도한 부채 상환 및 차환 실패로 인한 심각한 유동성 위기 발생",
+      "핵심 블록버스터 제품들의 특허가 예상보다 빠르게 무효화되고 대체 제품 부재로 현금흐름이 붕괴되는 경우",
+      "지속적인 내부통제 실패와 규제 위반으로 인해 대규모 소송 및 경영진 공백이 겹치는 시나리오"
     ],
     "exit_signals": [
-      "핵심 제품들의 특허 만료 방어 실패 및 제네릭/바이오시밀러 진입으로 인한 가파른 매출 감소세 확인",
-      "부채 비율 감축 계획의 지속적인 실패 및 재무 약정(Covenant) 위반 임박 징후 발생",
-      "재무보고 내부통제의 중요 취약점 해소 지연 및 추가적인 회계 스캔들 또는 규제 기관의 조사 확대"
+      "핵심 제품의 특허 방어 실패 또는 제네릭 침투로 인한 가파른 매출 역성장",
+      "부채 비율 감축 계획의 지속적인 실패 및 신용등급 강등",
+      "내부회계관리제도 결함 해소 실패 및 규제 기관의 중대한 제재 조치"
     ]
   },
   "wikipedia_summary": "Organon & Co. is an American pharmaceutical company originally founded in Oss, The Netherlands and now headquartered in Jersey City, New Jersey. Organon specializes in the following core therapeutic fields: reproductive medicine, contraception, psychiatry, hormone replacement therapy (HRT), and anesthesia. Organon produces all its products outside of the United States but receives a third of its revenue from the United States.",
   "translated_at": {
-    "GoogleWebTranslator": "2026-12-09T06:56:29.575001+00:00"
+    "GoogleWebTranslator": "2026-12-10T10:39:22.628831+00:00"
   }
 }

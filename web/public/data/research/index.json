@@ -106,7 +106,7 @@
     "sector": "Consumer Cyclical",
     "primary_passed": 13,
     "primary_total": 13,
-    "generated_at": "2026-12-02T17:37:29.025626+00:00",
+    "generated_at": "2026-12-10T10:35:59.194939+00:00",
     "llm_status": "ok"
   },
   {
@@ -316,7 +316,7 @@
     "sector": "Healthcare",
     "primary_passed": 12,
     "primary_total": 13,
-    "generated_at": "2026-12-02T17:37:59.655020+00:00",
+    "generated_at": "2026-12-10T10:33:23.221794+00:00",
     "llm_status": "ok"
   },
   {
@@ -666,7 +666,7 @@
     "sector": "Consumer Cyclical",
     "primary_passed": 13,
     "primary_total": 13,
-    "generated_at": "2026-12-02T17:40:36.260782+00:00",
+    "generated_at": "2026-12-10T10:38:29.872799+00:00",
     "llm_status": "ok"
   },
   {
@@ -696,7 +696,7 @@
     "sector": "Technology",
     "primary_passed": 13,
     "primary_total": 13,
-    "generated_at": "2026-12-02T17:36:28.644582+00:00",
+    "generated_at": "2026-12-10T10:32:51.389608+00:00",
     "llm_status": "ok"
   },
   {
@@ -770,6 +770,16 @@
     "llm_status": "ok"
   },
   {
+    "ticker": "HAS",
+    "company": "Hasbro, Inc.",
+    "market": "US",
+    "sector": "Consumer Cyclical",
+    "primary_passed": 12,
+    "primary_total": 13,
+    "generated_at": "2026-12-10T10:34:51.071091+00:00",
+    "llm_status": "ok"
+  },
+  {
     "ticker": "HASI",
     "company": "HA Sustainable Infrastructure Capital, Inc.",
     "market": "US",
@@ -786,7 +796,7 @@
     "sector": "Healthcare",
     "primary_passed": 12,
     "primary_total": 13,
-    "generated_at": "2026-12-02T17:36:59.132513+00:00",
+    "generated_at": "2026-12-10T10:33:56.412827+00:00",
     "llm_status": "ok"
   },
   {
@@ -1156,7 +1166,7 @@
     "sector": "Healthcare",
     "primary_passed": 12,
     "primary_total": 13,
-    "generated_at": "2026-12-02T17:39:02.370549+00:00",
+    "generated_at": "2026-12-10T10:37:55.757240+00:00",
     "llm_status": "ok"
   },
   {
@@ -1268,6 +1278,16 @@
     "primary_total": 13,
     "generated_at": "2026-06-17T00:39:43.345747+00:00",
     "llm_status": "desk-research (no LLM): rate-limited (429)"
+  },
+  {
+    "ticker": "QLYS",
+    "company": "Qualys, Inc.",
+    "market": "US",
+    "sector": "Technology",
+    "primary_passed": 12,
+    "primary_total": 13,
+    "generated_at": "2026-12-10T10:36:50.184362+00:00",
+    "llm_status": "ok"
   },
   {
     "ticker": "RMBS",

@@ -1,0 +1,250 @@
+{
+  "ticker": "QLYS",
+  "company": "Qualys, Inc.",
+  "market": "US",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "generated_at": "2026-12-10T10:36:50.184362+00:00",
+  "primary_passed": 12,
+  "primary_total": 13,
+  "llm_status": "ok",
+  "yf_metadata": {
+    "market_cap": 8451569664,
+    "shares_outstanding": 34909416,
+    "employees": 2738,
+    "country": "United States",
+    "website": "https://www.qualys.com",
+    "beta": 0.56
+  },
+  "category_a_business": {
+    "error": "no json",
+    "raw": "{\n  \"overview\": \"Qualys는 클라우드 기반의 IT 보안 및 컴플라이언스 솔루션을 제공하는 선도 기업입니다.\",\n  \"milestones\": [\n    \"1999: Qualys 설립\",\n    \"2003: 업계 최초 SaaS 기반 취약성 관리 솔루션 출시\",\n    \"2012: 나스닥(NASDAQ) 상장\",\n    \"2015: 클라우드 기반 패치 관리 솔루션 확장\",\n    \"2020: 글로벌 클라우드 보안 포트폴리오 다각화\",\n    \"2023: Enterprise TruRisk 플랫폼 출시\"\n  ],\n  \"business_model\": \"클라우드 플랫폼의 연간 구독(SaaS) 라이선스 판매로 수익 창출\",\n  \"revenue_streams\": [\n    \"클라우드 앱 구독료\",\n    \"취약성 관리 솔루션 라이선스\",\n    \"컴플라이언스 및 패치 관리 서비스\",\n    \"기술 지원 및 유지보수\"\n  ],\n  \"value_chain_position\": \"Midstr"
+  },
+  "category_b_financials": {
+    "roe": 0.36,
+    "roa": 0.14,
+    "profit_margin": 0.3,
+    "operating_margin": 0.34,
+    "gross_margin": 0.83,
+    "revenue_growth_ttm": 0.11,
+    "earnings_growth_ttm": 0.17,
+    "dividend_yield": 0.0,
+    "payout_ratio": 0.0,
+    "annual_revenue": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "annual_operating_income": [
+      221952000.0,
+      187196000.0,
+      163069000.0,
+      130547000.0,
+      null
+    ],
+    "annual_eps": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "annual_free_cf": [
+      304410000.0,
+      231760000.0,
+      235819000.0,
+      174873000.0,
+      null
+    ],
+    "annual_total_debt": [
+      52274000.0,
+      47221000.0,
+      28742000.0,
+      42181000.0,
+      null
+    ],
+    "annual_equity": [
+      561153000.0,
+      477116000.0,
+      368174000.0,
+      289129000.0,
+      null
+    ],
+    "annual_periods": [
+      "2025-12-31",
+      "2024-12-31",
+      "2023-12-31",
+      "2022-12-31",
+      "2021-12-31"
+    ],
+    "quarterly_eps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "quarterly_revenue": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "quarterly_periods": [
+      "2026-09-30",
+      "2026-06-30",
+      "2026-03-31",
+      "2025-12-31",
+      "2025-09-30"
+    ],
+    "eps_qoq_yoy_pct": 13.6,
+    "sales_yoy_pct": 10.7,
+    "ni_cagr_3y_pct": 22.46,
+    "roe_pct": 36.28
+  },
+  "category_c_market": {
+    "tam_estimate_usd_b": "약 $25B ~ $30B (추정: 사이버 보안 및 취약점 관리, 클라우드 보안, IT 규정 준수 시장 규모 기반 산정)",
+    "tam_cagr_pct": "약 12% ~ 15% (근거: 클라우드 도입 가속화, 공격 표면(Attack Surface)의 확대, 기업들의 통합 보안 플랫폼 선호 현상 지속)",
+    "growth_drivers": [
+      "클라우드 컴퓨팅, 컨테이너, 서버리스 등 IT 인프라의 복잡성 및 분산화 심화",
+      "단편적 보안 제품에서 비용 효율적이고 통합된 클라우드 기반 플랫폼으로의 전환 수요 증가",
+      "사이버 리스크 정량화 및 취약점 우선순위 지정(TruRisk 등)에 대한 기업의 관심 확대",
+      "내부 정책 및 외부 규정 준수(Compliance) 요구사항의 지속적인 강화"
+    ],
+    "market_share_pct": "약 3% ~ 6% (취약점 관리 및 IT 보안 컴플라이언스 닉스 시장 기준 추정)",
+    "competitors": [
+      {
+        "name": "Tenable",
+        "differentiation": "광범위한 취약점 관리 및 노출 관리(Exposure Management) 솔루션에 집중하며 강력한 온프레미스/클라우드 커버리지 제공"
+      },
+      {
+        "name": "Rapid7",
+        "differentiation": "취약점 관리와 SIEM/XDR을 아우르는 종합 보안 운영(SecOps) 플랫폼 제공"
+      },
+      {
+        "name": "CrowdStrike",
+        "differentiation": "엔드포인트 보안(EDR) 중심에서 출발하여 클라우드 보안 및 위협 인텔리전스로 영역을 빠르게 확장"
+      },
+      {
+        "name": "Microsoft",
+        "differentiation": "네이티브 클라우드 및 OS 생태계(Defender 등)를 활용한 강력한 번들링 및 기본 탑재 효과"
+      }
+    ],
+    "porter_five_forces": {
+      "new_entrants": "medium - 클라우드 기반 아키텍처 구축 진입로는 낮으나, 엔터프라이즈급 신뢰성과 글로벌 규모의 인프라 구축 장벽이 높음",
+      "substitutes": "low - 단일 목적의 보안 도구들이 존재하나, 통합된 IT·보안·컴플라이언스 플랫폼을 대체하기는 어려움",
+      "buyer_power": "high - 대형 엔터프라이즈 고객의 협상력이 강하고, 다양한 경쟁 솔루션 간 비교 검토가 용이함",
+      "supplier_power": "low - 자체 클라우드 플랫폼 및 전 세계 분산 인프라를 활용하므로 특정 핵심 공급자에 대한 의존도가 낮음",
+      "rivalry": "high - Tenable, Rapid7, 대형 보안/클라우드 플레이어들과의 치열한 기능 및 가격 경쟁 지속"
+    },
+    "competitive_advantages": [
+      "하드웨어 구매 및 관리가 필요 없는 완벽한 클라우드 네이티브 아키텍처로 낮은 총소유비용(TCO) 실현",
+      "IT 자산 발견, 취약점 관리, 컴플라이언스, 리스크 정량화를 단일 플랫폼(Enterprise TruRisk Platform)으로 통합",
+      "글로벌 규모로 신속한 배포 및 업데이트가 가능한 확장성 높은 분산 클라우드 플랫폼 보유",
+      "IT, 정보보안, 애플리케이션 보안, 개발자 조직 전체가 단일 뷰를 공유할 수 있는 협업 환경 제공"
+    ],
+    "competitive_weaknesses": [
+      "단일 엔드포인트 방어(EDR)나 클라우드 네이티브 응용 프로그램 보호(CNAPP) 등 특정 하이퍼니치 영역에서는 전문 경쟁사에 비해 인지도나 기능이 제한적일 수 있음",
+      "대형 종합 보안 플랫폼(예: Microsoft, CrowdStrike)의 강력한 번들링 공세에 대응해야 하는 압박",
+      "고객사 규모가 SMB부터 대기업까지 걸쳐 있어 고마진 대형 엔터프라이즈 영업 전환 속도가 상대적으로 느릴 수 있음"
+    ]
+  },
+  "category_d_thesis": {
+    "rs_rating": 93,
+    "score": 59.3,
+    "vcp_quality": 0.0,
+    "stage": 2,
+    "stage_name": "Advancing",
+    "peg_ratio": 1.43,
+    "trailing_pe": 41.88581,
+    "forward_pe": 27.735994,
+    "ev_to_ebitda": 30.56,
+    "price_to_sales": 11.71967,
+    "stop_loss_pct": -7.0,
+    "outperform_1y_vs_nasdaq": 59.46,
+    "outperform_6m_vs_nasdaq": 124.09,
+    "outperform_1m_vs_nasdaq": 24.29,
+    "lynch_category": "Stalwart",
+    "moat_type": "Switching Costs",
+    "moat_evidence": [
+      "단일 클라우드 플랫폼을 통해 IT, 보안, 규정 준수 솔루션을 통합 제공하여 고객이 교체 시 높은 전환 비용과 운영 중단 위험을 겪게 됨.",
+      "자산 발견, 취약점 식별, 위험 정량화 및 수정 조치 검증에 이르는 전체 보안 수명주기를 자동화하여 핵심 인프라에 깊게 통합됨."
+    ],
+    "moat_durability_years": "5~10년",
+    "new_trigger": "Enterprise TruRisk Platform 기반 취약점 정량화 및 리스크 관리 솔루션의 채택 확대",
+    "bull_case": "클라우드 및 OT 보안 인프라 복잡성 심화로 통합 플랫폼 수요가 급증하여 3년 내 연평균 15% 이상의 매출 성장과 높은 이익률 유지",
+    "base_case": "기존 고객의 안정적인 리텐션과 모듈 업셀링을 바탕으로 10~11% 수준의 매출 성장과 30% 이상의 견조한 ROE를 지속 달성함",
+    "bear_case": "단일 제품 중심의 보안 경쟁 심화와 거시경제 불확실성으로 인한 기업들의 IT 지출 축소 시, 성장 모멘텀 둔화 및 밸류에이션 하방 압력 발생",
+    "key_metrics_to_watch": [
+      "매출 성장률 (TTM)",
+      "영업이익률 (OPM) 및 순이익률 (NPM)",
+      "3년 순이익 연평균 성장률 (3Y NI CAGR)",
+      "종합 리스크 플랫폼(TruRisk) 도입 고객 수 및 확장률"
+    ]
+  },
+  "category_e_risks": {
+    "top_risks": [
+      {
+        "category": "거시",
+        "description": "분기별 및 연간 실적이 수요 변화, 거시경제 악화, 환율 변동 등으로 인해 크게 변동할 수 있어 시장의 기대치를 충족하지 못할 경우 주가가 하락할 수 있습니다.",
+        "severity": "high"
+      },
+      {
+        "category": "경쟁",
+        "description": "IT 및 보안 시장은 기술 발전이 빠르고 경쟁이 치열하여, 가격 인하 압력과 마진 축소가 발생할 수 있으며 신규 솔루션이 시장에서 외면받을 위험이 있습니다.",
+        "severity": "high"
+      },
+      {
+        "category": "재무",
+        "description": "운영 비용의 상당 부분이 고정되어 있어 매출이 예상에 미달할 경우 단기적으로 마진 악화를 방어하기 어렵고 수익성에 타격을 입을 수 있습니다.",
+        "severity": "medium"
+      },
+      {
+        "category": "규제",
+        "description": "국내외 규제 및 법적 환경의 빈번하고 예측 불가능한 변화로 인해 준수 비용이 증가하고 사업 운영에 차질이 생길 수 있습니다.",
+        "severity": "medium"
+      },
+      {
+        "category": "고객집중도",
+        "description": "고객의 갱신율 저하, IT 예산 축소, 구매 지연 등으로 인해 핵심 고객층으로부터의 반복 매출 확보가 불확실해질 수 있습니다.",
+        "severity": "medium"
+      },
+      {
+        "category": "공급망",
+        "description": "서비스 중단, 실제 또는 인지된 보안 침해 사고, 제품 결함 등이 발생할 경우 고객 신뢰 상실 및 법적 소송으로 이어질 수 있습니다.",
+        "severity": "high"
+      }
+    ],
+    "inversion_scenarios": [
+      "핵심 클라우드 플랫폼에서 대규모 보안 침해 사고나 치명적인 서비스 중단이 발생하여 고객 데이터가 유출되고 기업 신뢰도가 완전히 실추되는 시나리오",
+      "차세대 보안 및 컴플라이언스 기술 트렌드 변화에 적응하지 못해 대형 경쟁사들에게 시장 점유율을 급격히 빼앗기고 매출이 지속적으로 역성장하는 시나리오",
+      "글로벌 경기 침체 장기화로 기업들이 IT 보안 예산을 대대적으로 삭감하고 신규 계약 및 갱신이 급감하여 고정비를 감당하지 못하고 적자로 전환되는 시나리오"
+    ],
+    "exit_signals": [
+      "핵심 고객의 이탈률(Churn rate)이 급증하고 순보유매출(NRR)이 지속적으로 하락하는 현상",
+      "주요 경쟁사들의 공세로 인해 신제품 출시가 지연되고 평균 판매 단가(ASP)가 가파르게 하락하는 추세",
+      "반복되는 보안 사고 발생으로 인해 규제 당국의 조사를 받거나 대규모 고객 소송이 제기되는 경우"
+    ]
+  },
+  "wikipedia_summary": "",
+  "translated_at": {
+    "GoogleWebTranslator": "2026-12-10T10:39:30.437780+00:00"
+  }
+}

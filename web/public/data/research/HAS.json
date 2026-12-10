@@ -1,0 +1,237 @@
+{
+  "ticker": "HAS",
+  "company": "Hasbro, Inc.",
+  "market": "US",
+  "sector": "Consumer Cyclical",
+  "industry": "Leisure",
+  "generated_at": "2026-12-10T10:34:51.071091+00:00",
+  "primary_passed": 12,
+  "primary_total": 13,
+  "llm_status": "ok",
+  "yf_metadata": {
+    "market_cap": 16811483136,
+    "shares_outstanding": 139862589,
+    "employees": 4520,
+    "country": "United States",
+    "website": "https://corporate.hasbro.com",
+    "beta": 0.38
+  },
+  "category_a_business": {
+    "overview": "해즈브로는 완구, 게임, 지식재산권을 아우르는 글로벌 엔터테인먼트 기업입니다.",
+    "milestones": [
+      "1923: 하센펠드 형제에 의해 회사 설립",
+      "1935: 모노폴리 판권 인수 및 보드게임 시장 진출",
+      "1984: 트랜스포머 브랜드 런칭으로 완구 시장 석권",
+      "1991: 파커 브라더스와 밀턴 브래들리 합병",
+      "1999: 마법사의 해안(Wizards of the Coast) 인수",
+      "2019: eOne(엔터테인먼트 원) 인수 미디어 역량 강화"
+    ],
+    "business_model": "자체 IP와 파트너 브랜드의 완구 제조, 디지털 게임 및 라이선싱을 통해 수익을 창출합니다.",
+    "revenue_streams": [
+      "소비자 제품 완구 및 게임 판매",
+      "위저즈 오브 코스트 및 디지털 게이밍",
+      "지식재산권(IP) 라이선스 로열티",
+      "디지털 게임 및 모바일 게임 수익 배분"
+    ],
+    "value_chain_position": "Upstream / midstream - IP 기획부터 완구 제조 및 디지털 콘텐츠 라이선싱까지 총괄",
+    "products": [
+      "트랜스포머 및 네프 완구",
+      "모노폴리 및 매직 더 개더링",
+      "던전앤드래곤",
+      "플레이도우 및 페파피그",
+      "디지털 및 모바일 게임 라이선스"
+    ],
+    "channels": [
+      "B2C 및 D2C 온라인 자사몰",
+      "대형 유통업체 및 완구 전문 도매",
+      "디지털 앱스토어 및 플랫폼"
+    ],
+    "key_customers": "글로벌 어린이, 가족, 키덜트 및 팬덤층을 대상으로 합니다."
+  },
+  "category_b_financials": {
+    "roe": 1.4,
+    "roa": 0.15,
+    "profit_margin": 0.18,
+    "operating_margin": 0.28,
+    "gross_margin": 0.65,
+    "revenue_growth_ttm": 0.15,
+    "earnings_growth_ttm": 0.69,
+    "dividend_yield": 2.39,
+    "payout_ratio": 0.42,
+    "annual_revenue": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "annual_operating_income": [
+      1058000000.0,
+      727400000.0,
+      191400000.0,
+      429800000.0,
+      null
+    ],
+    "annual_eps": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "annual_free_cf": [
+      694900000.0,
+      649900000.0,
+      516300000.0,
+      198700000.0,
+      null
+    ],
+    "annual_total_debt": [
+      3295500000.0,
+      3410600000.0,
+      3496300000.0,
+      4006400000.0,
+      null
+    ],
+    "annual_equity": [
+      538500000.0,
+      1157600000.0,
+      1061900000.0,
+      2832800000.0,
+      null
+    ],
+    "annual_periods": [
+      "2025-12-31",
+      "2024-12-31",
+      "2023-12-31",
+      "2022-12-31",
+      "2021-12-31"
+    ],
+    "quarterly_eps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "quarterly_revenue": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "quarterly_periods": [
+      "2026-09-30",
+      "2026-06-30",
+      "2026-03-31",
+      "2025-12-31",
+      "2025-09-30",
+      "2025-06-30",
+      "2025-03-31"
+    ],
+    "eps_qoq_yoy_pct": 69.2,
+    "sales_yoy_pct": 15.0,
+    "roe_pct": 139.78
+  },
+  "category_c_market": {
+    "error": "parse: Expecting ',' delimiter: line 28 column 6 (char 1076)",
+    "raw": "{\n  \"tam_estimate_usd_b\": \"약 $100B ~ $120B (글로벌 완구, 보드게임, 디지털 카드 게임 및 관련 IP 라이선싱 시장 규모 추정치 기준)\",\n  \"tam_cagr_pct\": \"약 4% ~ 6% (글로벌 장난감 및 디지털 게임 시장의 꾸준한 팬덤 성장과 디지털 전환 트렌드에 근거)\",\n  \"growth_drivers\": [\n    \"Wizards of the Coast 및 디지털 게임 부문(Magic: The Gathering, D&D)의 지속적인 기록적 성장\",\n    \"Monopoly Go! 등 핵심 IP를 활용한 고수익 디지털 및 소비자 제품 라이선싱 확대\",\n    \"Playing to Win 전략 및 Operational Excellence 프로그램을 통한 비용 절감 및 마진 개선\",\n    \"트랜스포머, 페파피그, 베이블레이드 등 글로벌 프랜차이즈 IP의 가치 극대화\",\n    \"아바타, 파이널판타지, 마블 등 강력한 파트너사 브랜드와의 협업"
+  },
+  "category_d_thesis": {
+    "rs_rating": 70,
+    "score": 67.0,
+    "vcp_quality": 0.0,
+    "stage": 2,
+    "stage_name": "Advancing",
+    "peg_ratio": 1.09,
+    "trailing_pe": 17.91356,
+    "forward_pe": 17.167381,
+    "ev_to_ebitda": 12.438,
+    "price_to_sales": 3.2448335,
+    "stop_loss_pct": -7.0,
+    "outperform_1y_vs_nasdaq": 50.23,
+    "outperform_6m_vs_nasdaq": 52.44,
+    "outperform_1m_vs_nasdaq": 4.71,
+    "lynch_category": "Stalwart",
+    "moat_type": "Intangible Assets",
+    "moat_evidence": [
+      "MAGIC: THE GATHERING, MONOPOLY, TRANSFORMERS 등 독보적인 글로벌 지식재산권(IP) 보유",
+      "100년 이상의 업력을 바탕으로 한 전 세계 키즈, 패밀리, 팬 대상 브랜드 충성도 구축",
+      "Scopely와의 파트너십을 통한 'Monopoly Go!' 등 디지털 게임 및 라이선싱 부문의 강력한 수익 창출"
+    ],
+    "moat_durability_years": "10년 이상",
+    "new_trigger": "Wizards of the Coast의 디지털 게임 부문 성장 및 지속적인 비용 절감 전략(Operational Excellence) 실행",
+    "bull_case": "매직 더 개더링 및 디지털 라이선싱의 고성장과 비용 구조 개선 효과로 수익성 극대화 및 주가 상승세 지속",
+    "base_case": "핵심 IP의 안정적인 오프라인 및 디지털 매출 유지와 마이그레이션 효과로 시장 평균 수준의 견조한 실적 달성",
+    "bear_case": "소비재 부문 수요 둔화 및 주요 파트너십 성과 부진 시 실적 변동성 확대 및 주가 하락 가능성",
+    "key_metrics_to_watch": [
+      "Wizards of the Coast 및 디지털 게이밍 세그먼트 매출 성장률",
+      "Operational Excellence 프로그램에 따른 비용 절감 달성도",
+      "소비자 제품(Consumer Products) 부문의 영업이익률",
+      "주요 IP(모노폴리, 트랜스포머 등) 기반 라이선싱 수수료 추이"
+    ]
+  },
+  "category_e_risks": {
+    "top_risks": [
+      {
+        "category": "거시",
+        "description": "미국 정부의 급격한 무역 정책 및 관세 변경으로 인해 2025년 중 약 4,490만 달러의 관세 비용이 발생했으며, 향후 원가 상승 및 수요 위축을 초래할 수 있습니다.",
+        "severity": "high"
+      },
+      {
+        "category": "재무",
+        "description": "관세 및 거시경제적 역풍에 따른 실적 전망 하향으로 2025년 2분기 소비자 제품(Consumer Products) 부문에서 10억 2,190만 달러의 비현금성 영업권 손상차손이 발생했습니다.",
+        "severity": "high"
+      },
+      {
+        "category": "규제",
+        "description": "2026년 2월 미국 대법원의 IEEPA 관세 위헌 판결 등 무역 법적 환경의 급격한 변화로 인해 기납부 관세 환급 가능성 및 관련 회계 처리에 불확실성이 존재합니다.",
+        "severity": "medium"
+      },
+      {
+        "category": "공급망",
+        "description": "관세 및 글로벌 무역 마찰에 대응하기 위해 공급망 소싱 전략 변경 및 가격 조정을 단행해야 하며, 이 과정에서 비용 증가나 공급 차질이 발생할 수 있습니다.",
+        "severity": "medium"
+      },
+      {
+        "category": "경쟁",
+        "description": "소비자 제품 및 완구 시장 내 경쟁 심화로 인해 'Optimize Brands' 및 'Reinvent Brands' 포트폴리오의 매출이 전년 대비 각각 4.6%, 13.7% 감소했습니다.",
+        "severity": "medium"
+      },
+      {
+        "category": "고객집중도",
+        "description": "디지털 게임 및 모바일 플랫폼 라이선스(예: 모노폴리 고!의 Scopely 등) 의존도가 높아짐에 따라 파트너사의 성과나 계약 조건 변화에 실적이 크게 좌우될 수 있습니다.",
+        "severity": "medium"
+      }
+    ],
+    "inversion_scenarios": [
+      "핵심 성장 동력인 매직 더 개더링(Magic: The Gathering) 및 디지털 라이선스(Monopoly GO!)의 인기가 급격히 식고 대안 IP 발굴에 실패할 경우",
+      "지속적인 관세 부담과 공급망 교란으로 인해 주력 완구 및 소비자 제품 사업부의 적자가 만성화되어 재무 건전성이 심각하게 훼손될 경우",
+      "핵심 파트너사들과의 라이선스 계약이 종료되거나 유리하지 않은 조건으로 재협상되어 수익성이 급감할 경우"
+    ],
+    "exit_signals": [
+      "핵심 브랜드(Grow Brands)의 매출 성장세가 꺾이고 매직 더 개더링 및 디지털 게임 부문의 이용자 지표가 지속적으로 하락할 때",
+      "관세 및 공급망 비용 압박을 판가 인상이나 비용 절감으로 상쇄하지 못해 영업이익률 회복이 불가능해질 때",
+      "소비자 제품 부문의 추가적인 대규모 자산 손상차손(Impairment)이 발생하여 재무구조 악화가 가시화될 때"
+    ]
+  },
+  "wikipedia_summary": "Hasbro, Inc. is an American multinational toy manufacturing and media company headquartered in Pawtucket, Rhode Island. Founded on December 6, 1923, by Henry, Hillel, and Herman Hassenfeld, the company develops and sells toys, games, and entertainment properties. Hasbro owns several brands, including Transformers, G.I. Joe, Monopoly, Peppa Pig, Furby, Nerf, Play-Doh, Power Rangers, and My Little Pony.",
+  "translated_at": {
+    "GoogleWebTranslator": "2026-12-10T10:39:05.436917+00:00"
+  }
+}

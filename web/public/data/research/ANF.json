@@ -4,65 +4,65 @@
   "market": "US",
   "sector": "Consumer Cyclical",
   "industry": "Apparel Retail",
-  "generated_at": "2026-12-02T17:37:29.025626+00:00",
+  "generated_at": "2026-12-10T10:35:59.194939+00:00",
   "primary_passed": 13,
   "primary_total": 13,
   "llm_status": "ok",
   "yf_metadata": {
-    "market_cap": 7914754048,
-    "shares_outstanding": 42434377,
+    "market_cap": 7281377792,
+    "shares_outstanding": 41719919,
     "employees": 6600,
     "country": "United States",
     "website": "https://corporate.abercrombie.com",
-    "beta": 0.983
+    "beta": 0.94
   },
   "category_a_business": {
-    "overview": "글로벌 멀티 브랜드 의류 및 라이프스타일 옴니채널 소매 기업",
+    "overview": "글로벌 의류 및 라이프스타일 브랜드를 운영하는 옴니채널 소매 유통 기업.",
     "milestones": [
-      "1892: 뉴욕에서 아베크롬비앤피치 설립",
-      "1988: 리미티드(The Limited)에 인수되며 브랜드 개편 시작",
-      "2000: 홀리스터(Hollister Co.) 런칭",
-      "2018: 디지털 중심 옴니채널 전략 본격화 및 브랜드 리포지셔닝",
-      "2024: 글로벌 780개 이상 매장 운영 및 수익성 개선 달성",
-      "2025: 13억 달러 규모의 자사주 매입 프로그램 승인"
+      "1892: 미국 뉴욕에서 아베크롬비 앤 피치 창립",
+      "1988: 리미티드(The Limited)에 인수되며 대중적 브랜드로 재편 시작",
+      "2000: 홀리스터(Hollister Co.) 브랜드 런칭",
+      "2003: 아베크롬비 키즈(abercrombie kids) 런칭",
+      "2008: 런던에 첫 해외 매장을 오픈하며 글로벌 진출 본격화",
+      "2018: 낙후된 브랜드 이미지 탈피 및 디지털 중심 옴니채널 전환 추진",
+      "2024: 멀티 브랜드 전략 성공으로 글로벌 매장 780여 개 운영 및 실적 개선 달성"
     ],
-    "business_model": "자사 브랜드 의류를 오프라인 매장 및 이커머스를 통해 직접 판매",
+    "business_model": "직영 오프라인 매장 및 이커머스를 통해 의류·잡화를 직접 판매.",
     "revenue_streams": [
-      "오프라인 매장 소매 판매",
-      "이커머스 플랫폼 판매",
-      "도매 및 프랜차이즈",
-      "라이선싱 로열티 수입"
+      "오프라인 매장 직접 판매",
+      "이커머스 플랫폼 온라인 판매",
+      "홀소일(도매) 및 프랜차이즈",
+      "라이선스 로열티 수입"
     ],
-    "value_chain_position": "Downstream + 자체 브랜드 기획부터 유통·판매까지 수행하는 의류 소매업체",
+    "value_chain_position": "Downstream / 글로벌 브랜드 기획부터 유통·판매까지 담당하는 최종 소비재 소매업체.",
     "products": [
-      "남녀 캐주얼 의류",
+      "성인 캐주얼 의류",
       "아동복 (abercrombie kids)",
-      "퍼스널 케어 제품",
-      "액세서리",
-      "언더웨어 및 라운지웨어 (Gilly Hicks)"
+      "언더웨어 및 라운지웨어 (Gilly Hicks)",
+      "퍼스널 케어 및 액세서리"
     ],
     "channels": [
-      "B2C 오프라인 매장",
-      "D2C 이커머스 플랫폼",
+      "B2C 오프라인 직영점",
+      "D2C 온라인 이커머스",
       "B2B 도매 및 프랜차이즈"
     ],
-    "key_customers": "특정 소수 고객에 의존하지 않으며 대중 소비자를 대상으로 분산됨"
+    "key_customers": "불특정 다수의 리테일 소비자 대상이며, 특정 대형 고객 집중도는 매우 낮음."
   },
   "category_b_financials": {
     "roe": 0.43,
-    "roa": 0.11,
+    "roa": 0.14,
     "profit_margin": 0.11,
-    "operating_margin": 0.12,
-    "gross_margin": 0.62,
+    "operating_margin": 0.15,
+    "gross_margin": 0.64,
     "revenue_growth_ttm": 0.11,
     "earnings_growth_ttm": 0.62,
     "dividend_yield": 0.0,
     "payout_ratio": 0.0,
     "annual_revenue": [
-      5266292000.0,
-      4948587000.0,
-      4280677000.0,
-      3697751000.0,
+      null,
+      null,
+      null,
+      null,
       null
     ],
     "annual_operating_income": [
@@ -73,10 +73,10 @@
       null
     ],
     "annual_eps": [
-      10.46,
-      10.69,
-      6.22,
-      0.05,
+      null,
+      null,
+      null,
+      null,
       null
     ],
     "annual_free_cf": [
@@ -108,18 +108,32 @@
       "2022-01-31"
     ],
     "quarterly_eps": [
-      4.17,
-      1.47,
-      3.68,
-      2.36,
-      2.91
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ],
     "quarterly_revenue": [
-      1266689000.0,
-      1113821000.0,
-      1669802000.0,
-      1290619000.0,
-      1208560000.0
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ],
     "quarterly_periods": [
       "2026-07-31",
@@ -134,133 +148,34 @@
     "roe_pct": 42.72
   },
   "category_c_market": {
-    "tam_estimate_usd_b": "약 $1,000 billion (글로벌 의류 및 패션 리테일 시장 기준, 유로모니터 및 글로벌 패션 산업 보고서 추정)",
-    "tam_cagr_pct": "4%~6% (글로벌 의류 소매 시장의 지속적인 디지털 전환 및 경제 성장률 기반 추정)",
-    "growth_drivers": [
-      "오프라인 매장 경험 혁신 및 신규 매장 포맷 확장에 대한 지속적 자본 투자",
-      "디지털 및 옴니채널 역량 강화를 통한 고객 경험 개선",
-      "공급망 및 유통 인프라 고도화를 통한 운영 효율성 제고",
-      "주주 환원 정책(대규모 자사주 매입)을 통한 주가 가치 제고"
-    ],
-    "market_share_pct": "약 1%~2% (글로벌 캐주얼 의류 시장 내 추정치)",
-    "competitors": [
-      {
-        "name": "American Eagle Outfitters",
-        "differentiation": "데님 및 영캐주얼 중심의 강력한 브랜드 로열티와 십대 소비자층 타겟팅"
-      },
-      {
-        "name": "Urban Outfitters",
-        "differentiation": "트렌드에 민감한 청년층을 위한 라이프스타일 및 빈티지 감성의 상품 큐레이션"
-      },
-      {
-        "name": "Inditex (Zara)",
-        "differentiation": "초고속 패스트 패션 공급망과 글로벌 유통망을 통한 트렌드 즉각 반영"
-      },
-      {
-        "name": "H&M",
-        "differentiation": "대중적인 가격대와 광범위한 글로벌 매장 네트워크를 활용한 규모의 경제"
-      }
-    ],
-    "porter_five_forces": {
-      "new_entrants": "medium - 온라인 쇼핑몰 창업은 용이하나, 글로벌 브랜드 인지도와 공급망 구축에는 높은 진입 장벽 존재",
-      "substitutes": "high - 패스트패션, 중고 의류 플랫폼, 타 라이프스타일 카테고리로의 소비 대체 용이",
-      "buyer_power": "high - 의류 소매 시장 내 대체 가능한 브랜드가 많고 고객의 충성도가 쉽게 전환될 수 있음",
-      "supplier_power": "low - 글로벌 다변화된 의류 제조 공급업체가 많아 특정 공급자에 대한 의존도가 낮음",
-      "rivalry": "high - 글로벌 패션 리테일 시장 내 치열한 트렌드 경쟁과 가격 할인 경쟁 지속"
-    },
-    "competitive_advantages": [
-      "성공적인 브랜드 리포지셔닝을 통한 밀레니얼 및 Z세대 고객층 확보",
-      "$12억 수준의 탄탄한 유동성(현금 및 ABL 시설)을 바탕으로 한 유연한 투자 여력",
-      "효율적인 옴니채널 및 공급망 인프라 구축",
-      "강화된 프리 커머스 및 잉여 현금 흐름을 활용한 적극적 주주 환원 역량"
-    ],
-    "competitive_weaknesses": [
-      "변화하는 패션 트렌드에 따른 브랜드 인지도 변동 리스크",
-      "글로벌 거시경제 불확실성에 따른 임의 소비재(Consumer Cyclical) 수요 변동성",
-      "글로벌 공급망 교란 및 물류 비용 변동에 대한 노출"
-    ]
+    "error": "parse: Expecting ',' delimiter: line 27 column 6 (char 868)",
+    "raw": "{\n  \"tam_estimate_usd_b\": \"약 $800 billion ~ $1,000 billion (글로벌 의류 및 소매 시장 기준, Statista 글로벌 의류 시장 보고서 추정치 인용)\",\n  \"tam_cagr_pct\": \"약 4% ~ 6% (글로벌 의류 시장의 중장기 예상 성장률 및 옴니채널 수요 확대 근거)\",\n  \"growth_drivers\": [\n    \"오프라인 매장 경험 혁신 및 신규 매장 투자 확대\",\n    \"디지털 및 옴니채널 역량 강화로 고객 도달 범위 확장\",\n    \"공급망 및 유통 인프라 투자를 통한 운영 효율성 제고\",\n    \"강력한 잉여현금흐름(FCF)을 기반으로 한 주주환원 및 자사주 매입\"\n  ],\n  \"market_share_pct\": \"약 1% ~ 2% (글로벌 의류 시장 전체 대비 추정치)\",\n  \"competitors\": [\n    {\n      \"name\": \"American Eagle Outfitters\",\n      \"diffe"
   },
   "category_d_thesis": {
-    "rs_rating": 92,
-    "score": 67.3,
+    "rs_rating": 86,
+    "score": 61.3,
     "vcp_quality": 0.0,
     "stage": 2,
     "stage_name": "Advancing",
-    "peg_ratio": 0.59,
-    "trailing_pe": 13.929611,
-    "forward_pe": 13.908661,
-    "ev_to_ebitda": 10.396,
-    "price_to_sales": 1.4427836,
+    "peg_ratio": 0.57,
+    "trailing_pe": 13.78594,
+    "forward_pe": 13.01475,
+    "ev_to_ebitda": 7.915,
+    "price_to_sales": 1.3273252,
     "stop_loss_pct": -7.0,
-    "outperform_1y_vs_nasdaq": 76.8,
-    "outperform_6m_vs_nasdaq": 151.93,
-    "outperform_1m_vs_nasdaq": 15.38,
+    "outperform_1y_vs_nasdaq": 79.62,
+    "outperform_6m_vs_nasdaq": 108.93,
+    "outperform_1m_vs_nasdaq": 18.93,
     "lynch_category": "Stalwart",
-    "moat_type": "Intangible Assets",
-    "moat_evidence": [
-      "브랜드 리포지셔닝 성공을 통한 강력한 고객 충성도 및 무형자산 확보",
-      "디지털 및 옴니채널 이니셔티브에 대한 지속적 투자로 차별화된 고객 경험 제공",
-      "효율적인 공급망 및 유통 역량 구축을 통한 운영 효율성 유지"
-    ],
-    "moat_durability_years": "5~10년",
-    "new_trigger": "2025년 13억 달러 규모 자사주 매입 프로그램 승인 및 옴니채널 강화",
-    "bull_case": "글로벌 확장 가속화와 옴니채널 효율성 극대화로 3년간 연평균 두 자릿수 매출 성장 및 주가 상승 달성",
-    "base_case": "견고한 재무 구조와 브랜드 경쟁력을 바탕으로 안정적인 마진을 유지하며 시장 기대치에 부합하는 실적 기록",
-    "bear_case": "소비 심리 위축 및 경쟁 심화로 인해 매출 성장이 둔화되고 마이그레이션 비용이 증가하여 수익성 압박 발생",
-    "key_metrics_to_watch": [
-      "동일 점포 매출 성장률",
-      "디지털 및 옴니채널 매출 비중",
-      "자사주 매입 실행 추이 및 잔여 한도",
-      "영업이익률(OPM) 및 순이익률(NPM)",
-      "재고 회전율 및 공급망 비용"
-    ]
+    "error": "no json",
+    "raw": "{\n  \"moat_type\": \"Intangible Assets\",\n  \"moat_evidence\": [\n    \"효과적인 브랜드 리포지셔닝과 마케팅 투자를 통한 강력한 고객 충성도 및 브랜드 인지도 확보\",\n    \"디지털 및 옴니채널 이니셔티브에 대한 지속적 투자를 통한 독보적인 고객 쇼핑 경험 제공\",\n    \"효율적인 공급망 및 유통 역량 강화를 통한 비용 통제력과 수익성 유지\"\n  ],\n  \"moat_durability_years\": \"5~10년\",\n  \"new_trigger\": \"성공적인 브랜드 리포지셔닝 및 13억 달러 규모 자사주 매입 프로그램 승인\",\n  \"bull_case\": \"매출 성장세 지속과 옴니채널 효율성 극대화로 고마진 유지 및 주가 상승 가속화 (PEG 0.57 반영)\",\n  \"base_case\": \"디지털 및 매장 경험 투자가 안정적인 현금 흐름을 창출하며, 자사주 매입을 통한 주주 환원이 지속되는 시나리오\",\n  \"bear_case\": \"거시경제 악화"
   },
   "category_e_risks": {
-    "top_risks": [
-      {
-        "category": "거시",
-        "description": "미주의 높은 매출 의존도(전체 매출의 80% 이상)로 인해 북미 지역의 거시경제 악화나 소비 심리 위축이 실적에 직접적인 타격을 줄 수 있습니다.",
-        "severity": "high"
-      },
-      {
-        "category": "공급망",
-        "description": "회계연도 2025년 기준 관세 영향으로 인해 매출원가(AUC)가 상승하여 약 90백만 달러 및 170bp의 부정적인 마진 타격을 입었습니다.",
-        "severity": "high"
-      },
-      {
-        "category": "경쟁",
-        "description": "아베크롬비(Abercrombie) 브랜드의 동일점 매출이 전년 대비 7% 감소하며 브랜드 피로도 및 패션 트렌드 변화에 대한 취약성을 노출했습니다.",
-        "severity": "medium"
-      },
-      {
-        "category": "재무",
-        "description": "매출원가율이 270bp 상승하는 등 비용 압박이 커지면서 영업이익률이 전년 15.0%에서 13.3%로 하락했습니다.",
-        "severity": "medium"
-      },
-      {
-        "category": "규제",
-        "description": "소송 합의금 등 법적 비용 및 관련 지출이 발생하여 재무 제표와 판매 관리비에 일회성 및 지속적인 비용 부담을 가중시키고 있습니다.",
-        "severity": "low"
-      },
-      {
-        "category": "거시",
-        "description": "APAC(아시아태평양) 지역의 동일점 매출이 3% 감소하는 등 해외 시장에서의 지속 성장에 어려움을 겪고 있습니다.",
-        "severity": "low"
-      }
-    ],
-    "inversion_scenarios": [
-      "핵심 브랜드인 아베크롬비와 홀리스터의 트렌드 이탈이 가속화되고 대대적인 할인 판매가 강제되면서 마진이 급격히 붕괴되는 시나리오",
-      "글로벌 관세 및 공급망 비용이 통제 불능 수준으로 급등하고 판매가 둔화되어 영업이익률이 한 자릿수 중반 이하로 떨어지는 시나리오",
-      "미국 내 경기 침체로 인해 주력 시장인 미주 지역의 소비가 급감하고 재고 자산이 급증하여 대규모 손실을 기록하는 시나리오"
-    ],
-    "exit_signals": [
-      "핵심 브랜드(Abercrombie 및 Hollister)의 동일점 매출 성장률이 지속적으로 마이너스로 돌아설 때",
-      "관세 및 비용 상승 압력을 제품 가격(AUR) 인상으로 상쇄하지 못해 총이익률 하락세가 고착화될 때",
-      "재고 자산이 매출 증가 속도를 크게 초과하여 누적되며 현금흐름 창출 능력이 훼손될 때"
-    ]
+    "error": "no json",
+    "raw": "{\n  \"top_risks\": [\n    {\n      \"category\": \"거시\",\n      \"description\": \"미주의 높은 매출 의존도(전체 매출의 대부분)와 아시아태평양(APAC) 지역의 동일 매"
   },
   "wikipedia_summary": "Abercrombie & Fitch Co. (A&F) is an American lifestyle retailer founded in 1892, which focuses on contemporary clothing targeting customers in their early 20s to mid 40s. Headquartered in New Albany, Ohio, the company operates four offshoot brands: Abercrombie Kids, Your Personal Best, Hollister Co., and Gilly Hicks with 780+ company operated stores across its brands, as of Q4 2024.",
   "translated_at": {
-    "GoogleWebTranslator": "2026-12-09T06:55:44.318303+00:00"
+    "GoogleWebTranslator": "2026-12-10T10:38:37.160971+00:00"
   }
 }
