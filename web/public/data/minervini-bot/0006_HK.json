@@ -1,8 +1,8 @@
 {
   "$schema": "minervini-bot.v1",
   "ticker": "0006.HK",
-  "generated_at": "2026-12-10T10:32:01.594059+00:00",
-  "source_results_date": "2026-12-10",
+  "generated_at": "2026-12-11T11:41:54.781742+00:00",
+  "source_results_date": "2026-12-11",
   "verdict": "AVOID",
   "verdict_kr": "회피",
   "confidence": 0.25,
@@ -25,7 +25,7 @@
   "framework": {
     "trend_template_score": "7/8",
     "vcp_quality_score": "5/8",
-    "rs_rating": 90,
+    "rs_rating": 91,
     "stage": 3,
     "base_count": 1,
     "late_base_warning": false,

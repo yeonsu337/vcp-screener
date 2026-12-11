@@ -1,26 +1,26 @@
 {
   "$schema": "minervini-bot.v1",
   "ticker": "HAS",
-  "generated_at": "2026-12-10T10:32:01.586882+00:00",
-  "source_results_date": "2026-12-10",
-  "verdict": "BUY_AT_PIVOT",
-  "verdict_kr": "매수 대기 (Pivot 돌파 시)",
-  "confidence": 0.79,
+  "generated_at": "2026-12-11T11:41:54.777957+00:00",
+  "source_results_date": "2026-12-11",
+  "verdict": "WATCH",
+  "verdict_kr": "관망",
+  "confidence": 0.69,
   "lines": [
-    "시장 약세 — 신규 진입 보류 권고, 신호 참고만.",
-    "매수 대기 — Stage 2 진입, pivot $123.88 근접(-2.97%).",
-    "13주 베이스 10.7% → 13.2% 수축, VDU 1.12× 진행.",
-    "Trend Template 8/8 통과, RS 70, RS 라인 신고가 +0.0%.",
-    "$123.88 돌파 시 매수·-7% 손절($115.21)·+20%($148.66) 절반 익절."
+    "시장 약세 — 매수 신호 자체 보류.",
+    "관망 — Stage 2 진입, VCP 미숙성(수축 2회, 마지막 13.18%).",
+    "13주 베이스 10.7% → 13.2%, VDU 1.25×, pivot $123.88(-5.29%).",
+    "Trend Template 8/8 통과, RS 70 — 추세는 살아있음.",
+    "Setup 재형성 대기. 수축 ≥3회 + 마지막 ≤6.5% + VDU ≤0.6× 충족 시 재평가."
   ],
   "action": {
-    "entry_type": "pivot_breakout",
-    "entry_price": 123.88,
-    "stop_price": 115.21,
-    "stop_pct": -7.0,
-    "target1_price": 148.66,
-    "target1_pct": 20.0,
-    "trailing_rule": "close_below_sma50_on_volume",
+    "entry_type": "none",
+    "entry_price": null,
+    "stop_price": null,
+    "stop_pct": null,
+    "target1_price": null,
+    "target1_pct": null,
+    "trailing_rule": null,
     "position_risk_pct": 1.5
   },
   "framework": {
@@ -48,7 +48,7 @@
   ],
   "key_failures": [
     "P2_last_contraction (13.18% vs 6.5%)",
-    "P3_vol_dryup (1.12× vs 0.6×)",
+    "P3_vol_dryup (1.25× vs 0.6×)",
     "P6_monotonic_decreasing (수축 단조 감소 위반)",
     "H4_ni_cagr_3y (NI CAGR 미달)"
   ],

@@ -4,12 +4,12 @@
   "market": "US",
   "sector": "Healthcare",
   "industry": "Biotechnology",
-  "generated_at": "2026-12-04T11:15:37.721779+00:00",
+  "generated_at": "2026-12-11T11:44:10.455852+00:00",
   "primary_passed": 12,
   "primary_total": 13,
   "llm_status": "ok",
   "yf_metadata": {
-    "market_cap": 41571758080,
+    "market_cap": 40559771648,
     "shares_outstanding": 445265805,
     "employees": 100,
     "country": "United States",
@@ -20,29 +20,32 @@
     "overview": "로열티 파마는 바이오제약 로열티를 선도적으로 매입하고 혁신 신약을 자금 지원하는 글로벌 최대의 로열티 전문 기업입니다.",
     "milestones": [
       "1996: 회사 설립 및 바이오제약 로열티 시장 개척",
-      "2020: 나스닥(NASDAQ) 상장 및 대규모 조직 재편 완료",
-      "2025: 연간 포트폴리오 수입 33억 달러 달성 및 신규 투자 집행"
+      "2020: 나스닥 상장 및 대규모 조직 개편 완료",
+      "2021: 글로벌 제약사 및 연구기관과의 파트너십 확대",
+      "2023: 주요 블록버스터 신약 로열티 포트폴리오 다각화",
+      "2025: 연간 포트폴리오 수취액 33억 달러 기록 및 대규모 자본 투자 집행"
     ],
-    "business_model": "바이오제약사 및 연구기관에 자금을 지원하고 의약품 매출에 연동된 로열티 수취",
+    "business_model": "바이오제약 기업 및 연구기관에 선발행 자금을 지원하고, 상용화된 의약품의 글로벌 매출에 연동된 로열티 수취로 수익 창출",
     "revenue_streams": [
-      "상업화된 의약품 로열티 수입",
-      "개발 단계 파이프라인 마일스톤",
-      "계약 기반 고정 수취금"
+      "상용화된 의약품 로열티 수취",
+      "개발 단계 제품 후보 관련 마일스톤 및 계약 수익",
+      "연구개발(R&D) 자금 지원 관련 수익"
     ],
-    "value_chain_position": "Midstream - 제약/바이오 연구개발 자금 조달과 상업화 매출 로열티를 연결하는 금융 플랫폼 역할",
+    "value_chain_position": "Midstream - 바이오제약 혁신 주체와 제약 시장을 연결하며 로열티 자산을 취득 및 관리하는 중간 금융·투자 역할",
     "products": [
-      "Trikafta (Vertex)",
+      "Trikafta 및 Alyftrek (Vertex)",
       "Trelegy (GSK)",
-      "Tysabri (Biogen)",
+      "Tysabri 및 Spinraza (Biogen)",
+      "Evrysdi (Roche)",
       "Xtandi (Astellas/Pfizer)",
-      "Tremfya (J&J)"
+      "Tremfya 및 Imbruvica (Johnson & Johnson)"
     ],
     "channels": [
-      "B2B 직접 계약",
-      "제약사 및 바이오텍 제휴",
-      "학술 기관 및 연구병원 협력"
+      "B2B 직접 계약 및 제휴",
+      "대학 및 연구 병원과의 협력",
+      "바이오텍 및 제약사 대상 자금 조달 패키지 제공"
     ],
-    "key_customers": "Top 5 상업화 치료제 및 핵심 제약사 파트너 중심의 다각화된 포트폴리오 보유"
+    "key_customers": "다수의 글로벌 상위 제약사 및 중소형 바이오텍, 학술·연구기관(특정 고객 집중도보다는 35개 이상의 상용화 제품과 20개의 개발 단계 후보 물질로 다각화됨)"
   },
   "category_b_financials": {
     "roe": 0.12,
@@ -52,13 +55,13 @@
     "gross_margin": 1.0,
     "revenue_growth_ttm": 0.13,
     "earnings_growth_ttm": -0.51,
-    "dividend_yield": 1.3,
+    "dividend_yield": 1.33,
     "payout_ratio": 0.6,
     "annual_revenue": [
-      2378193000.0,
-      2263576000.0,
-      2354554000.0,
-      2237215000.0,
+      null,
+      null,
+      null,
+      null,
       null
     ],
     "annual_operating_income": [
@@ -69,10 +72,10 @@
       null
     ],
     "annual_eps": [
-      1.78,
-      1.45,
-      2.53,
-      0.1,
+      null,
+      null,
+      null,
+      null,
       null
     ],
     "annual_free_cf": [
@@ -104,19 +107,31 @@
       "2021-12-31"
     ],
     "quarterly_eps": [
-      0.32,
-      0.04,
-      0.67,
-      0.38,
-      0.66,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null
     ],
     "quarterly_revenue": [
-      690103000.0,
-      674141000.0,
-      630576000.0,
-      621990000.0,
-      609291000.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null
     ],
     "quarterly_periods": [
@@ -133,94 +148,127 @@
     "roe_pct": 12.09
   },
   "category_c_market": {
-    "error": "no json",
-    "raw": "{\n  \"tam_estimate_usd_b\": \"약 $200B ~ $300B (추정) - 글로벌 제약/바이오 R&D 아웃소싱 및 신약 파이프라인 자금 조달 시장"
+    "tam_estimate_usd_b": "약 $200B ~ $300B (추정) - 글로벌 제약/바이오 기업들의 연간 R&D 지출 및 비핵심 로열티 자산 매각 시장 규모 기준",
+    "tam_cagr_pct": "6% ~ 8% (추정) - 글로벌 의약품 시장 성장 및 제약사의 자금 조달 수요 증가에 기인",
+    "growth_drivers": [
+      "제약사 및 바이오텍의 연구개발(R&D) 자금 조달 및 비dilutive(지분 희석 없는) 자본 수요 증가",
+      "상용화된 블록버스터 의약품 및 후기 임상 파이프라인(20개 개발 단계 후보물질)의 지속적인 매출 성장",
+      "대학, 연구 병원, 중소형 바이오텍과의 제휴를 통한 신규 로열티 자산 선점",
+      "정밀하고 엄격한 실사 프로세스를 통한 고품질 치료제 중심의 효율적인 자본 배분"
+    ],
+    "market_share_pct": "바이오파마 로열티 시장 내 1위 (구체적 점유율 미공개, 업계 최대 규모)",
+    "competitors": [
+      {
+        "name": "Pharmakon Advisors",
+        "differentiation": "대체 자산운용사로서 생명과학 부문 로열티 및 빚(Debt) 기반 금융 솔루션 제공"
+      },
+      {
+        "name": "DRI Capital",
+        "differentiation": "제약 로열티 펀딩의 선구자 중 하나로, 다양한 의약품 로열티 포트폴리오 운용"
+      },
+      {
+        "name": "OMERS Life Sciences",
+        "differentiation": "연기금 백그라운드를 바탕으로 한 장기적이고 안정적인 대규모 자본 투자 역량"
+      }
+    ],
+    "porter_five_forces": {
+      "new_entrants": "medium - 대규모 자본력과 전문적인 과학적 실사 능력이 요구되어 진입장벽이 높으나, 헬스케어 펀드 진입이 증가함.",
+      "substitutes": "medium - 전통적 제약사의 자체 파이프라인 개발, 벤처 캐피탈(VC), 기업공개(IPO), 전통적 부채 조달 방식 등과 경쟁.",
+      "buyer_power": "low - 자금이 필요한 제약사 및 바이오텍은 많으나, RPRX처럼 대규모 즉시 자본을 유연하게 투입할 수 있는 플레이어가 제한적임.",
+      "supplier_power": "medium - 대학, 연구소, 바이오텍 등 로열티 원천 제공자가 여러 대안을 고려할 수 있으나, RPRX의 풍부한 경험과 네트워크가 우위에 작용함.",
+      "rivalry": "medium - 선두 주자로서 독보적 지위를 점하고 있으나, 대형 사모펀드 및 대체투자 운용사들이 바이오파마 로열티 시장에 진입하며 경쟁 심화."
+    },
+    "competitive_advantages": [
+      "업계 최대 규모의 자금력과 스케일을 바탕으로 한 대형 트랜잭션 실행 역량",
+      "1996년부터 축적된 독점적 데이터, 분석 역량 및 심층적인 생명과학 전문성",
+      "유연한 계약 구조 설계 및 장기적 투자 타임라인을 제공하는 비즈니스 모델",
+      "Trikafta, Tremfya, Xtandi 등 글로벌 선도 치료제를 포함하는 다각화된 고품질 로열티 포트폴리오"
+    ],
+    "competitive_weaknesses": [
+      "특정 주요 블록버스터 의약품의 매출 의존도 및 특허 만료(Patent Cliff)에 따른 리스크",
+      "금리 변동 및 거시경제 불확실성에 따른 자본 조달 비용 및 투자 수익률 변동성",
+      "임상 개발 단계 후보물질의 실패 또는 규제 당국 승인 지연에 따른 잠재적 손실"
+    ]
   },
   "category_d_thesis": {
-    "rs_rating": 71,
-    "score": 53.7,
+    "rs_rating": 76,
+    "score": 53.6,
     "vcp_quality": 0.0,
     "stage": 0,
     "stage_name": "Unknown",
-    "peg_ratio": 2.1096,
-    "trailing_pe": 47.254906,
-    "forward_pe": 12.268794,
-    "ev_to_ebitda": 25.575,
-    "price_to_sales": 15.886426,
+    "peg_ratio": 9.46,
+    "trailing_pe": 46.104576,
+    "forward_pe": 11.970134,
+    "ev_to_ebitda": 25.111,
+    "price_to_sales": 15.499701,
     "stop_loss_pct": -7.0,
-    "outperform_1y_vs_nasdaq": 80.24,
-    "outperform_6m_vs_nasdaq": 40.06,
-    "outperform_1m_vs_nasdaq": 11.62,
+    "outperform_1y_vs_nasdaq": 89.41,
+    "outperform_6m_vs_nasdaq": 38.12,
+    "outperform_1m_vs_nasdaq": 8.82,
     "lynch_category": "Stalwart",
     "moat_type": "Intangible Assets",
     "moat_evidence": [
-      "1996년 설립 이후 바이오제약 로열티 시장의 선구자로서 독보적인 업계 네트워크와 파트너십 구축",
-      "30년 이상 축적된 독점적 데이터, 분석 역량 및 엄격한 실사 프로세스를 통한 고품질 자산 선별 능력",
-      "Vertex, GSK, Roche 등 글로벌 블록버스터 치료제를 포함하는 35개 이상의 상용화 제품 포트폴리오 보유"
+      "1996년 설립 이후 바이오제약 로열티 시장을 개척한 선도 기업으로서 독보적인 업력을 보유함",
+      "Vertex, GSK, Roche 등 글로벌 블록버스터 의약품 35개 이상의 상업화 제품 포트폴리오를 구축함",
+      "독자적인 생명과학 전문성, 탁월한 인재 풀, 방대한 산업 네트워크 및 데이터 분석 역량을 확보함"
     ],
     "moat_durability_years": "10년 이상",
-    "new_trigger": "신규 블록버스터 의약품 로열티 인수를 위한 47억 달러 규모의 대규모 자본 집행 및 파이프라인 확장",
-    "bull_case": "고수익 신약 로열티의 성공적 상용화와 3Y NI CAGR(162%)의 복리 성장이 맞물려 나스닥 대비 초과 성과 지속 (80자 이내)",
-    "base_case": "기존 상용화 제품들의 안정적인 탑라인 매출을 바탕으로 현금 창출력이 유지되며, FwdPE 12배 수준에서 완만한 주가 상승.",
-    "bear_case": "주요 제휴 약물의 특허 만료, 경쟁 심화로 인한 로열티 수입 감소 및 EPS의 단기 변동성 확대.",
+    "new_trigger": "대규모 자본 배치를 통한 신규 블록버스터 로열티 인수 가속화",
+    "bull_case": "혁신신약 로열티 포트폴리오의 강력한 매출 성장에 힘입어 3년간 연평균 순이익 고성장 달성",
+    "base_case": "견고한 기존 로열티 현금흐름을 바탕으로 안정적인 자본 재투자와 완만한 주가 상승세 유지",
+    "bear_case": "핵심 의약품의 특허 만료 또는 임상 실패로 인한 로열티 수입 감소 및 높은 PEG 부담으로 인한 주가 조정",
     "key_metrics_to_watch": [
       "포트폴리오 수입(Portfolio Receipts)",
-      "연간 자본 투하(Capital Deployment) 규모",
-      "핵심 로열티 자산의 탑라인 매출 성장률",
-      "순이익 CAGR 및 ROE 추이"
+      "연간 자본 배치(Capital Deployment) 규모",
+      "순이익률(NPM) 및 ROE 추이"
     ]
   },
   "category_e_risks": {
     "top_risks": [
       {
         "category": "재무",
-        "description": "로열티를 창출하는 바이오제약 제품의 실제 매출이 예상보다 저조할 경우, 당사의 현금 흐름과 투자 수익률이 직접적인 타격을 입습니다.",
+        "description": "기초 자산인 생제약 제품의 매출 부진, 가격 압박, 특허 만료 등으로 인해 로열티 수입이 감소하거나 지연될 수 있습니다.",
         "severity": "high"
       },
       {
         "category": "경쟁",
-        "description": "더 우수한 효능, 안전성, 가격경쟁력을 갖춘 경쟁 약물이 출시되거나 특허가 조기 만료될 경우 기존 로열티 자산의 가치가 급감할 수 있습니다.",
-        "severity": "high"
-      },
-      {
-        "category": "거시",
-        "description": "개발 단계의 후보물질에 대한 투자 비중이 높으나, 임상 실패나 규제 기관의 승인 거부 시 대규모 손상 차손 및 투자금 손실이 발생할 수 있습니다.",
-        "severity": "high"
-      },
-      {
-        "category": "고객집중도",
-        "description": "로열티 지급을 결정하는 원천 의약품의 마케팅, 가격 정책, 판매 전략은 당사가 통제할 수 없는 제3의 파트너사에 의해 전적으로 좌우됩니다.",
+        "description": "로열티 시장 내 경쟁 심화로 인해 매력적인 투자 기회를 확보하기 어려워지고 자본 배치 속도와 수익률이 저하될 수 있습니다.",
         "severity": "medium"
       },
       {
         "category": "재무",
-        "description": "자본 투자를 위해 활용하는 레버리지(차입금)와 이자율 변동, 환율 변동, 인플레이션 압박이 재무 구조에 부담을 줄 수 있습니다.",
-        "severity": "medium"
+        "description": "개발단계(development-stage) 의약품 후보물질에 대한 투자 실패나 임상 중단은 자산 손상 및 투자 손실로 이어질 수 있습니다.",
+        "severity": "high"
       },
       {
-        "category": "거버넌스",
-        "description": "제약 바이오 산업 내 로열티 시장 환경이 변화하거나 경쟁이 심화될 경우, 매력적인 신규 로열티 자산을 충분히 발굴하고 확보하지 못할 위험이 있습니다.",
+        "category": "고객집중도",
+        "description": "로열티를 창출하는 제품의 마케팅, 판매, 유통을 제3자 파트너가 담당하므로 당사가 이를 직접 통제할 수 없습니다.",
         "severity": "medium"
       },
       {
         "category": "규제",
-        "description": "바이오제약 산업에 대한 엄격한 정부 규제와 약가 압박, 보험 급여 축소는 최종 제품의 판매량과 가격에 부정적 영향을 미칩니다.",
+        "description": "FDA 등 규제 기관의 승인 지연 또는 거부, 엄격한 규제 환경 변화는 제품 상용화와 현금 흐름에 부정적인 영향을 미칩니다.",
+        "severity": "medium"
+      },
+      {
+        "category": "재무",
+        "description": "자본 확충 과정에서의 과도한 레버리지 사용은 이자율 변동, 인플레이션 등 거시경제적 리스크에 대한 노출을 증가시킵니다.",
         "severity": "medium"
       }
     ],
     "inversion_scenarios": [
-      "핵심 로열티 매출을 견인하는 블록버스터 의약품들이 예상치 못한 심각한 부작용으로 대거 시장에서 퇴출되는 경우",
-      "지속적인 고금리 환경 속에서 과도한 레버리지를 이용한 신규 자산 인수가 실패하여 이자 비용을 감당하지 못하는 경우",
-      "바이오제약 산업 전반의 자금조달 트렌드가 변화하여 제약사들이 로열티 매각 대신 자체 조달을 선호함에 따라 신규 투자 파이프라인이 완전히 고갈되는 경우"
+      "핵심 로열티 창출 제품들이 대거 특허 만료를 맞이하고 신규 로열티 인수가 고갈되어 현금 흐름이 급감하는 시나리오",
+      "대규모로 투자한 개발단계 후보물질들이 연이어 임상에 실패하면서 대규모 손상 차손이 발생하고 재무 건전성이 악화되는 시나리오",
+      "의약품 가격 통제 및 규제가 급격히 강화되어 전반적인 제약 산업의 마진과 로열티 수취 규모가 구조적으로 축소되는 시나리오"
     ],
     "exit_signals": [
-      "핵심 로열티 원천 제품의 특허 만료 방어 실패 및 제네릭/바이오시밀러의 조기 진입으로 인한 로열티 수입 급감",
-      "대규모 개발단계 후보물질들의 연속적인 임상 3상 실패 및 규제 기관의 승인 거절 누적",
-      "경쟁 심화 및 자산 가치 하락으로 인해 내부수익률(IRR)과 투하자본수익률(ROIC)의 구조적 하향세 진입"
+      "핵심 블록버스터 의약품들의 로열티 수입이 예상치를 지속적으로 하회하며 장기 성장 가이던스가 하향 조정될 때",
+      "매력적인 신규 로열티 자산 확보 건수가 급감하고 자본 배치(capital deployment) 목표를 만성적으로 달성하지 못할 때",
+      "부채 비율이 위험 수준으로 상승하고 이자 비용 부담이 현금 흐름을 심각하게 압박하기 시작할 때"
     ]
   },
   "wikipedia_summary": "",
   "translated_at": {
-    "GoogleWebTranslator": "2026-12-10T10:39:33.171913+00:00"
+    "GoogleWebTranslator": "2026-12-11T11:45:15.896333+00:00"
   }
 }
