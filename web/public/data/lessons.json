@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:44:10.643055+00:00",
+  "generated_at": "2026-12-12T12:01:38.024607+00:00",
   "schema_version": 1,
   "thresholds": {
     "winner_big_pct": 50.0,
@@ -17,9 +17,9 @@
   },
   "performance": {
     "win_rate_pct": 59.6,
-    "profit_factor": 3.1,
-    "expectancy": 6.31,
-    "avg_winner_pct": 15.65,
+    "profit_factor": 3.08,
+    "expectancy": 6.25,
+    "avg_winner_pct": 15.55,
     "avg_loser_pct": -7.45,
     "best": {
       "ticker": "VLO",
@@ -29,8 +29,8 @@
       "ticker": "ERAS",
       "return_pct": -40.4
     },
-    "avg_holding_winner_days": 64,
-    "avg_holding_loser_days": 30.6
+    "avg_holding_winner_days": 64.0,
+    "avg_holding_loser_days": 30.7
   },
   "exit_breakdown": {
     "EX0_unknown": 8,
@@ -50,7 +50,7 @@
       {
         "primary_passed": 12,
         "trades": 2,
-        "avg_return_pct": 21.06,
+        "avg_return_pct": 19.67,
         "win_rate_pct": 50.0
       }
     ],
@@ -71,22 +71,22 @@
       "sector": "Healthcare",
       "trades": 1,
       "win_rate_pct": 100.0,
-      "avg_return_pct": 47.27,
-      "best_return_pct": 47.3
+      "avg_return_pct": 44.45,
+      "best_return_pct": 44.4
     },
     {
       "sector": "Consumer Cyclical",
       "trades": 1,
       "win_rate_pct": 0.0,
-      "avg_return_pct": -5.15,
-      "best_return_pct": -5.2
+      "avg_return_pct": -5.1,
+      "best_return_pct": -5.1
     }
   ],
   "market_breakdown": {
     "US": {
       "trades": 38,
       "win_rate_pct": 52.6,
-      "avg_return_pct": 3.51
+      "avg_return_pct": 3.44
     },
     "KR": {
       "trades": 6,
@@ -109,49 +109,49 @@
     {
       "day": 1,
       "trades": 47,
-      "avg_return_pct": 6.31,
+      "avg_return_pct": 6.25,
       "winners_pct": 59.6
     },
     {
       "day": 5,
       "trades": 47,
-      "avg_return_pct": 6.31,
+      "avg_return_pct": 6.25,
       "winners_pct": 59.6
     },
     {
       "day": 21,
       "trades": 35,
-      "avg_return_pct": 10.06,
+      "avg_return_pct": 9.98,
       "winners_pct": 74.3
     },
     {
       "day": 63,
       "trades": 9,
-      "avg_return_pct": 26.45,
+      "avg_return_pct": 26.13,
       "winners_pct": 77.8
     }
   ],
   "llm_insights": {
-    "generated_at": "2026-12-05T03:50:37.141371+00:00",
+    "generated_at": "2026-12-12T12:01:38.024579+00:00",
     "winner_patterns": [
-      "승자 탑10 평균 보유기간 76.5일로 장기 추세 추종에 유리함",
-      "RS Rating 평균 89로 시장 주도주 특성 명확히 반영",
-      "미국과 한국 시장 모두에서 높은 수익률 달성 사례 존재",
-      "EX6_absent 청산 유형이 다수 포함되어 추세 연장 확인",
-      "[가설] 충분한 볼륨 기반의 변동성 축소 패턴(VCP) 완성 직후 진입"
+      "높은 RS 래팅(평균 88 이상)과 중장기 보유(190일 이상) 결합 시 대시세 분출",
+      "한국(KOSDAQ) 및 미국 시장 모두에서 변동성 축소 후 강력한 모멘텀 확인",
+      "[가설] 거래대금이 수반된 VCP 돌파 구간에서 장기 보유가 초과 수익 견인",
+      "VLO 등 대형 우량주의 경우 190일 이상의 인내심 있는 트렌드 팔로잉 유효",
+      "RS 래팅 90 이상 종목이 다수 포진하여 상대적 강도가 핵심 선택 기준임을 증명"
     ],
     "loser_traps": [
-      "패자 탑10 중 다수가 EX1_stop_8pct로 빠르게 손절됨",
-      "보유기간이 평균 20.8일로 승자에 비해 현저히 짧음",
-      "RS Rating이 73까지 하락한 종목에서 손실 발생",
-      "EX4_50dma_break로 인한 50일 이평선 이탈 손절 빈번",
-      "[가설] 가짜 돌파(False Breakout) 구간 진입으로 인한 노이즈 손실"
+      "ERAS 종목 등 RS 래팅이 99로 매우 높음에도 -40% 급락하는 트랩 발생",
+      "EX1(8% 손절)로 다수의 패배 종목이 빠르게 청산되어 손실 제한 기능 작동",
+      "평균 보유 기간이 15~20일 내외로 짧아 노이즈에 의한 조기 손절 가능성",
+      "RS 래팅이 73~74로 비교적 낮은 종목도 필터링되어 손실 리스크 가중",
+      "[가설] 바이오 및 제약 섹터의 급격한 변동성으로 인한 휩소(Whipsaw) 발생"
     ],
     "rule_suggestions": [
-      "RS Rating 최소 기준을 85 이상으로 상향 조정 필요",
-      "EX1 손절폭(8%) 도달 전 거래량 기반 필터 강화 [가설]",
-      "50일 이평선 이탈(EX4) 전 선제적 트레일링 스탑 적용 검토",
-      "섹터 데이터 다양화 및 섹터별 모멘텀 강도 필터 추가"
+      "RS 래팅 90 이상 고강도 종목의 급락 패턴에 대한 별도 필터링 룰 추가",
+      "EX1 손절 룰과 함께 변동성 기반 ATR 스톱로스 복합 적용 제안",
+      "섹터 데이터(Healthcare 등) 표본 부족으로 추가 데이터 수집 필수",
+      "보유 기간 20일 이하 단기 손절 종목의 진입 시점 재검토 룰 도입"
     ],
     "model": "gemini-2.5-flash",
     "trades_analyzed": 47

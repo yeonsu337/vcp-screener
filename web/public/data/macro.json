@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-11T11:41:52.974090+00:00",
+  "updated_at": "2026-12-12T12:00:09.710803+00:00",
   "us": {
     "sentiment": [
       {
         "id": "us_vix",
         "name": "VIX (S&P500 변동성지수)",
-        "value": 25.6,
+        "value": 23.25,
         "prev": 26.23,
-        "change_pct": -2.4,
+        "change_pct": -11.36,
         "unit": "pt",
         "source": "Yahoo Finance ^VIX",
         "asof": "2026-12-11",
@@ -1030,7 +1030,7 @@
           },
           {
             "time": "2026-12-11",
-            "value": 25.6
+            "value": 23.25
           }
         ],
         "signal": "neutral",
@@ -1039,17 +1039,13 @@
       {
         "id": "us_fg",
         "name": "CNN Fear & Greed Index",
-        "value": 24.1,
+        "value": 24.5,
         "prev": 24.1,
-        "change_pct": -0.12,
+        "change_pct": 1.42,
         "unit": "0-100",
         "source": "CNN Business",
         "asof": "2026-12-11",
         "series": [
-          {
-            "time": "2025-12-11",
-            "value": 43.74
-          },
           {
             "time": "2025-12-12",
             "value": 39.29
@@ -2048,15 +2044,15 @@
           },
           {
             "time": "2026-12-10",
-            "value": 24.09
+            "value": 24.49
           },
           {
             "time": "2026-12-11",
-            "value": 24.09
+            "value": 24.46
           },
           {
             "time": "2026-12-11",
-            "value": 24.09
+            "value": 24.46
           }
         ],
         "signal": "bullish",
@@ -2067,17 +2063,13 @@
       {
         "id": "us_fedfunds",
         "name": "Fed Funds Rate (실효금리)",
-        "value": 3.89,
+        "value": 4.14,
         "prev": 3.89,
-        "change_pct": 0.0,
+        "change_pct": 6.43,
         "unit": "%",
         "source": "FRED DFF",
-        "asof": "2026-12-09",
+        "asof": "2026-12-10",
         "series": [
-          {
-            "time": "2024-12-10",
-            "value": 4.58
-          },
           {
             "time": "2024-12-11",
             "value": 4.58
@@ -4993,6 +4985,10 @@
           {
             "time": "2026-12-09",
             "value": 3.89
+          },
+          {
+            "time": "2026-12-10",
+            "value": 4.14
           }
         ],
         "signal": "neutral",
@@ -10869,17 +10865,13 @@
       {
         "id": "us_rrp",
         "name": "ON Reverse Repo (단기 유동성)",
-        "value": 2.645,
-        "prev": 0.281,
-        "change_pct": 841.28,
+        "value": 0.376,
+        "prev": 2.645,
+        "change_pct": -85.78,
         "unit": "$B",
         "source": "FRED RRPONTSYD",
-        "asof": "2026-12-10",
+        "asof": "2026-12-11",
         "series": [
-          {
-            "time": "2024-01-08",
-            "value": 691.485
-          },
           {
             "time": "2024-01-09",
             "value": 676.05
@@ -13795,6 +13787,10 @@
           {
             "time": "2026-12-10",
             "value": 2.645
+          },
+          {
+            "time": "2026-12-11",
+            "value": 0.376
           }
         ],
         "signal": "neutral",
@@ -13805,17 +13801,13 @@
       {
         "id": "us_yieldspread",
         "name": "10Y-2Y 국채 스프레드",
-        "value": 0.15,
-        "prev": 0.14,
-        "change_pct": 7.14,
+        "value": 0.14,
+        "prev": 0.15,
+        "change_pct": -6.67,
         "unit": "%p",
         "source": "FRED T10Y2Y",
-        "asof": "2026-12-10",
+        "asof": "2026-12-11",
         "series": [
-          {
-            "time": "2024-01-09",
-            "value": -0.34
-          },
           {
             "time": "2024-01-10",
             "value": -0.33
@@ -16731,6 +16723,10 @@
           {
             "time": "2026-12-10",
             "value": 0.15
+          },
+          {
+            "time": "2026-12-11",
+            "value": 0.14
           }
         ],
         "signal": "neutral",
@@ -16739,17 +16735,13 @@
       {
         "id": "us_dxy",
         "name": "DXY 달러 인덱스",
-        "value": 105.14,
+        "value": 105.51,
         "prev": 105.67,
-        "change_pct": -0.51,
+        "change_pct": -0.15,
         "unit": "pt",
         "source": "ICE Futures",
         "asof": "2026-12-11",
         "series": [
-          {
-            "time": "2025-12-11",
-            "value": 98.35
-          },
           {
             "time": "2025-12-12",
             "value": 98.4
@@ -17752,7 +17744,7 @@
           },
           {
             "time": "2026-12-11",
-            "value": 105.135
+            "value": 105.51
           }
         ],
         "signal": "bearish",
@@ -17761,17 +17753,13 @@
       {
         "id": "us_sp500_trend",
         "name": "S&P500 vs SMA200",
-        "value": -4.43,
+        "value": -4.18,
         "prev": null,
         "change_pct": null,
         "unit": "% 격차",
         "source": "Yahoo Finance ^GSPC",
-        "asof": "2026-12-10",
+        "asof": "2026-12-11",
         "series": [
-          {
-            "time": "2025-07-01",
-            "value": 6198.01
-          },
           {
             "time": "2025-07-02",
             "value": 6227.42
@@ -19227,6 +19215,10 @@
           {
             "time": "2026-12-10",
             "value": 7046.57
+          },
+          {
+            "time": "2026-12-11",
+            "value": 7066.17
           }
         ],
         "signal": "bearish",
@@ -24355,12 +24347,12 @@
       {
         "id": "kr_usdkrw",
         "name": "USD/KRW 환율",
-        "value": 1324.11,
-        "prev": 1317.1,
-        "change_pct": 0.53,
+        "value": 1323.7,
+        "prev": 1325.91,
+        "change_pct": -0.17,
         "unit": "₩",
         "source": "Yahoo Finance KRW=X",
-        "asof": "2026-12-11",
+        "asof": "2026-12-12",
         "series": [
           {
             "time": "2025-12-11",
@@ -25400,7 +25392,11 @@
           },
           {
             "time": "2026-12-11",
-            "value": 1324.11
+            "value": 1325.91
+          },
+          {
+            "time": "2026-12-12",
+            "value": 1323.7
           }
         ],
         "signal": "neutral",

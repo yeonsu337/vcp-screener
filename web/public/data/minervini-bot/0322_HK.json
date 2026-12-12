@@ -1,15 +1,15 @@
 {
   "$schema": "minervini-bot.v1",
   "ticker": "0322.HK",
-  "generated_at": "2026-12-11T11:41:54.780726+00:00",
-  "source_results_date": "2026-12-11",
+  "generated_at": "2026-12-12T12:00:12.302999+00:00",
+  "source_results_date": "2026-12-12",
   "verdict": "BUY_AT_PIVOT",
   "verdict_kr": "매수 대기 (Pivot 돌파 시)",
   "confidence": 0.83,
   "lines": [
     "시장 약세 — 신규 진입 보류 권고, 신호 참고만.",
     "매수 대기 — Stage 2 진입, pivot HK$14.14 근접(-4.53%).",
-    "13주 베이스 20.4% → 8.7% 수축, VDU 0.94× 진행.",
+    "13주 베이스 20.4% → 8.7% 수축, VDU 0.93× 진행.",
     "Trend Template 8/8 통과, RS 92, RS 라인 신고가 -2.0%.",
     "HK$14.14 돌파 시 매수·-7% 손절(HK$13.15)·+20%(HK$16.97) 절반 익절."
   ],
@@ -48,7 +48,7 @@
   ],
   "key_failures": [
     "P2_last_contraction (8.67% vs 6.5%)",
-    "P3_vol_dryup (0.94× vs 0.6×)",
+    "P3_vol_dryup (0.93× vs 0.6×)",
     "P6_monotonic_decreasing (수축 단조 감소 위반)",
     "H4_ni_cagr_3y (NI CAGR 미달)"
   ],

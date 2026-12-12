@@ -4,12 +4,12 @@
   "market": "US",
   "sector": "Healthcare",
   "industry": "Biotechnology",
-  "generated_at": "2026-12-05T03:47:54.336977+00:00",
+  "generated_at": "2026-12-12T12:01:02.840762+00:00",
   "primary_passed": 12,
   "primary_total": 13,
   "llm_status": "ok",
   "yf_metadata": {
-    "market_cap": 10652899328,
+    "market_cap": 9779263488,
     "shares_outstanding": 151147827,
     "employees": 399,
     "country": "United States",
@@ -17,36 +17,8 @@
     "beta": 1.758
   },
   "category_a_business": {
-    "overview": "B세포 매개 질환 치료제 개발 및 상용화를 주력으로 하는 상업 단계 바이오제약기업이다.",
-    "milestones": [
-      "1993: TG 테라퓨틱스 설립",
-      "2022: 다발성 경화증 치료제 브리움비(BRIUMVI) FDA 승인 획득",
-      "2023: 미국 시장에서 브리움비(BRIUMVI) 상용화 출시",
-      "2023: Neuraxpharm과 미국 외 지역 브리움비 상용화 계약 체결",
-      "2024: 유럽 시장(독일 등)에서 브리움비 출시 개시",
-      "2025: 피하주사형(SC) 우블리툭시맙 임상 3상 환자 등록 가속화",
-      "2025: 1억 달러 규모 자사주 매입 프로그램 완료 및 신규 승인"
-    ],
-    "business_model": "혁신적인 B세포 매개 질환 치료제를 개발·허가받아 직접 판매 및 파트너십을 통해 수익을 창출한다.",
-    "revenue_streams": [
-      "브리움비(BRIUMVI) 미국 내 직접 판매 매출",
-      "해외 파트너사(Neuraxpharm 등)를 통한 로열티 및 판권 수익",
-      "신약 파이프라인 기술 수출 및 제휴 수익"
-    ],
-    "value_chain_position": "Downstream + 연구개발부터 규제 승인, 상용화까지 직접 수행하는 통합 바이오제약 기업",
-    "products": [
-      "브리움비(BRIUMVI, 우블리툭시맙 IV)",
-      "피하주사형 우블리툭시맙(SC Ublituximab)",
-      "TG-1701 (BTK 억제제)",
-      "TG-1801 (이중항체)",
-      "아제셀(Azer-cel)"
-    ],
-    "channels": [
-      "B2B (전국구 전문의약품 도매상 및 유통 파트너)",
-      "종합병원 및 전문 의료기관",
-      "글로벌 파트너사를 통한 해외 판권 유통"
-    ],
-    "key_customers": "다발성 경화증 치료제를 처방하는 신경과 전문의, 병원 및 의료기관 (특정 고객 집중도 공시 없음)"
+    "error": "no json",
+    "raw": "{\n  \"overview\": \"B세포 매개 질환 치료제 개발 및 상용화를 주력으로 하는 상업 단계 바이오제약기업이다.\",\n  \"milestones\": [\n    \"1993: TG 테라퓨틱스 설립\",\n    \"2022: FDA로부터 다발성경화증 치료제 브리"
   },
   "category_b_financials": {
     "roe": 0.18,
@@ -59,10 +31,10 @@
     "dividend_yield": 0.0,
     "payout_ratio": 0.0,
     "annual_revenue": [
-      616287000.0,
-      329004000.0,
-      233662000.0,
-      2785000.0,
+      null,
+      null,
+      null,
+      null,
       null
     ],
     "annual_operating_income": [
@@ -73,10 +45,10 @@
       null
     ],
     "annual_eps": [
-      2.77,
-      0.15,
-      0.09,
-      -1.46,
+      null,
+      null,
+      null,
+      null,
       null
     ],
     "annual_free_cf": [
@@ -108,19 +80,31 @@
       "2021-12-31"
     ],
     "quarterly_eps": [
-      0.35,
-      0.05,
-      0.12,
-      0.14,
-      2.43,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null
     ],
     "quarterly_revenue": [
-      259936000.0,
-      240335000.0,
-      204918000.0,
-      192574000.0,
-      161709000.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null
     ],
     "quarterly_periods": [
@@ -136,84 +120,84 @@
     "roe_pct": 17.99
   },
   "category_c_market": {
-    "tam_estimate_usd_b": "약 20~25 billion USD (다발성 경화증(MS) 및 B세포 질환 글로벌 치료제 시장 기준 추정치)",
-    "tam_cagr_pct": "약 6~8% (신규 항CD20 치료제 및 자가면역질환 파이프라인 확장에 근거)",
-    "growth_drivers": [
-      "미국 및 유럽 시장에서 BRIUMVI(유브리툭시맙)의 상용화 가속화 및 처방 환자 수 증가",
-      "1시간 투여 주입 방식 및 피하주사(SC) 제형 개발을 통한 환자 편의성 제고",
-      "중증 근무력증(MG) 및 진행성 다발성 경화증(아제르셀) 등 적응증 확장을 위한 임상 파이프라인 진전",
-      "Neuraxpharm과의 파트너십을 통한 미국 외 글로벌 시장 침투 확대"
-    ],
-    "market_share_pct": "1~5% 미만 (상용화 초기 단계, 추정)",
-    "competitors": [
-      {
-        "name": "Roche (Genentech) - OCREVUS",
-        "differentiation": "기존 다발성 경화증(RMS) 시장의 확고한 선두 주자로 강력한 브랜드 인지도와 광범위한 처방 데이터 보유"
-      },
-      {
-        "name": "Novartis - KESIMPTA",
-        "differentiation": "자가 투여가 가능한 피하주사(SC) 제형으로 높은 환자 편의성 제공"
-      }
-    ],
-    "porter_five_forces": {
-      "new_entrants": "medium - 높은 연구개발 비용 및 임상 규제 장벽이 존재하나 바이오시밀러 및 신규 모달리티 진입 가능성 상존",
-      "substitutes": "medium - 기존 전통적 질병조절제(DMT) 및 경구용 치료제가 존재하나 항CD20 항체의 우수한 효능으로 대체 압력은 제한적",
-      "buyer_power": "high - 대형 보험사, 병원 그룹 및 환자/의사의 처방 선택권이 강력하게 작용",
-      "supplier_power": "low - 위탁 생산(CMO) 등 대체 가능한 공급망이 존재하나 전문 바이오의약품 생산 역량 필요",
-      "rivalry": "high - 로슈, 노바티스 등 대형 제약사의 기존 항CD20 치료제 간 시장 선점 경쟁이 매우 치열함"
-    },
-    "competitive_advantages": [
-      "경쟁 제품 대비 투여 시간이 짧은(1시간) 정맥주사(IV) BRIUMVI의 차별화된 편의성",
-      "피하주사(SC) 제형 개발의 3상 임상 순항으로 환자 편의성 추가 개선 기대",
-      "크리스티나 앱셀과 협력한 'Next In MS' 캠페인 등 효과적인 환자 소통 및 마케팅 플랫폼 확보",
-      "유럽 내 Neuraxpharm 등 강력한 파트너십을 통한 효율적인 글로벌 상용화 네트워크 구축"
-    ],
-    "competitive_weaknesses": [
-      "대형 제약사(로슈, 노바티스 등)에 비해 자본력 및 글로벌 영업망의 규모가 열세임",
-      "단일 주력 상용화 제품(BRIUMVI)에 대한 매출 의존도가 높음",
-      "후속 파이프라인의 상용화까지 추가적인 임상 및 규제 승인 리스크 존재"
-    ]
+    "error": "no json",
+    "raw": "{\n  \"tam_estimate_usd_b\": \"약 20~25 billion USD (다발성 경화증 및 B세포 질환 치료제 글로벌 시장 기준 추정치)\",\n  \"tam_cagr_pct\": \"약 6~8% (신규 항CD20 치료제 도입 및 환자 진단율 증가에 근거)\",\n  \"growth_drivers\": [\n    \"미국 및 유럽 시장에서의 브리움비(BRIUMVI) 상용화 가속화 및 매출 성장\",\n    \"1시간"
   },
   "category_d_thesis": {
-    "rs_rating": 90,
-    "score": 66.1,
+    "rs_rating": 85,
+    "score": 59.9,
     "vcp_quality": 0.0,
     "stage": 2,
     "stage_name": "Advancing",
     "peg_ratio": 0.16,
-    "trailing_pe": 105.19403,
-    "forward_pe": 31.116999,
-    "ev_to_ebitda": 52.444,
-    "price_to_sales": 11.866049,
+    "trailing_pe": 96.567154,
+    "forward_pe": 28.565119,
+    "ev_to_ebitda": 50.296,
+    "price_to_sales": 10.892923,
     "stop_loss_pct": -7.0,
-    "outperform_1y_vs_nasdaq": 119.84,
-    "outperform_6m_vs_nasdaq": 81.42,
-    "outperform_1m_vs_nasdaq": 20.38,
+    "outperform_1y_vs_nasdaq": 111.72,
+    "outperform_6m_vs_nasdaq": 39.54,
+    "outperform_1m_vs_nasdaq": 5.76,
     "lynch_category": "Stalwart",
     "moat_type": "Intangible Assets",
     "moat_evidence": [
-      "FDA 승인을 획득한 핵심 치료제 BRIUMVI(ublituximab-xiiy)에 대한 독점적 상업화 권리 및 지식재산권 보유",
-      "ULTIMATE I & II 임상 3상을 통해 입증된 재발성 다발성 경화증(RMS) 치료 효과에 대한 임상적 우수성",
-      "유럽 등 글로벌 시장에서의 상업화 파트너십을 통한 지리적 매출 다변화 및 진입 장벽 구축"
+      "FDA 승인을 획득한 주력 다발성 경화증 치료제 BRIUMVI(ublituximab-xiiy)에 대한 강력한 물질 및 용도 특허 보유",
+      "ULTIMATE I & II 임상 3상을 통해 입증된 유효성과 안전성 데이터 및 뉴잉글랜드 저널 오브 아메디슨(NEJM) 등재",
+      "미국 및 유럽(Neuraxpharm 파트너십) 시장에서의 상업화 인프라 및 글로벌 규제 기관 승인 획득"
     ],
     "moat_durability_years": "5~10년",
-    "new_trigger": "크리스티나 앱플래겟 협업 슈퍼볼 광고 및 Next In MS 플랫폼 런칭",
-    "bull_case": "BRIUMVI의 미국 및 유럽 시장 침투 가속화와 피하주사(SC) 제형 및 적응증 확장을 통한 폭발적 매출 성장.",
-    "base_case": "BRIUMVI가 기존 다발성 경화증 치료제 시장에서 안정적인 점유율을 확보하며 흑자 기조를 유지하고, 파이프라인 임상이 순항하는 시나리오.",
-    "bear_case": "경쟁 항CD20 치료제들의 공세로 인해 BRIUMVI의 시장 점유율 확대가 정체되고 신약 파이프라인 개발이 지연되는 경우.",
+    "new_trigger": "크리스티나 앱플래이트 협업 슈퍼볼 광고 및 Next In MS 플랫폼 런칭을 통한 마케팅 강화",
+    "bull_case": "BRIUMVI의 미국 및 유럽 시장 점유율 급확대와 피하주사(SC) 제형 및 적응증(중증근무력증 등) 확장을 통한 고성장 달성",
+    "base_case": "BRIUMVI가 기존 다발성 경화증 치료제 시장에서 안정적으로 매출을 확대하고, 탄탄한 영업이익률을 바탕으로 재무 건전성을 유지하는 시나리오",
+    "bear_case": "경쟁 항-CD20 치료제들의 공세로 인해 BRIUMVI의 매출 성장세가 둔화되고 파이프라인 임상 개발이 지연될 경우의 실적 악화",
     "key_metrics_to_watch": [
-      "BRIUMVI 분기별 매출액 및 처방(Rx) 증가 추이",
-      "피하주사(SC) 제형 ublituximab 임상 3상 진행 상황",
-      "영업이익률(OPM) 및 순이익률(NPM) 개선 속도",
-      "중증근무력증(MG) 등 신규 적응증 임상 진척도"
+      "BRIUMVI 분기별 매출액 및 처방(Rx) 건수 증가율",
+      "유럽 및 글로벌 파트너사(Neuraxpharm)를 통한 해외 매출 비중",
+      "피하주사(SC) 제형 및 중증근무력증(MG) 적응증 확장 임상 진행 상황",
+      "영업이익률(OPM) 및 순이익률(NPM) 개선 추이"
     ]
   },
   "category_e_risks": {
-    "error": "parse: Expecting ',' delimiter: line 32 column 6 (char 985)",
-    "raw": "{\n  \"top_risks\": [\n    {\n      \"category\": \"고객집중도\",\n      \"description\": \"회사의 주요 상업화 제품이 다발성 경화증 치료제인 'BRIUMVI' 하나에 집중되어 있어 매출 다변화가 부족합니다.\",\n      \"severity\": \"high\"\n    },\n    {\n      \"category\": \"규제\",\n      \"description\": \"FDA 등 규제 기관의 엄격한 사후 마케팅 요구사항(Post-marketing requirements) 및 임상 4상 시험 수행에 상당한 비용이 소요됩니다.\",\n      \"severity\": \"high\"\n    },\n    {\n      \"category\": \"경쟁\",\n      \"description\": \"의사, 환자, 제3자 지불자로부터 광범위한 시장 수용을 얻지 못할 경우, 예상 매출을 달성하지 못하고 수익성 확보가 어려울 수 있습니다.\",\n      \"severity\": \"hig"
+    "top_risks": [
+      {
+        "category": "경쟁",
+        "description": "핵심 제품인 브리움비(BRIUMVI)가 의사, 환자, 의료계로부터 광범위한 시장 수용을 얻지 못할 경우 예상 매출과 수익성 달성에 실패할 수 있습니다.",
+        "severity": "high"
+      },
+      {
+        "category": "재무",
+        "description": "상업용 제약사로서의 업력이 짧아 의약품 상업화와 관련된 리스크를 성공적으로 극복하고 지속적인 수익성을 확보할 수 있을지 불확실합니다.",
+        "severity": "high"
+      },
+      {
+        "category": "규제",
+        "description": "FDA 등 규제 기관이 부과하는 시판 후 요구사항(임상 4상 등) 및 엄격한 규제 준수 과정에서 막대한 비용이 발생하고 제약이 가해질 수 있습니다.",
+        "severity": "high"
+      },
+      {
+        "category": "공급망",
+        "description": "제3자 제조업체나 자체 제조 과정에서 문제 발생 시 안정적인 제품 공급이 어려워지고 마케팅 제한이나 제품 회수로 이어질 수 있습니다.",
+        "severity": "medium"
+      },
+      {
+        "category": "규제",
+        "description": "면역억제제 특성상 바이러스 감염 위험 등 환자와 의료 제공자의 우려가 제기될 경우 제품의 상업적 잠재력에 부정적인 영향이 발생할 수 있습니다.",
+        "severity": "medium"
+      }
+    ],
+    "inversion_scenarios": [
+      "핵심 제품 브리움비의 심각한 부작용이나 안전성 이슈가 발견되어 시장에서 대규모 리콜 및 승인 취소가 발생하는 시나리오",
+      "예상치 못한 경쟁 약물의 대거 등장 및 상환(Reimbursement) 축소로 인해 매출 성장이 완전히 정체되는 시나리오",
+      "임상 후기 요구사항 및 규제 비용 급증과 상업화 실패가 맞물려 현금 소진이 가속화되고 파산에 이르는 시나리오"
+    ],
+    "exit_signals": [
+      "브리움비의 분기별 매출 성장세가 예상치를 지속적으로 크게 하회하는 경우",
+      "규제 기관으로부터 추가적인 안전성 경고(Black Box Warning)나 시판 중단 조치가 내려지는 경우",
+      "핵심 제3자 제조 파트너와의 공급 계약 차질로 인해 의약품 품절 사태가 장기화되는 경우"
+    ]
   },
   "wikipedia_summary": "",
   "translated_at": {
-    "GoogleWebTranslator": "2026-12-11T11:45:24.177541+00:00"
+    "GoogleWebTranslator": "2026-12-12T12:02:57.905518+00:00"
   }
 }
