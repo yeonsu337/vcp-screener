@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:01:38.024607+00:00",
+  "generated_at": "2026-12-15T16:13:02.467208+00:00",
   "schema_version": 1,
   "thresholds": {
     "winner_big_pct": 50.0,
@@ -9,18 +9,18 @@
   },
   "snapshot": {
     "total_trades": 47,
-    "active": 3,
-    "exited": 44,
+    "active": 1,
+    "exited": 46,
     "winners_50pct": 1,
     "winners_30pct": 4,
     "losers": 3
   },
   "performance": {
     "win_rate_pct": 59.6,
-    "profit_factor": 3.08,
-    "expectancy": 6.25,
-    "avg_winner_pct": 15.55,
-    "avg_loser_pct": -7.45,
+    "profit_factor": 2.95,
+    "expectancy": 6.09,
+    "avg_winner_pct": 15.44,
+    "avg_loser_pct": -7.7,
     "best": {
       "ticker": "VLO",
       "return_pct": 91.6
@@ -29,29 +29,29 @@
       "ticker": "ERAS",
       "return_pct": -40.4
     },
-    "avg_holding_winner_days": 64.0,
-    "avg_holding_loser_days": 30.7
+    "avg_holding_winner_days": 64.9,
+    "avg_holding_loser_days": 30.8
   },
   "exit_breakdown": {
     "EX0_unknown": 8,
-    "EX6_absent": 26,
+    "EX6_absent": 27,
     "EX4_50dma_break": 5,
     "EX5_trailing": 1,
-    "EX1_stop_8pct": 4
+    "EX1_stop_8pct": 5
   },
   "rule_analysis": {
     "primary_pass_buckets": [
       {
         "primary_passed": 10,
         "trades": 1,
-        "avg_return_pct": 1.85,
+        "avg_return_pct": 3.6,
         "win_rate_pct": 100.0
       },
       {
         "primary_passed": 12,
-        "trades": 2,
-        "avg_return_pct": 19.67,
-        "win_rate_pct": 50.0
+        "trades": 1,
+        "avg_return_pct": 39.52,
+        "win_rate_pct": 100.0
       }
     ],
     "rule_hit_rate_diff": [],
@@ -62,31 +62,24 @@
   "sector_breakdown": [
     {
       "sector": "Unknown",
-      "trades": 45,
-      "win_rate_pct": 60.0,
-      "avg_return_pct": 5.66,
+      "trades": 46,
+      "win_rate_pct": 58.7,
+      "avg_return_pct": 5.36,
       "best_return_pct": 91.6
     },
     {
       "sector": "Healthcare",
       "trades": 1,
       "win_rate_pct": 100.0,
-      "avg_return_pct": 44.45,
-      "best_return_pct": 44.4
-    },
-    {
-      "sector": "Consumer Cyclical",
-      "trades": 1,
-      "win_rate_pct": 0.0,
-      "avg_return_pct": -5.1,
-      "best_return_pct": -5.1
+      "avg_return_pct": 39.52,
+      "best_return_pct": 39.5
     }
   ],
   "market_breakdown": {
     "US": {
       "trades": 38,
       "win_rate_pct": 52.6,
-      "avg_return_pct": 3.44
+      "avg_return_pct": 3.18
     },
     "KR": {
       "trades": 6,
@@ -96,7 +89,7 @@
     "HK": {
       "trades": 3,
       "win_rate_pct": 66.7,
-      "avg_return_pct": -0.77
+      "avg_return_pct": -0.19
     }
   },
   "rs_distribution": {
@@ -109,25 +102,25 @@
     {
       "day": 1,
       "trades": 47,
-      "avg_return_pct": 6.25,
+      "avg_return_pct": 6.09,
       "winners_pct": 59.6
     },
     {
       "day": 5,
       "trades": 47,
-      "avg_return_pct": 6.25,
+      "avg_return_pct": 6.09,
       "winners_pct": 59.6
     },
     {
       "day": 21,
       "trades": 35,
-      "avg_return_pct": 9.98,
+      "avg_return_pct": 9.89,
       "winners_pct": 74.3
     },
     {
       "day": 63,
       "trades": 9,
-      "avg_return_pct": 26.13,
+      "avg_return_pct": 25.78,
       "winners_pct": 77.8
     }
   ],
@@ -157,7 +150,7 @@
     "trades_analyzed": 47
   },
   "data_status": {
-    "exited_trades_count": 44,
+    "exited_trades_count": 46,
     "min_for_meaningful": 5,
     "fallback_message": null
   }

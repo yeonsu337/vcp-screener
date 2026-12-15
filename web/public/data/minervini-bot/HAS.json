@@ -1,16 +1,16 @@
 {
   "$schema": "minervini-bot.v1",
   "ticker": "HAS",
-  "generated_at": "2026-12-12T12:00:12.299789+00:00",
-  "source_results_date": "2026-12-12",
+  "generated_at": "2026-12-15T16:09:45.807584+00:00",
+  "source_results_date": "2026-12-15",
   "verdict": "BUY_AT_PIVOT",
   "verdict_kr": "매수 대기 (Pivot 돌파 시)",
-  "confidence": 0.79,
+  "confidence": 0.8,
   "lines": [
     "시장 약세 — 신규 진입 보류 권고, 신호 참고만.",
-    "매수 대기 — Stage 2 진입, pivot $123.88 근접(-4.06%).",
-    "13주 베이스 10.7% → 13.2% 수축, VDU 1.27× 진행.",
-    "Trend Template 8/8 통과, RS 72, RS 라인 신고가 +0.0%.",
+    "매수 대기 — Stage 2 진입, pivot $123.88 근접(-4.74%).",
+    "13주 베이스 10.7% → 13.2% 수축, VDU 0.99× 진행.",
+    "Trend Template 8/8 통과, RS 73, RS 라인 신고가 +0.0%.",
     "$123.88 돌파 시 매수·-7% 손절($115.21)·+20%($148.66) 절반 익절."
   ],
   "action": {
@@ -26,7 +26,7 @@
   "framework": {
     "trend_template_score": "8/8",
     "vcp_quality_score": "4/8",
-    "rs_rating": 72,
+    "rs_rating": 73,
     "stage": 2,
     "base_count": 2,
     "late_base_warning": false,
@@ -48,11 +48,11 @@
   ],
   "key_failures": [
     "P2_last_contraction (13.18% vs 6.5%)",
-    "P3_vol_dryup (1.27× vs 0.6×)",
+    "P3_vol_dryup (0.99× vs 0.6×)",
     "P6_monotonic_decreasing (수축 단조 감소 위반)",
     "H4_ni_cagr_3y (NI CAGR 미달)"
   ],
   "warnings": [
-    "RS 72 — Minervini 선호 80+ 미달, 강도 평균"
+    "RS 73 — Minervini 선호 80+ 미달, 강도 평균"
   ]
 }

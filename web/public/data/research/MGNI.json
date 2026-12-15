@@ -1,0 +1,188 @@
+{
+  "ticker": "MGNI",
+  "company": "Magnite, Inc.",
+  "market": "US",
+  "sector": "Communication Services",
+  "industry": "Advertising Agencies",
+  "generated_at": "2026-12-15T16:11:48.963529+00:00",
+  "primary_passed": 12,
+  "primary_total": 13,
+  "llm_status": "desk-research (no LLM): server-busy (503)",
+  "yf_metadata": {
+    "market_cap": 4392920064,
+    "shares_outstanding": 143559468,
+    "employees": 971,
+    "country": "United States",
+    "website": "https://www.magnite.com",
+    "beta": 2.265
+  },
+  "category_a_business": {
+    "error": "no json",
+    "raw": "{"
+  },
+  "category_b_financials": {
+    "roe": 0.2,
+    "roa": 0.03,
+    "profit_margin": 0.24,
+    "operating_margin": 0.18,
+    "gross_margin": 0.67,
+    "revenue_growth_ttm": 0.14,
+    "earnings_growth_ttm": 0.77,
+    "dividend_yield": 0.0,
+    "payout_ratio": 0.0,
+    "annual_revenue": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "annual_operating_income": [
+      97763000.0,
+      51087000.0,
+      -147544000.0,
+      -105316000.0,
+      null
+    ],
+    "annual_eps": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "annual_free_cf": [
+      151865000.0,
+      188131000.0,
+      176984000.0,
+      148153000.0,
+      null
+    ],
+    "annual_total_debt": [
+      626360000.0,
+      608814000.0,
+      606653000.0,
+      813860000.0,
+      null
+    ],
+    "annual_equity": [
+      922350000.0,
+      768218000.0,
+      701683000.0,
+      791298000.0,
+      null
+    ],
+    "annual_periods": [
+      "2025-12-31",
+      "2024-12-31",
+      "2023-12-31",
+      "2022-12-31",
+      "2021-12-31"
+    ],
+    "quarterly_eps": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "quarterly_revenue": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "quarterly_periods": [
+      "2026-09-30",
+      "2026-06-30",
+      "2026-03-31",
+      "2025-12-31",
+      "2025-09-30",
+      "2025-06-30",
+      "2025-03-31"
+    ],
+    "eps_qoq_yoy_pct": 69.5,
+    "sales_yoy_pct": 13.8,
+    "roe_pct": 20.44
+  },
+  "category_c_market": {
+    "error": "no json",
+    "raw": "{\n  \"tam_estimate_usd_b\": \"약 $600B ~ $700B 이상 (전 세계 디지털 및 CTV 광고 시장 전체 규모 기준, 10-K 사업보고서 내 디지털 광고 전환 추세 및 퍼블리셔/바이어 생태계 규모 추정치)\",\n  \"tam_cagr_pct\": \"향후 3~5년 연평균 약 10% ~ 15% (소비자의 디지털 및 CTV 매체 소비 급증, 프로그래매틱 광고 채택 확대 추세 근거)\",\n  \"growth_drivers\": [\n    \"소비자의 전통 미디어에서 디지털 및 CTV("
+  },
+  "category_d_thesis": {
+    "rs_rating": 87,
+    "score": 67.0,
+    "vcp_quality": 0.0,
+    "stage": 2,
+    "stage_name": "Advancing",
+    "peg_ratio": 0.39,
+    "trailing_pe": 25.5,
+    "forward_pe": 22.410194,
+    "ev_to_ebitda": 23.819,
+    "price_to_sales": 5.729303,
+    "stop_loss_pct": -7.0,
+    "outperform_1y_vs_nasdaq": 86.53,
+    "outperform_6m_vs_nasdaq": 75.97,
+    "outperform_1m_vs_nasdaq": 11.35,
+    "lynch_category": "Stalwart"
+  },
+  "category_e_risks": {
+    "top_risks": [
+      {
+        "category": "10-K Item 1A",
+        "description": "Risk Factors Investing in our common stock involves a high degree of risk, including the risks described below, each of which may be relevant to decisions regarding an investment in or ownership of our stock.",
+        "severity": "medium"
+      },
+      {
+        "category": "10-K Item 1A",
+        "description": "In addition, continued inflation could result in an increase in our cost base relative to our revenue and increased cost associated with our infrastructure investments.",
+        "severity": "medium"
+      },
+      {
+        "category": "10-K Item 1A",
+        "description": "Moreover, in response to US tariffs, foreign countries in which we operate may enact additional or new taxes that are applicable to our business.",
+        "severity": "medium"
+      },
+      {
+        "category": "10-K Item 1A",
+        "description": "Any worsening of macroeconomic conditions in future periods would likely have a negative effect on our financial results, the magnitude of which is difficult to predict.",
+        "severity": "medium"
+      },
+      {
+        "category": "10-K Item 1A",
+        "description": "If our offerings are not perceived as competitively differentiated, we could lose clients, market share or be compelled to reduce our prices, making it more difficult to grow our business profitably.",
+        "severity": "medium"
+      },
+      {
+        "category": "10-K Item 1A",
+        "description": "Competition may be further impacted by advancements in AI, and our ability to compete in the future may be dependent, in part, on our ability to further develop AI into our solutions.",
+        "severity": "medium"
+      }
+    ],
+    "exit_signals": [
+      "데일리 스캔에서 detected=False 로 전환 (룰 깨짐)",
+      "EX1: -8% 초기 손절 라인 도달",
+      "EX5: 피크에서 -15% 트레일링",
+      "EX7: 단일세션 -10%↓ 급락"
+    ]
+  },
+  "wikipedia_summary": "",
+  "translated_at": {
+    "GoogleWebTranslator": "2026-12-15T16:13:58.149571+00:00"
+  }
+}
