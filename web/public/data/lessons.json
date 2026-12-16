@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:13:02.467208+00:00",
+  "generated_at": "2026-12-16T09:52:43.497895+00:00",
   "schema_version": 1,
   "thresholds": {
     "winner_big_pct": 50.0,
@@ -46,12 +46,6 @@
         "trades": 1,
         "avg_return_pct": 3.6,
         "win_rate_pct": 100.0
-      },
-      {
-        "primary_passed": 12,
-        "trades": 1,
-        "avg_return_pct": 39.52,
-        "win_rate_pct": 100.0
       }
     ],
     "rule_hit_rate_diff": [],
@@ -62,17 +56,10 @@
   "sector_breakdown": [
     {
       "sector": "Unknown",
-      "trades": 46,
-      "win_rate_pct": 58.7,
-      "avg_return_pct": 5.36,
+      "trades": 47,
+      "win_rate_pct": 59.6,
+      "avg_return_pct": 6.09,
       "best_return_pct": 91.6
-    },
-    {
-      "sector": "Healthcare",
-      "trades": 1,
-      "win_rate_pct": 100.0,
-      "avg_return_pct": 39.52,
-      "best_return_pct": 39.5
     }
   ],
   "market_breakdown": {
@@ -93,7 +80,7 @@
     }
   },
   "rs_distribution": {
-    "winner_avg_rs": 83.8,
+    "winner_avg_rs": 83.9,
     "loser_avg_rs": 82.5,
     "winner_n": 28,
     "loser_n": 19
