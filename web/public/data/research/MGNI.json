@@ -4,12 +4,12 @@
   "market": "US",
   "sector": "Communication Services",
   "industry": "Advertising Agencies",
-  "generated_at": "2026-12-15T16:11:48.963529+00:00",
+  "generated_at": "2026-12-17T02:29:25.517244+00:00",
   "primary_passed": 12,
   "primary_total": 13,
-  "llm_status": "desk-research (no LLM): server-busy (503)",
+  "llm_status": "ok",
   "yf_metadata": {
-    "market_cap": 4392920064,
+    "market_cap": 4481926656,
     "shares_outstanding": 143559468,
     "employees": 971,
     "country": "United States",
@@ -17,8 +17,35 @@
     "beta": 2.265
   },
   "category_a_business": {
-    "error": "no json",
-    "raw": "{"
+    "overview": "Magnite은 디지털 광고 인벤토리의 거래를 자동화하는 세계 최대의 독립형 옴니채널 공급 측 광고 플랫폼(SSP)입니다.",
+    "milestones": [
+      "2007: The Rubicon Project 설립",
+      "2014: 뉴욕증권거래소(NYSE) 상장",
+      "2020: Telaria와 합병 후 사명을 Magnite로 변경",
+      "2021: CTV 광고 서버 및 관리 플랫폼 SpringServe 인수",
+      "2023: 대형 CTV 퍼블리셔와의 파트너십 확대 및 솔루션 고도화"
+    ],
+    "business_model": "퍼블리셔의 광고 인벤토리 수익화를 돕고, 거래 금액에 비례한 수수료를 수취하는 비즈니스 모델",
+    "revenue_streams": [
+      "CTV(커넥티드 TV) 광고 수익화 수수료",
+      "온라인 영상 광고 거래 수수료",
+      "디스플레이 광고 프로그래매틱 거래 수수료",
+      "오디오 광고 인벤토리 판매 수수료"
+    ],
+    "value_chain_position": "Midstream / 독립형 SSP로서 퍼블리셔(공급자)와 DSP·에이전시(구매자)를 연결하여 광고 거래를 중개함",
+    "products": [
+      "Magnite CTV",
+      "SpringServe",
+      "Magnite Streaming",
+      "ClearLine",
+      "Magnite DV+ (Display & Video)"
+    ],
+    "channels": [
+      "B2B 직접 영업 팀",
+      "프로그래매틱 마켓플레이스",
+      "API 및 자체 플랫폼 연동"
+    ],
+    "key_customers": "특정 소수 고객에 대한 과도한 의존 없이, 글로벌 주요 방송사, 스트리밍 제공업체, 퍼블리셔 및 광고주들로 다변화되어 있음"
   },
   "category_b_financials": {
     "roe": 0.2,
@@ -122,67 +149,88 @@
   },
   "category_c_market": {
     "error": "no json",
-    "raw": "{\n  \"tam_estimate_usd_b\": \"약 $600B ~ $700B 이상 (전 세계 디지털 및 CTV 광고 시장 전체 규모 기준, 10-K 사업보고서 내 디지털 광고 전환 추세 및 퍼블리셔/바이어 생태계 규모 추정치)\",\n  \"tam_cagr_pct\": \"향후 3~5년 연평균 약 10% ~ 15% (소비자의 디지털 및 CTV 매체 소비 급증, 프로그래매틱 광고 채택 확대 추세 근거)\",\n  \"growth_drivers\": [\n    \"소비자의 전통 미디어에서 디지털 및 CTV("
+    "raw": "{\n  \"tam_estimate_usd_b\": \"약 $60B ~ $100B (전 세계 디지털 및 CTV 광고 시장 규모 기준, 업계 리포트 및 회사 공개 자료 추정치 종합)\",\n  \"tam_cagr_pct\": \"10% ~ 15% (소비자의 전통 미디어에서 디지털 및 CTV로의 지속적인 시청 습관 전환에 근거)\",\n  \"growth_drivers\": [\n    \"소비자의 CTV(커넥티드 TV) 및 디지털 매체로의 시청 습관 가속화\","
   },
   "category_d_thesis": {
-    "rs_rating": 87,
-    "score": 67.0,
+    "rs_rating": 84,
+    "score": 67.5,
     "vcp_quality": 0.0,
     "stage": 2,
     "stage_name": "Advancing",
     "peg_ratio": 0.39,
-    "trailing_pe": 25.5,
-    "forward_pe": 22.410194,
-    "ev_to_ebitda": 23.819,
-    "price_to_sales": 5.729303,
+    "trailing_pe": 26.016665,
+    "forward_pe": 22.864256,
+    "ev_to_ebitda": 24.418,
+    "price_to_sales": 5.8453865,
     "stop_loss_pct": -7.0,
-    "outperform_1y_vs_nasdaq": 86.53,
-    "outperform_6m_vs_nasdaq": 75.97,
-    "outperform_1m_vs_nasdaq": 11.35,
-    "lynch_category": "Stalwart"
+    "outperform_1y_vs_nasdaq": 95.4,
+    "outperform_6m_vs_nasdaq": 81.05,
+    "outperform_1m_vs_nasdaq": 12.77,
+    "lynch_category": "Stalwart",
+    "moat_type": "Network Effect",
+    "moat_evidence": [
+      "전 세계에서 가장 큰 독립형 옴니채널 공급자 측 광고 플랫폼(SSP)으로서 방대한 구매자와 판매자를 연결합니다.",
+      "매월 수조 건의 광고 요청을 처리하며 '월드가든(Walled Gardens)'에 대한 대규모의 독립적인 대안을 제공합니다.",
+      "SpringServe CTV 플랫폼 등 고도화된 툴을 통해 퍼블리셔와 바이어를 생태계 내에 강력하게 락인(Lock-in)시킵니다."
+    ],
+    "moat_durability_years": "5~10년",
+    "new_trigger": "CTV(커넥티드 TV) 및 프리미엄 비디오 광고 시장의 구조적 성장과 ClearLine 등 직접 거래 솔루션 확대",
+    "bull_case": "CTV 광고 수요의 폭발적 성장과 독립형 SSP 선점 효과로 수익성 및 마진이 급증하며 3년간 주가 고속 성장 달성",
+    "base_case": "디지털 광고 시장의 회복과 함께 옴니채널 SSP로서 안정적인 매출 성장(약 14%) 및 수익성 개선을 지속하며 시장 지위를 공고히 함.",
+    "bear_case": "빅테크 기업들의 '월드가든' 강화 및 쿠키리스 전환에 따른 타겟팅 제약으로 광고 마켓플레이스 경쟁이 심화되어 마진이 훼손될 위험.",
+    "key_metrics_to_watch": [
+      "CTV 광고 매출 성장률",
+      "엑스포디드(Ex-TAC) 매출 및 OPM(영업이익률)",
+      "플랫폼을 통한 월간 광고 요청 처리 건수",
+      "핵심 퍼블리셔 및 바이어 유지율"
+    ]
   },
   "category_e_risks": {
     "top_risks": [
       {
-        "category": "10-K Item 1A",
-        "description": "Risk Factors Investing in our common stock involves a high degree of risk, including the risks described below, each of which may be relevant to decisions regarding an investment in or ownership of our stock.",
+        "category": "거시",
+        "description": "광고 지출은 전반적인 거시경제 건전성과 광고 수요에 크게 의존하며, 경기 침체, 인플레이션, 지정학적 이슈 등으로 인해 광고 예산이 축소될 경우 당사의 수익과 재무 상태에 직접적인 타격을 입을 수 있습니다.",
+        "severity": "high"
+      },
+      {
+        "category": "경쟁",
+        "description": "당사는 막대한 재무적, 기술적 자원을 보유한 대형 경쟁사들과 치열하게 경쟁하고 있으며, 인공지능(AI) 등 파괴적 기술의 등장과 시장 통합으로 인해 경쟁 압력이 더욱 가중되고 있습니다.",
+        "severity": "high"
+      },
+      {
+        "category": "고객집중도",
+        "description": "구매자와 판매자와의 계약은 대개 비독점적이고 단기 통보로 해지 가능하며 최소 물량 보장이 없어, 주요 고객이 이탈하거나 경쟁사로 이동할 경우 수익이 급감할 수 있습니다.",
+        "severity": "high"
+      },
+      {
+        "category": "경쟁",
+        "description": "구매자와 판매자가 중개업자인 당사를 거치지 않고 직접 거래(Disintermediation)하거나 자체적인 연결 역량을 구축함에 따라, 플랫폼 내 광고 거래량이 감소할 위험이 있습니다.",
         "severity": "medium"
       },
       {
-        "category": "10-K Item 1A",
-        "description": "In addition, continued inflation could result in an increase in our cost base relative to our revenue and increased cost associated with our infrastructure investments.",
+        "category": "거시",
+        "description": "지속되는 인플레이션은 수익 대비 비용 기반을 증가시키며, 인프라 투자 비용 상승 및 해외 진출 국가의 신규 관세·세금 부과 위험을 초래할 수 있습니다.",
         "severity": "medium"
       },
       {
-        "category": "10-K Item 1A",
-        "description": "Moreover, in response to US tariffs, foreign countries in which we operate may enact additional or new taxes that are applicable to our business.",
-        "severity": "medium"
-      },
-      {
-        "category": "10-K Item 1A",
-        "description": "Any worsening of macroeconomic conditions in future periods would likely have a negative effect on our financial results, the magnitude of which is difficult to predict.",
-        "severity": "medium"
-      },
-      {
-        "category": "10-K Item 1A",
-        "description": "If our offerings are not perceived as competitively differentiated, we could lose clients, market share or be compelled to reduce our prices, making it more difficult to grow our business profitably.",
-        "severity": "medium"
-      },
-      {
-        "category": "10-K Item 1A",
-        "description": "Competition may be further impacted by advancements in AI, and our ability to compete in the future may be dependent, in part, on our ability to further develop AI into our solutions.",
+        "category": "규제",
+        "description": "디지털 광고 생태계를 규제하는 법률 및 개인정보 보호 관련 정책 변화에 적절히 대응하지 못할 경우, 플랫폼의 경쟁력이 약화되고 법적 리스크에 직면할 수 있습니다.",
         "severity": "medium"
       }
     ],
+    "inversion_scenarios": [
+      "핵심 구매자와 판매자들의 대규모 이탈 및 직접 거래(Disintermediation) 보편화로 인해 플랫폼 중개 수수료 수익이 급감하는 시나리오",
+      "자금력과 기술력을 앞세운 거대 빅테크 기업들이 AI 기반의 우수한 광고 솔루션을 출시하여 당사의 시장 점유율을 완전히 잠식하는 시나리오",
+      "심각한 글로벌 경기 침체 및 인플레이션 장기화로 광고 시장이 구조적으로 위축되고 비용 통제에 실패하여 지속적인 영업 손실을 기록하는 시나리오"
+    ],
     "exit_signals": [
-      "데일리 스캔에서 detected=False 로 전환 (룰 깨짐)",
-      "EX1: -8% 초기 손절 라인 도달",
-      "EX5: 피크에서 -15% 트레일링",
-      "EX7: 단일세션 -10%↓ 급락"
+      "핵심 퍼블리셔(판매자) 또는 주요 광고주(구매자)들의 플랫폼 이탈 가속화 및 중개 없는 직접 거래 비중의 급격한 증가",
+      "매출 성장세의 지속적인 둔화와 함께 플랫폼 트래픽 및 광고 처리량(Ad Impression)의 역성장 전환",
+      "경쟁사의 공격적인 가격 인하 공세 및 AI 기반 신기술 도입으로 인해 핵심 제품의 마이그레이션과 마진율이 구조적으로 하락하는 현상"
     ]
   },
   "wikipedia_summary": "",
   "translated_at": {
-    "GoogleWebTranslator": "2026-12-16T09:53:35.160567+00:00"
+    "GoogleWebTranslator": "2026-12-17T02:30:14.623012+00:00"
   }
 }
