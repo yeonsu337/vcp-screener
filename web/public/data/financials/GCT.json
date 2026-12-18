@@ -3,9 +3,9 @@
   "metrics": {
     "eps_ttm": 4.78,
     "eps_forward": 6.31,
-    "pe_ttm": 14.31,
-    "pe_forward": 10.84,
-    "market_cap": 2435970560.0,
+    "pe_ttm": 13.9,
+    "pe_forward": 10.53,
+    "market_cap": 2367572480.0,
     "roe": 0.33,
     "roa": 0.1,
     "profit_margin": 0.11,
@@ -29,10 +29,10 @@
       "2021-12-31"
     ],
     "revenue": [
-      null,
-      null,
-      null,
-      null,
+      1289897000.0,
+      1161042000.0,
+      703831000.0,
+      490071000.0,
       null
     ],
     "gross_profit": [
@@ -50,10 +50,10 @@
       null
     ],
     "operating_margin": [
-      null,
-      null,
-      null,
-      null,
+      11.25,
+      11.27,
+      16.1,
+      7.37,
       null
     ],
     "net_income": [
@@ -64,10 +64,10 @@
       null
     ],
     "eps": [
-      null,
-      null,
-      null,
-      null,
+      3.59,
+      3.05,
+      2.3,
+      0.6,
       null
     ],
     "total_assets": [
@@ -183,9 +183,9 @@
       null
     ],
     "revenue_yoy": [
-      null,
-      null,
-      null,
+      11.1,
+      65.0,
+      43.6,
       null,
       null
     ],
@@ -197,9 +197,9 @@
       null
     ],
     "eps_yoy": [
-      null,
-      null,
-      null,
+      17.7,
+      32.6,
+      283.3,
       null,
       null
     ],
@@ -222,16 +222,11 @@
       "2025-03-31"
     ],
     "revenue": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      423564000.0,
+      411643000.0,
+      359488000.0,
+      362747000.0,
+      332638000.0,
       null,
       null
     ],
@@ -245,16 +240,11 @@
       null
     ],
     "eps": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.41,
+      1.16,
+      1.04,
+      1.04,
+      0.99,
       null,
       null
     ],
@@ -277,11 +267,11 @@
       null
     ],
     "operating_margin": [
-      null,
-      null,
-      null,
-      null,
-      null,
+      13.96,
+      11.54,
+      11.82,
+      11.03,
+      12.18,
       null,
       null
     ],
@@ -410,12 +400,7 @@
       null
     ],
     "eps_yoy": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      42.4,
       null,
       null,
       null,
@@ -424,12 +409,7 @@
       null
     ],
     "revenue_yoy": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      27.3,
       null,
       null,
       null,

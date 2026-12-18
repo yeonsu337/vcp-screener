@@ -4,12 +4,12 @@
   "market": "US",
   "sector": "Technology",
   "industry": "Software - Infrastructure",
-  "generated_at": "2026-12-10T10:32:51.389608+00:00",
+  "generated_at": "2026-12-18T01:37:32.363937+00:00",
   "primary_passed": 13,
   "primary_total": 13,
   "llm_status": "ok",
   "yf_metadata": {
-    "market_cap": 2527524352,
+    "market_cap": 2367572480,
     "shares_outstanding": 29167292,
     "employees": 1644,
     "country": "United States",
@@ -17,8 +17,33 @@
     "beta": 1.519
   },
   "category_a_business": {
-    "error": "no json",
-    "raw": "{\n  \"overview\": \"기가클라우드 테크놀로지는 대형 화물 상품을 위한 엔드투엔드 B2B 이"
+    "overview": "기가클라우드 테크놀로지는 대형 화물 상품을 위한 엔드투엔드 B2B 전자상거래 솔루션을 제공하는 글로벌 기업입니다.",
+    "milestones": [
+      "2006: 기업 설립",
+      "2021: 사명을 기가클라우드 테크놀로지(GigaCloud Technology Inc.)로 변경",
+      "2022: 나스닥 상장",
+      "2023: 글로벌 풀필먼트 네트워크 확장 가속화",
+      "2024: 대형 가구 및 가전 카테고리 마켓플레이스 거래량 지속 성장"
+    ],
+    "business_model": "대형 화물 B2B 마켓플레이스와 자체 풀필먼트 물류 네트워크를 통한 수수료 및 서비스 제공",
+    "revenue_streams": [
+      "기가클라우드 마켓플레이스 서비스 수수료",
+      "풀필먼트 및 창고 보관 서비스 매출",
+      "국경간 대형 화물 운송 및 물류 수수료",
+      "자사 상품 직접 판매 매출"
+    ],
+    "value_chain_position": "Midstream / 아시아의 제조업체와 글로벌 리셀러를 연결하고 풀필먼트 물류를 통합 제공",
+    "products": [
+      "기가클라우드 마켓플레이스 플랫폼",
+      "엔드투엔드 물류 및 풀필먼트 서비스",
+      "대형 가구 및 홈퍼니싱 제품",
+      "피트니스 장비 및 가전제품"
+    ],
+    "channels": [
+      "B2B 전자상거래 마켓플레이스",
+      "글로벌 풀필먼트 센터 및 물류 네트워크"
+    ],
+    "key_customers": "아시아 제조사 및 미국·유럽·아시아의 중대형 가구 및 대형 화물 리셀러"
   },
   "category_b_financials": {
     "roe": 0.33,
@@ -31,10 +56,10 @@
     "dividend_yield": 0.0,
     "payout_ratio": 0.0,
     "annual_revenue": [
-      null,
-      null,
-      null,
-      null,
+      1289897000.0,
+      1161042000.0,
+      703831000.0,
+      490071000.0,
       null
     ],
     "annual_operating_income": [
@@ -45,10 +70,10 @@
       null
     ],
     "annual_eps": [
-      null,
-      null,
-      null,
-      null,
+      3.59,
+      3.05,
+      2.3,
+      0.6,
       null
     ],
     "annual_free_cf": [
@@ -80,30 +105,20 @@
       "2021-12-31"
     ],
     "quarterly_eps": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.41,
+      1.16,
+      1.04,
+      1.04,
+      0.99,
       null,
       null
     ],
     "quarterly_revenue": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      423564000.0,
+      411643000.0,
+      359488000.0,
+      362747000.0,
+      332638000.0,
       null,
       null
     ],
@@ -122,121 +137,91 @@
     "roe_pct": 33.08
   },
   "category_c_market": {
-    "tam_estimate_usd_b": "약 $50B ~ $100B (대형 가구 및 부피가 큰 B2B 이커머스 물류 시장 기준 추정치)",
-    "tam_cagr_pct": "약 8% ~ 12% (글로벌 B2B 이커머스 및 특수 물류 시장의 디지털 전환 추세 기반 근거)",
-    "growth_drivers": [
-      "대형 및 중량물(Large-parcel) 이커머스 시장의 지속적인 성장",
-      "B2B 마켓플레이스 및 BaaS(Branding-as-a-Service) 솔루션 수요 확대",
-      "글로벌 공급망 최적화 및 풀필먼트 인프라 디지털화 요구 증가"
-    ],
-    "market_share_pct": "1% 미만 ~ 3% 미만 (틈새 대형 물류 B2B 플랫폼 기준 추정)",
-    "competitors": [
-      {
-        "name": "Amazon Business",
-        "differentiation": "광범위한 상품군과 압도적인 트래픽을 보유했으나, 대형 중량물 특화 B2B 풀필먼트 및 엔드투엔드 서비스에서는 GCT가 차별화된 우위를 가짐."
-      },
-      {
-        "name": "Wayfair (Commercial)",
-        "differentiation": "가구/홈퍼니싱 전문 이커머스이나, GCT는 플랫폼과 물류 인프라를 동시에 제공하는 B2B 마켓플레이스 모델에 집중함."
-      },
-      {
-        "name": "Traditional Freight Forwarders (전통 물류 기업)",
-        "differentiation": "글로벌 물류 네트워크를 보유했으나, IT 기반의 실시간 마켓플레이스 통합 및 부가 서비스(BaaS) 역량에서 GCT가 소프트웨어 인프라 우위를 점함."
-      }
-    ],
-    "porter_five_forces": {
-      "new_entrants": "medium - 막대한 자본적 지출(창고, 물류 장비)과 특수 화물 취급 노하우가 필요하여 신규 진입 장벽이 존재함.",
-      "substitutes": "low - 대형 중량물 B2B 거래 및 풀필먼트를 통합 제공하는 디지털 마켓플레이스의 직접적인 대체재는 제한적임.",
-      "buyer_power": "medium - 대체 가능한 전통 물류사나 타 플랫폼이 존재하며, 리스크 관리 및 반품 정책에 따라 구매자 이탈 가능성이 있음.",
-      "supplier_power": "medium - 주요 풀필먼트 센터의 임대인(Landlord) 의존도가 높고 임대료 상승 압박이 존재함.",
-      "rivalry": "high - 대형 이커머스 플랫폼 및 전통 물류/소프트웨어 기업들과의 시장 선점 경쟁이 치열함."
-    },
-    "competitive_advantages": [
-      "대형 및 중량물 제품에 특화된 엔드투엔드 풀필먼트 및 물류 네트워크",
-      "GigaCloud Marketplace와 BaaS(Branding-as-a-Service)를 결합한 독점적 B2B 생태계",
-      "플랫폼 거래 무결성 유지를 위한 철저한 사기 방지 및 품질 관리(검수 시스템) 역량"
-    ],
-    "competitive_weaknesses": [
-      "대형 창고 시설 임차 의존도로 인한 임대료 변동성 및 이전 리스크",
-      "운송 중 파손 및 높은 반품률로 인한 비용 부담과 브랜드 평판 타격 가능성",
-      "핵심 경영진 및 숙련된 IT 인력 의존도가 높아 인재 유치 실패 시 성장 제약 발생"
-    ]
+    "error": "no json",
+    "raw": "{\n  \"tam_estimate_usd_b\": \"약 50억~100억 달러 (대형 가구 및 부피가 큰 화물 B2B 이커머스/물류 시장 기준 추정)\",\n  \"tam_cagr_pct\": \"약 10%~15% (대형 B2B 공급망 디지털 전환 및 글로벌 전자상거래 성장세 기반 추정)\",\n  \"growth_drivers\": [\n    \"대형 품목(가구 등)의 온라인 B2B 거래 및 마켓플레이스 채택 증가\",\n    \"풀필먼트 및 라스트마일 배송 인프라에 대한 수요 확대\",\n    \"BaaS(Business-as-a-Service) 프로그램을 통한 판매자 생태계 확장\",\n    \"크로스보더(국경 간) 이커머스 물류 네트워크 최적화\"\n  ],\n  \"market_share_pct\": \"1% 미만 (신흥 대형 B2B 마켓플레이스 및 물류 인프라 틈새시장 기준 추정)\",\n  \"competitors\": ["
   },
   "category_d_thesis": {
-    "rs_rating": 86,
-    "score": 74.1,
+    "rs_rating": 81,
+    "score": 70.0,
     "vcp_quality": 0.0,
     "stage": 2,
     "stage_name": "Advancing",
-    "peg_ratio": 0.5,
-    "trailing_pe": 14.843095,
-    "forward_pe": 11.244057,
-    "ev_to_ebitda": 13.034,
-    "price_to_sales": 1.622869,
+    "peg_ratio": 0.47,
+    "trailing_pe": 13.903765,
+    "forward_pe": 10.532488,
+    "ev_to_ebitda": 12.228,
+    "price_to_sales": 1.5201674,
     "stop_loss_pct": -7.0,
-    "outperform_1y_vs_nasdaq": 77.79,
-    "outperform_6m_vs_nasdaq": 128.14,
-    "outperform_1m_vs_nasdaq": 24.3,
+    "outperform_1y_vs_nasdaq": 71.26,
+    "outperform_6m_vs_nasdaq": 115.19,
+    "outperform_1m_vs_nasdaq": 6.22,
     "lynch_category": "Fast Grower",
     "moat_type": "Network Effect",
     "moat_evidence": [
-      "기가클라우드 마켓플레이스 참여자(판매자와 구매자)의 증가가 플랫폼의 생태계를 강화하고 거래 유동성을 높임.",
-      "등록된 판매자와 구매자만이 가격을 확인하고 거래할 수 있는 폐쇄형 구조로 신뢰성과 보안성을 유지함.",
-      "엄격한 사기 방지 및 위험 관리 플랫폼 모니터링을 통해 고품질의 거래 환경을 구축함."
+      "대규모 풀필먼트 센터와 물류 네트워크를 바탕으로 판매자와 구매자를 연결하는 GigaCloud Marketplace 운영",
+      "엄격한 판매자 및 구매자 인증, 부정 거래 모니터링, 위조품 방지 시스템을 통한 플랫폼 신뢰성 확보",
+      "통합 제품 검사 시스템 및 BaaS 프로그램을 통한 엄격한 품질 관리 표준 적용"
     ],
     "moat_durability_years": "5~10년",
-    "new_trigger": "대형 물류 인프라 확장 및 BaaS(Business-as-a-Service) 프로그램 고도화를 통한 가맹점 및 거래량 급증",
-    "bull_case": "매출 27% 성장 및 3년 순이익 CAGR 78%의 고속 성장을 바탕으로 플랫폼 네트워크 효과가 극대화되어 시장 점유율을 급격히 확대하는 시나리오",
-    "base_case": "안정적인 마켓플레이스 거래 증가와 효율적인 물류 네트워크 운영을 통해 11% 수준의 순이익률과 견조한 이익 성장을 지속하는 기본 시나리오",
-    "bear_case": "대형 상품 특수 취급에 따른 파손 및 반품 증가, 풀필먼트 센터 임대료 상승 등으로 인해 운영 마진이 압박을 받고 수익성이 훼손될 수 있는 약세 시나리오",
+    "new_trigger": "대형 가구 및 특수 화물 취급 물류 인프라 확장과 BaaS(Business-as-a-Service) 플랫폼 생태계 강화",
+    "bull_case": "글로벌 B2B 가구 및 대형 상품 전자상거래 시장 침투율 가속화 및 높은 ROE(33%) 유지로 3년 내 주가 대폭 상승",
+    "base_case": "안정적인 물류 네트워크 확장과 BaaS 프로그램 성장으로 견조한 매출 증가세(27%) 및 이익 성장(3Y NI CAGR 78%) 달성",
+    "bear_case": "임대료 상승, 반품 및 배송 중 파손 비용 증가, 핵심 인력 이탈 등으로 영업마진 압박 및 성장세 둔화",
     "key_metrics_to_watch": [
-      "기가클라우드 마켓플레이스 활성 사용자 및 거래 3자(GMV) 성장률",
-      "상품 반품률 및 운송 중 파손 비용 추이",
-      "풀필먼트 센터 임대 비용 및 시설 확장 효율성",
-      "BaaS(Business-as-a-Service) 프로그램 가입자 수"
+      "분기별 매출 성장률 및 ROE",
+      "풀필먼트 센터 임대 비용 및 가동률",
+      "GigaCloud Marketplace 거래대금(GMV) 및 활성 사용자 수",
+      "반품률 및 제품 파손 관련 비용 추이"
     ]
   },
   "category_e_risks": {
     "top_risks": [
       {
         "category": "거시",
-        "description": "대형 화물 상품 및 전자상거래 시장은 인플레이션, 금리 변동, 경기 침체 등 거시경제 악화에 매우 민감하여 소비자 지출 감소로 이어질 수 있습니다.",
+        "description": "대형 화물(Large parcel) 이커머스 시장은 경기 침체, 인플레이션, 금리 인상 등 거시경제 악화에 매우 민감하여 소비재 지출 감소 시 실적이 크게 타격을 받을 수 있습니다.",
         "severity": "high"
       },
       {
         "category": "거시",
-        "description": "관세, 무역 전쟁, 지정학적 갈등 등 정치적 불확실성과 무역 정책 변화가 글로벌 공급망 및 소비자 심리에 부정적인 영향을 미칠 수 있습니다.",
-        "severity": "medium"
+        "description": "미중 갈등, 관세 인상, 무역 전쟁 및 지정학적 리스크는 공급망과 비용 구조에 부정적인 영향을 미쳐 회사의 성장성과 수익성을 저해할 수 있습니다.",
+        "severity": "high"
       },
       {
-        "category": "성장",
-        "description": "과거의 급격한 매출 및 GMV 성장세가 미래에도 지속될 것이라는 보장이 없으며, 신규 이니셔티브인 GigaCloud 마켓플레이스의 성장이 예상보다 둔화될 수 있습니다.",
-        "severity": "medium"
-      },
-      {
-        "category": "재무",
-        "description": "New Classic, Noble House, Wonder 등 대규모 인수를 지속하고 있으나, 피 인수기업의 성공적인 통합 실패 및 기대 시너지 미달성 리스크가 존재합니다.",
+        "category": "경쟁",
+        "description": "과거의 급격한 성장을 지속하기 어려울 수 있으며, 대체 비즈니스 모델의 등장과 심화되는 경쟁으로 인해 매출 성장세가 둔화되거나 감소할 위험이 있습니다.",
         "severity": "medium"
       },
       {
         "category": "고객집중도",
-        "description": "매출의 상당 부분이 아마존, 월마트, 웨이페어 등 외부 플랫폼 및 특정 대형 유통 채널에 의존하고 있어 이들의 정책 변화나 수요 변동에 취약합니다.",
+        "description": "총 매출의 과반 이상이 핵심 B2B 플랫폼인 GigaCloud Marketplace에 집중되어 있어, 해당 플랫폼의 성장 정체나 채택 지연 시 회사 전체가 큰 타격을 입습니다.",
         "severity": "high"
+      },
+      {
+        "category": "재무",
+        "description": "New Classic, Noble House, Wonder 등 대규모 인수합병(M&A) 이후 피수용 기업의 성공적인 통합 및 시너지 창출에 실패할 경우 투자 대비 수익률이 악화될 수 있습니다.",
+        "severity": "medium"
+      },
+      {
+        "category": "거버넌스",
+        "description": "새로운 기업 인수 및 사업 확장 과정에서 예상치 못한 규제 준수 의무, 내부 통제 통합 문제, 핵심 인력 이탈 및 경영진의 주의 분산 위험이 존재합니다.",
+        "severity": "medium"
       }
     ],
     "inversion_scenarios": [
-      "글로벌 대형 화물 전자상거래 시장의 구조적 침체로 인해 마켓플레이스 거래액(GMV)이 급감하고 플랫폼 이탈이 가속화되는 경우",
-      "대규모 인수합병(M&A)한 기업들의 통합 실패와 비용 통제 상실로 인해 심각한 재무적 손실과 현금흐름 악화가 발생하는 경우",
-      "미·중 갈등 심화 및 관세 폭탄 등 규제 환경의 급변으로 인해 비즈니스 모델의 채산성이 완전히 무너지는 경우"
+      "글로벌 경기 침체 및 인플레이션 심화로 대형 가구 및 화물(Large parcel) 소비가 급감하여 마켓플레이스 GMV가 지속적으로 역성장하는 경우",
+      "미중 무역 분쟁 격화 및 관세 폭탄으로 인해 공급망 마진이 완전히 소멸하고 자체 인벤토리 판매 모델이 적자로 돌아아서는 경우",
+      "대규모 인수(Noble House, New Classic 등) 통합 실패와 부채 부담으로 인해 현금 흐름이 악화되고 유동성 위기에 빠지는 경우",
+      "핵심 B2B 플랫폼(GigaCloud Marketplace)의 성장 모멘텀이 꺾이고 대형 고객들이 이탈하여 대체 플랫폼으로 이동하는 경우"
     ],
     "exit_signals": [
-      "GigaCloud 마켓플레이스의 분기별 GMV 성장률이 마이너스로 전환되거나 핵심 셀러들의 이탈이 공식화될 때",
-      "인수 기업(Noble House, New Classic 등) 관련 대규모 손상차손이나 통합 비용으로 인해 수익성이 급격히 악화될 때",
-      "주요 외부 유통 채널(아마존, 월마트 등)과의 파트너십 결렬 또는 플랫폼 수수료 구조의 불리한 변경이 발생할 때"
+      "핵심 지표인 GigaCloud Marketplace GMV의 연속적인 분기 성장률 마이너스 전환 또는 둔화",
+      "인수된 자회사(Noble House, New Classic 등)의 통합 비용 증가로 인한 영업이익률 및 순이익의 급격한 악화",
+      "주요 거점 국가(미국 등)의 관세 인상 및 수입 규제 강화로 인한 원가율 상승 및 마진 훼손 가시화",
+      "경영진의 대규모 내부자 매도 또는 핵심 임원진의 연속적인 이탈 발생"
     ]
   },
   "wikipedia_summary": "",
   "translated_at": {
-    "GoogleWebTranslator": "2026-12-17T02:29:55.847055+00:00"
+    "GoogleWebTranslator": "2026-12-18T01:39:25.020189+00:00"
   }
 }

@@ -1,11 +1,11 @@
 {
   "ticker": "ANF",
   "metrics": {
-    "eps_ttm": 12.47,
+    "eps_ttm": 13.02,
     "eps_forward": 13.41,
-    "pe_ttm": 14.58,
-    "pe_forward": 13.55,
-    "market_cap": 7583430144.0,
+    "pe_ttm": 14.0,
+    "pe_forward": 13.59,
+    "market_cap": 7605124096.0,
     "roe": 0.43,
     "roa": 0.14,
     "profit_margin": 0.11,
@@ -29,10 +29,10 @@
       "2022-01-31"
     ],
     "revenue": [
-      null,
-      null,
-      null,
-      null,
+      5266292000.0,
+      4948587000.0,
+      4280677000.0,
+      3697751000.0,
       null
     ],
     "gross_profit": [
@@ -50,10 +50,10 @@
       null
     ],
     "operating_margin": [
-      null,
-      null,
-      null,
-      null,
+      13.28,
+      14.97,
+      11.32,
+      2.51,
       null
     ],
     "net_income": [
@@ -64,10 +64,10 @@
       null
     ],
     "eps": [
-      null,
-      null,
-      null,
-      null,
+      10.46,
+      10.69,
+      6.22,
+      0.05,
       null
     ],
     "total_assets": [
@@ -183,9 +183,9 @@
       null
     ],
     "revenue_yoy": [
-      null,
-      null,
-      null,
+      6.4,
+      15.6,
+      15.8,
       null,
       null
     ],
@@ -197,9 +197,9 @@
       null
     ],
     "eps_yoy": [
-      null,
-      null,
-      null,
+      -2.2,
+      71.9,
+      12340.0,
       null,
       null
     ],
@@ -213,6 +213,7 @@
   },
   "quarterly": {
     "periods": [
+      "2026-10-31",
       "2026-07-31",
       "2026-04-30",
       "2026-01-31",
@@ -220,20 +221,15 @@
       "2025-07-31"
     ],
     "revenue": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1435441000.0,
+      1266689000.0,
+      1113821000.0,
+      1669802000.0,
+      1290619000.0,
       null
     ],
     "net_income": [
+      null,
       183720000.0,
       67134000.0,
       172130000.0,
@@ -241,20 +237,15 @@
       141383000.0
     ],
     "eps": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      3.82,
+      4.17,
+      1.47,
+      3.68,
+      2.36,
       null
     ],
     "gross_profit": [
+      null,
       900580000.0,
       699983000.0,
       993311000.0,
@@ -262,6 +253,7 @@
       756970000.0
     ],
     "operating_income": [
+      null,
       252700000.0,
       88797000.0,
       235931000.0,
@@ -270,9 +262,10 @@
     ],
     "operating_margin": [
       null,
-      null,
-      null,
-      null,
+      19.95,
+      7.97,
+      14.13,
+      12.01,
       null
     ],
     "total_debt": [
@@ -348,20 +341,23 @@
       null
     ],
     "roe": [
-      13.56,
-      5.01,
-      12.26,
-      8.58,
-      10.94
+      null,
+      13.71,
+      4.78,
+      13.07,
+      8.74,
+      null
     ],
     "roa": [
-      5.11,
-      1.94,
-      4.86,
-      3.25,
-      4.28
+      null,
+      5.32,
+      1.9,
+      4.95,
+      3.42,
+      null
     ],
     "dividend_yield": [
+      null,
       null,
       null,
       null,
@@ -393,13 +389,7 @@
       null
     ],
     "eps_yoy": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      61.9,
       null,
       null,
       null,
@@ -407,13 +397,7 @@
       null
     ],
     "revenue_yoy": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      11.2,
       null,
       null,
       null,
@@ -421,6 +405,7 @@
       null
     ],
     "operating_income_yoy": [
+      null,
       22.3,
       null,
       null,

@@ -1,11 +1,11 @@
 {
   "ticker": "SN",
   "metrics": {
-    "eps_ttm": 6.06,
+    "eps_ttm": 5.96,
     "eps_forward": 7.91,
-    "pe_ttm": 40.04,
-    "pe_forward": 30.69,
-    "market_cap": 34192175104.0,
+    "pe_ttm": 41.68,
+    "pe_forward": 31.42,
+    "market_cap": 35008053248.0,
     "roe": 0.3,
     "roa": 0.12,
     "profit_margin": 0.12,
@@ -28,11 +28,10 @@
       "2022-12-31"
     ],
     "revenue": [
-      null,
-      null,
-      null,
-      null,
-      null
+      6399188000.0,
+      5528639000.0,
+      4253710000.0,
+      3717366000.0
     ],
     "gross_profit": [
       3136490000.0,
@@ -47,10 +46,10 @@
       321374000.0
     ],
     "operating_margin": [
-      null,
-      null,
-      null,
-      null
+      14.38,
+      11.65,
+      8.78,
+      8.65
     ],
     "net_income": [
       701374000.0,
@@ -59,11 +58,10 @@
       232354000.0
     ],
     "eps": [
-      null,
-      null,
-      null,
-      null,
-      null
+      4.94,
+      3.11,
+      1.2,
+      1.28
     ],
     "total_assets": [
       5349434000.0,
@@ -175,10 +173,9 @@
       null
     ],
     "revenue_yoy": [
-      null,
-      null,
-      null,
-      null,
+      15.7,
+      30.0,
+      14.4,
       null
     ],
     "operating_income_yoy": [
@@ -188,10 +185,9 @@
       null
     ],
     "eps_yoy": [
-      null,
-      null,
-      null,
-      null,
+      58.8,
+      159.2,
+      -6.2,
       null
     ],
     "free_cf_yoy": [
@@ -212,17 +208,11 @@
       "2025-06-30"
     ],
     "revenue": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1976427000.0,
+      1765476000.0,
+      1412806000.0,
+      2101434000.0,
+      1630240000.0,
       null
     ],
     "net_income": [
@@ -234,17 +224,11 @@
       null
     ],
     "eps": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      2.39,
+      0.92,
+      0.85,
+      1.8,
+      1.33,
       null
     ],
     "gross_profit": [
@@ -264,11 +248,11 @@
       null
     ],
     "operating_margin": [
-      null,
-      null,
-      null,
-      null,
-      null,
+      22.41,
+      10.16,
+      11.65,
+      16.36,
+      16.13,
       null
     ],
     "total_debt": [
@@ -401,13 +385,7 @@
       null
     ],
     "eps_yoy": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      79.7,
       null,
       null,
       null,
@@ -415,13 +393,7 @@
       null
     ],
     "revenue_yoy": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      21.2,
       null,
       null,
       null,
