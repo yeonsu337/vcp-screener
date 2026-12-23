@@ -4,12 +4,12 @@
   "market": "US",
   "sector": "Healthcare",
   "industry": "Drug Manufacturers - Specialty & Generic",
-  "generated_at": "2026-12-15T16:13:02.247239+00:00",
+  "generated_at": "2026-12-23T02:27:48.802047+00:00",
   "primary_passed": 12,
   "primary_total": 13,
   "llm_status": "ok",
   "yf_metadata": {
-    "market_cap": 1922766336,
+    "market_cap": 1986075008,
     "shares_outstanding": 28842215,
     "employees": 44,
     "country": "United States",
@@ -17,8 +17,38 @@
     "beta": 0.758
   },
   "category_a_business": {
-    "error": "no json",
-    "raw": "{\n  \"overview\": \"이턴 파마슈티컬스는 희귀 질환 치료제 개발 및 상용화를 주력으로 하는 혁신 제약사입니다.\",\n  \"milestones\": [\n    \"2017: 이턴 파마슈티컬스 설립\",\n    \"2020:"
+    "overview": "이튼 파마슈티컬스는 희귀질환 치료제 개발 및 상용화를 주력으로 하는 혁신 제약기업입니다.",
+    "milestones": [
+      "2017: 이튼 파마슈티컬스 설립",
+      "2020: 알킨디 스프링클 미국 판권 확보 및 12월 출시",
+      "2021: 카글루산(Carglumic Acid) 12월 출시",
+      "2023: 베타인 무수물(Betaine Anhydrous) 5월 출시",
+      "2024: PKU 골라이크(GOLIKE) 인수 및 니티시논 2월 출시, 익레렉스 인수",
+      "2025: 킨디비(KHINDIVI) FDA 승인 및 갈진(Galzin) 상용화 인수"
+    ],
+    "business_model": "희귀질환 치료제의 인수 및 자체 개발을 통해 상용화하여 판매 수익 창출",
+    "revenue_streams": [
+      "익레렉스(Increlex) 매출",
+      "알킨디 스프링클(Alkindi Sprinkle) 매출",
+      "킨디비(Khindivi) 매출",
+      "갈진(Galzin) 및 PKU 골라이크 매출",
+      "제네릭 희귀질환 치료제(카글루산 등) 매출"
+    ],
+    "value_chain_position": "Downstream + 후기 개발 단계의 희귀질환 치료제를 인수·허가받아 직접 상용화 및 유통 수행",
+    "products": [
+      "Increlex",
+      "Alkindi Sprinkle",
+      "Khindivi",
+      "Galzin",
+      "PKU Golike",
+      "Carglumic Acid"
+    ],
+    "channels": [
+      "B2B",
+      "전문 영업 조직(소아내분비 전문의 타겟)",
+      "환자 지원 프로그램(Eton Cares)"
+    ],
+    "key_customers": "희귀질환 환자를 치료하는 소아내분비내과 등 전문 의료진 및 병원"
   },
   "category_b_financials": {
     "roe": 0.91,
@@ -31,10 +61,10 @@
     "dividend_yield": 0.0,
     "payout_ratio": 0.0,
     "annual_revenue": [
-      null,
-      null,
-      null,
-      null,
+      79950000.0,
+      39011000.0,
+      31642000.0,
+      21251000.0,
       null
     ],
     "annual_operating_income": [
@@ -45,10 +75,10 @@
       null
     ],
     "annual_eps": [
-      null,
-      null,
-      null,
-      null,
+      -0.17,
+      -0.15,
+      -0.04,
+      -0.36,
       null
     ],
     "annual_free_cf": [
@@ -80,31 +110,19 @@
       "2021-12-31"
     ],
     "quarterly_eps": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.06,
+      0.35,
+      0.05,
+      0.05,
+      -0.07,
       null
     ],
     "quarterly_revenue": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      57925000.0,
+      37589000.0,
+      24266000.0,
+      21281000.0,
+      22459000.0,
       null
     ],
     "quarterly_periods": [
@@ -119,48 +137,121 @@
     "roe_pct": 90.62
   },
   "category_c_market": {
-    "error": "no json",
-    "raw": ""
+    "tam_estimate_usd_b": "약 $1.0B ~ $2.0B (희귀질환 치료제 및 소아 내분비/대사 질환 미충족 수요 기반 추정치)",
+    "tam_cagr_pct": "6% ~ 9% (미국 희귀질환 의약품 시장의 고성장세 및 신제품 승인 효과 반영)",
+    "growth_drivers": [
+      "INCREMENT 및 ALKINDI SPRINKLE 등 기존 상용화 희귀질환 제품군의 처방 확산",
+      "KHINDIVI, ZENEO 등 신규 승인 및 후기 개발 파이프라인의 성공적 상용화",
+      "소아 내분비학 및 대사질환 전문 영업 조직(Eton Cares 등)을 통한 타겟 마케팅 강화",
+      "특허 보호(예: ALKINDI 2032~2034년 만료)를 통한 독점력 유지 및 가격 방어"
+    ],
+    "market_share_pct": "1% 미만 (특수 희귀질환 틈새시장을 타겟으로 하는 니치 플레이어로 전체 제약 시장 점유율은 미미하나 타겟 질환군 내에서는 의미 있는 점유율 확보)",
+    "competitors": [
+      {
+        "name": "Recordati Rare Diseases",
+        "differentiation": "글로벌 희귀질환 포트폴리오 및 카르바글루(Carbaglu) 등 오리지널 품목 보유"
+      },
+      {
+        "name": "Horizon Therapeutics (Amgen)",
+        "differentiation": "대규모 자본력과 광범위한 희귀질환 전담 영업망 보유"
+      },
+      {
+        "name": "BioMarin Pharmaceutical",
+        "differentiation": "PKU 및 대사 질환 분야의 강력한 R&D 파이프라인 및 글로벌 상용화 역량"
+      }
+    ],
+    "porter_five_forces": {
+      "new_entrants": "low - 엄격한 FDA 규제, 희귀질환 환자군 접근의 어려움, 고비용의 임상 개발 필요",
+      "substitutes": "low - 대체 불가능한 특수 희귀질환 및 소아 맞춤형 제형(과립, 액상 등) 특화",
+      "buyer_power": "medium - 환자 수용성은 높으나 보험사(PBM) 및 전문의의 처방 가이드라인에 영향 받음",
+      "supplier_power": "low - 위탁 생산(CMO) 다변화 가능하나 전문 제형 기술 보유 파트너 의존도 존재",
+      "rivalry": "medium - 타겟 환자군이 극히 제한적(수천 명 단위)이나 동일 적응증 내 니치 플레이어 간 경쟁 존재"
+    },
+    "competitive_advantages": [
+      "소아 및 연하곤란 환자를 위한 독창적 제형 기술(알킨디 스프링클 과립, 킨디비 액상, PKU GOLIKE 서방형 등)",
+      "소아 내분비학자 등 좁고 깊은 타겟 시장에 최적화된 전문 영업 조직과 'Eton Cares' 환자 지원 프로그램",
+      "미국 FDA 승인을 받은 다수의 희귀질환 상용화 제품 및 탄탄한 특허 포트폴리오 (2030년대 중반까지 보호)"
+    ],
+    "competitive_weaknesses": [
+      "대형 제약사 대비 절대적인 R&D 예산 및 마케팅 자원 부족",
+      "소수의 희귀질환 제품군에 매출이 집중되어 있어 개별 품목의 리스크에 취약함",
+      "글로벌 인프라 부족으로 주로 미국 시장에 편중된 매출 구조"
+    ]
   },
   "category_d_thesis": {
-    "rs_rating": 98,
-    "score": 62.2,
+    "rs_rating": 97,
+    "score": 62.6,
     "vcp_quality": 0.0,
     "stage": 2,
     "stage_name": "Advancing",
-    "peg_ratio": 0.26,
-    "trailing_pe": 43.288963,
-    "forward_pe": 20.170954,
-    "ev_to_ebitda": 36.538,
-    "price_to_sales": 13.630745,
+    "peg_ratio": 0.29,
+    "trailing_pe": 44.714287,
+    "forward_pe": 20.835098,
+    "ev_to_ebitda": 39.784,
+    "price_to_sales": 14.079548,
     "stop_loss_pct": -7.0,
-    "outperform_1y_vs_nasdaq": 297.98,
-    "outperform_6m_vs_nasdaq": 117.33,
-    "outperform_1m_vs_nasdaq": 11.36,
+    "outperform_1y_vs_nasdaq": 334.09,
+    "outperform_6m_vs_nasdaq": 113.47,
+    "outperform_1m_vs_nasdaq": 5.53,
     "lynch_category": "Fast Grower",
     "moat_type": "Intangible Assets",
     "moat_evidence": [
-      "ALKINDI SPRINKLE®는 2032년, 2033년, 2034년까지 만료되지 않는 3개의 특허로 보호됨.",
-      "희귀 질환 치료제 포트폴리오(INCRELEX®, KHINDIVI 등)에 대한 독점적 상업화 권리 및 FDA 승인 자산을 보유함.",
-      "Physiomimic™ 기술 등 특허로 보호되는 제형 기술을 적용한 제품(PKU GOLIKE®)을 확보함."
+      "ALKINDI SPRINKLE®는 2032년, 2033년, 2034년까지 유효한 3개의 특허로 보호됨",
+      "희귀 질환 치료제 포트폴리오(INCRELEX®, KHINDIVI 등)의 FDA 승인 및 독점적 상업화 권리 보유",
+      "Physiomimic™ 기술 등 특허로 보호되는 차세대 제형 기술 적용"
     ],
     "moat_durability_years": "5~10년",
-    "new_trigger": "희귀 질환 신제품 인수를 통한 포트폴리오 확장 및 소아과 전문 영업망 강화",
-    "bull_case": "희귀 질환 포트폴리오의 급격한 매출 성장과 신제품(KHINDIVI 등)의 성공적 안착으로 고성장세 유지",
-    "base_case": "기존 상업화된 8개 희귀 질환 제품의 안정적인 매출과 수익성 유지, 후속 파이프라인의 순조로운 개발 진행",
-    "bear_case": "특허 만료 전 경쟁 약물 진입, 신제품 상업화 지연 및 희귀 질환 시장의 타겟 환자 수 한계로 인한 성장 정체",
+    "new_trigger": "INCRELEX 및 GALZIN 제품의 성공적인 인수·포트폴리오 확장과 신제품 KHINDIVI 승인",
+    "bull_case": "희귀질환 상업화 제품군의 급성장과 파이프라인(ET-600 등)의 성공적 출시로 고마진 구조 확립",
+    "base_case": "기존 8개 희귀질환 치료제의 안정적인 매출 성장과 엄선된 후기 개발 파이프라인의 순차적 상용화 달성",
+    "bear_case": "희귀의약품 시장의 경쟁 심화, 신제품 채택 지연 및 규제 승인 차질로 인한 성장세 둔화",
     "key_metrics_to_watch": [
-      "상업화된 희귀 질환 제품들의 분기별 매출 성장률",
-      "후속 파이프라인(ET-600, Amglidia 등)의 개발 및 FDA 승인 진행 상황",
-      "영업이익률(OPM) 및 순이익률(NPM) 개선 추이"
+      "상업화된 희귀질환 치료제들의 분기별 매출 성장률",
+      "후기 개발 단계 파이프라인(ET-600, Amglidia 등)의 FDA 승인 진행 상황",
+      "운영 마진(OPM) 및 순이익률(NPM) 개선 추이"
     ]
   },
   "category_e_risks": {
-    "error": "no json",
-    "raw": "{\n  \"top_risks\": [\n    {\n      \"category\": \"규제\",\n      \"description\": \"인플레이션 감축법(IRA) 및 관련 의료 개혁으로 인해 약가 인하 압박, 인플레이션 연동 리베이트, 메디케어 파트 D 구조"
+    "top_risks": [
+      {
+        "category": "규제",
+        "description": "인플레이션 감축법(IRA) 및 관련 의료 개혁으로 인해 메디케어 약가 인하 협상, 인플레이션 연동 리베이트, 파트 D 수혜 구조 변경 등 가격 압박과 수익성 악화 위험이 커지고 있습니다.",
+        "severity": "high"
+      },
+      {
+        "category": "규제",
+        "description": "메디케이드를 비롯한 미국 정부의 복잡한 약가 신고 및 할인 프로그램(AMP, Best Price, 340B 등) 준수 의무를 위반하거나 오류가 발생할 경우, 소급 과징금 및 허위청구금속법(False Claims Act)에 따른 막대한 법적 책임이 발생할 수 있습니다.",
+        "severity": "high"
+      },
+      {
+        "category": "재무",
+        "description": "정부 기관, 상업 보험사, PBM(약제급여관리업체)의 처방집 제외, 사전 승인, 본인부담금 상향 및 과도한 리베이트 요구 등 비용 억제 정책으로 인해 순매출과 수익성이 제약될 수 있습니다.",
+        "severity": "medium"
+      },
+      {
+        "category": "규제",
+        "description": "환자 지원 프로그램이나 본인부담금 보조 활동에 대한 정부의 규제 감시가 강화되고 있으며, 조사나 법 집행 결과에 따라 프로그램을 축소할 경우 환자 접근성 저하 및 제품 수요 감소로 이어질 수 있습니다.",
+        "severity": "medium"
+      },
+      {
+        "category": "거시",
+        "description": "미국 외 지역으로 상업화를 확장할 경우 각국의 국가별 약가 통제, 상환 검토, 참조 가격 제도로 인해 출시 지연 및 순가격 하락이 발생할 수 있습니다.",
+        "severity": "low"
+      }
+    ],
+    "inversion_scenarios": [
+      "정부의 엄격한 약가 규제(IRA 가격 협상 및 리베이트 확대)와 PBM의 처방집 배제로 인해 주력 제품의 순가격이 급감하고 영업적자가 지속되어 추가 자금 조달이 불가능해지는 시나리오",
+      "정부 가격 신고 프로그램(AMP, Best Price 등)에서의 심각한 규정 위반 및 오류가 적발되어 허위청구금속법에 따른 막대한 벌금과 소급 과징금을 부담하게 되는 시나리오",
+      "환자 지원 프로그램 및 리베이트 관행과 관련해 사기 및 남용 법률 위반으로 대규모 정부 조사나 소송에 직면하여 기업 평판이 훼손되고 영업이 중단되는 시나리오"
+    ],
+    "exit_signals": [
+      "주력 제품들이 메디케어 약가 협상 대상에 조기 선정되거나 인플레이션 연동 리베이트 부담이 급증하여 마진이 구조적으로 훼손되는 경우",
+      "정부 기관으로부터 가격 신고 위반 또는 불법 리베이트 혐의로 공식적인 조사, 소송 또는 거액의 벌금 부과 통지를 받는 경우",
+      "주요 PBM 및 상업 보험사들이 대거 처방집에서 회사의 제품을 제외하거나 과도한 리베이트를 요구하여 매출이 급감하는 경우"
+    ]
   },
   "wikipedia_summary": "",
   "translated_at": {
-    "GoogleWebTranslator": "2026-12-22T03:22:47.900727+00:00"
+    "GoogleWebTranslator": "2026-12-23T02:28:15.131194+00:00"
   }
 }

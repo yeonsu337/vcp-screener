@@ -1,0 +1,262 @@
+{
+  "ticker": "RELY",
+  "company": "Remitly Global, Inc.",
+  "market": "US",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "generated_at": "2026-12-23T02:25:43.112965+00:00",
+  "primary_passed": 12,
+  "primary_total": 13,
+  "llm_status": "ok",
+  "yf_metadata": {
+    "market_cap": 5664912896,
+    "shares_outstanding": 214012570,
+    "employees": 3200,
+    "country": "United States",
+    "website": "https://www.remitly.com",
+    "beta": 0.456
+  },
+  "category_a_business": {
+    "overview": "Remitly는 전 세계 고객을 위한 디지털 기반의 국경 간 송금 및 금융 서비스를 제공하는 선도 기업입니다.",
+    "milestones": [
+      "2011: 회사 설립",
+      "2017: 해외 송금 서비스 확장 및 성장 가속화",
+      "2021: 나스닥(NASDAQ) 상장",
+      "2023: 분기 활성 사용자 수 및 송금액 지속적 확대",
+      "2025: 분기 활성 사용자 930만 명 및 연간 송금액 749억 달러 돌파"
+    ],
+    "business_model": "디지털 플랫폼을 통한 국경 간 송금 시 부과하는 수수료와 환율 스프레드로 수익을 창출합니다.",
+    "revenue_streams": [
+      "고객 송금 수수료",
+      "외환(FX) 스프레드 마진",
+      "부가 금융 서비스 수익",
+      "기업 간(B2B) 결제 수수료"
+    ],
+    "value_chain_position": "midstream: 디지털 송금 플랫폼을 운영하며 전 세계 송신자와 수신자를 연결하는 글로벌 네트워크를 제공합니다.",
+    "products": [
+      "디지털 국경 간 송금 서비스",
+      "모바일 애플리케이션 및 웹 기반 송금",
+      "기업용 결제 및 금융 서비스",
+      "고액 송금 및 수취인 대상 부가 서비스"
+    ],
+    "channels": [
+      "B2C 모바일 애플리케이션",
+      "B2C 공식 웹사이트",
+      "B2B 기업용 플랫폼",
+      "글로벌 디지털 파트너 네트워크"
+    ],
+    "key_customers": "개인 소비자 및 중소기업을 대상으로 하며 특정 소수 고객에 대한 매출 집중도가 낮고 분산되어 있음"
+  },
+  "category_b_financials": {
+    "roe": 0.36,
+    "roa": 0.11,
+    "profit_margin": 0.19,
+    "operating_margin": 0.13,
+    "gross_margin": 0.62,
+    "revenue_growth_ttm": 0.21,
+    "earnings_growth_ttm": 6.5,
+    "dividend_yield": 0.0,
+    "payout_ratio": 0.0,
+    "annual_revenue": [
+      1635147000.0,
+      1263963000.0,
+      944285000.0,
+      653560000.0
+    ],
+    "annual_operating_income": [
+      77468000.0,
+      -39086000.0,
+      -114195000.0,
+      -121036000.0
+    ],
+    "annual_eps": [
+      0.31,
+      -0.19,
+      -0.65,
+      -0.68
+    ],
+    "annual_free_cf": [
+      283262000.0,
+      93894000.0,
+      57702000.0,
+      -115717000.0,
+      null
+    ],
+    "annual_total_debt": [
+      192122000.0,
+      16286000.0,
+      142990000.0,
+      9195000.0,
+      null
+    ],
+    "annual_equity": [
+      868789000.0,
+      665471000.0,
+      529337000.0,
+      480087000.0,
+      null
+    ],
+    "annual_periods": [
+      "2025-12-31",
+      "2024-12-31",
+      "2023-12-31",
+      "2022-12-31"
+    ],
+    "quarterly_eps": [
+      0.3,
+      0.93,
+      0.23,
+      0.19,
+      0.04
+    ],
+    "quarterly_revenue": [
+      509839000.0,
+      495156000.0,
+      452802000.0,
+      442177000.0,
+      419494000.0
+    ],
+    "quarterly_periods": [
+      "2026-09-30",
+      "2026-06-30",
+      "2026-03-31",
+      "2025-12-31",
+      "2025-09-30"
+    ],
+    "eps_qoq_yoy_pct": 665.1,
+    "sales_yoy_pct": 21.5,
+    "roe_pct": 35.95
+  },
+  "category_c_market": {
+    "tam_estimate_usd_b": "약 $800B ~ $1,000B (전 세계 개인 간 및 소상공인 국가간 송금 시장 규모 기준 추정)",
+    "tam_cagr_pct": "약 5%~8% (전 세계 디지털 송금 및 국경 간 결제 시장의 지속적인 디지털 전환 트렌드 근거)",
+    "growth_drivers": [
+      "930만 명 이상의 활성 고객(Active Customers) 기반 강력한 네트워크 효과",
+      "고액 송금자, 기업(B2B), 수취인 등 새로운 고객 카테고리 및 사용 사례 확장",
+      "전 세계 175개국 이상, 5,300개 이상의 송금 코리도(Corridor)로의 서비스 지역 확대",
+      "단순 송금을 넘어선 다각화된 국가간 금융 서비스 포트폴리오 구축"
+    ],
+    "market_share_pct": "전 세계 국가간 송금 시장 내 약 7%~10% (연간 송금액 $74.9B 기준 추정)",
+    "competitors": [
+      {
+        "name": "Wise (formerly TransferWise)",
+        "differentiation": "투명한 환율 및 실제 중간 시장 환율(Mid-market rate) 적용을 통한 저렴한 수수료 강조"
+      },
+      {
+        "name": "Western Union",
+        "differentiation": "전 세계에 걸친 방대한 오프라인 현금 수령 지점망과 오랜 전통의 브랜드 인지도"
+      },
+      {
+        "name": "Remitly competitors (e.g., WorldRemit, Sendwave)",
+        "differentiation": "특정 이민자 커뮤니티 및 모바일 중심의 빠른 송금 서비스 제공"
+      }
+    ],
+    "porter_five_forces": {
+      "new_entrants": "medium - 핀테크 규제와 높은 초기 신뢰도 구축 비용이 존재하나, 모바일 앱 기반 신규 진입 장벽은 낮음",
+      "substitutes": "medium - 암호화폐 기반 송금 및 전통적 은행 간 SWIFT 송금이 대체재로 존재함",
+      "buyer_power": "high - 고객이 수수료와 환율을 비교하여 다른 송금 플랫폼으로 쉽게 이동할 수 있음",
+      "supplier_power": "medium - 전 세계 지불 결제 네트워크 및 은행 파트너십 의존도가 존재함",
+      "rivalry": "high - Wise, Western Union 등 기존 플레이어 및 핀테크 스타트업 간의 가격 및 편의성 경쟁이 치열함"
+    },
+    "competitive_advantages": [
+      "브랜드 신뢰도(Trust): 신뢰성, 공정성, 보안을 바탕으로 구축된 고객과의 장기적 관계",
+      "규모의 경제(Scale): 대규모 송금액 처리를 통한 낮은 단위 비용과 경쟁력 있는 가격 제공",
+      "글로벌 네트워크(Network): 175개국 이상, 5,300개 이상의 코리도를 연결하는 빠르고 신뢰할 수 있는 인프라",
+      "우수한 고객 경험(Customer Experience): 속도, 단순함, 편리함을 갖춘 모바일 중심 플랫폼"
+    ],
+    "competitive_weaknesses": [
+      "매출의 대다수가 글로벌 송금 제품(거래 수수료 및 환차익)에 집중되어 있음",
+      "가격 민감도가 높은 송금 시장 특성상 경쟁사의 수수료 인하 압박에 취약함",
+      "각국별로 상이하고 복잡한 국가간 금융 규제 및 컴플라이언스 준수 비용 발생"
+    ]
+  },
+  "category_d_thesis": {
+    "rs_rating": 73,
+    "score": 78.6,
+    "vcp_quality": 11.5,
+    "stage": 2,
+    "stage_name": "Advancing",
+    "peg_ratio": 0.01,
+    "trailing_pe": 16.042423,
+    "forward_pe": 16.09872,
+    "ev_to_ebitda": 19.498,
+    "price_to_sales": 2.9815738,
+    "stop_loss_pct": -7.0,
+    "outperform_1y_vs_nasdaq": 83.15,
+    "outperform_6m_vs_nasdaq": 37.62,
+    "outperform_1m_vs_nasdaq": 27.63,
+    "lynch_category": "Stalwart",
+    "moat_type": "Network Effect",
+    "moat_evidence": [
+      "175개국 이상의 방대한 글로벌 네트워크를 구축하여 5,300개 이상의 송금 경로(corridor)를 연결함",
+      "분기 활성 사용자(QAU) 930만 명 이상을 확보하여 규모의 경제를 통한 저렴한 가격과 빠른 서비스를 제공함",
+      "신뢰를 바탕으로 한 브랜드와 글로벌 송금 플랫폼 네트워크가 결합하여 강력한 진입 장벽을 형성함"
+    ],
+    "moat_durability_years": "5~10년",
+    "new_trigger": "고액 송금자, 기업 고객, 수취인 등 새로운 고객 카테고리 및 신제품 확장",
+    "bull_case": "매출 성장세 지속과 마진 확대가 맞물리며, 국경 간 종합 금융 서비스 플랫폼으로 도약하여 밸류에이션 리레이팅 달성",
+    "base_case": "핵심 송금 시장에서의 안정적인 점유율 확대와 신사업의 점진적 성장을 바탕으로 시장 기대치에 부합하는 견조한 실적 시현",
+    "bear_case": "글로벌 송금 시장 경쟁 심화로 인한 마케팅 비용 증가, 환율 변동성 및 규제 리스크로 인한 수익성 악화",
+    "key_metrics_to_watch": [
+      "분기 활성 사용자(QAU) 수",
+      "총 송금액(Send Volume)",
+      "매출 성장률 및 영업이익률(OPM)",
+      "신규 서비스(기업용 및 고액 송금) 침투율"
+    ]
+  },
+  "category_e_risks": {
+    "top_risks": [
+      {
+        "category": "경쟁",
+        "description": "국경 간 송금 시장은 전통적 금융기관부터 핀테크, 암호화폐 등 다양한 경쟁자가 참여하여 매우 치열하며, 회사가 경쟁 우위를 유지하지 못할 경우 수익성과 성장이 악화될 수 있습니다.",
+        "severity": "high"
+      },
+      {
+        "category": "공급망",
+        "description": "결제 처리, 클라우드 호스팅, 자금 지급(disbursement) 등 핵심 서비스 수행을 제3자 파트너에게 의존하고 있어, 이들의 서비스 중단이나 계약 변경 시 사업에 큰 차질이 생길 수 있습니다.",
+        "severity": "high"
+      },
+      {
+        "category": "규제",
+        "description": "자금세탁방지(AML), 테러자금조달방지(CTF), 제재법 및 다수의 개인정보 보호 규정 등을 준수해야 하며, 위반 시 막대한 벌금과 제재를 받을 수 있습니다.",
+        "severity": "high"
+      },
+      {
+        "category": "재무",
+        "description": "지급 파트너의 파산이나 자금 전달 지연, 거래 상대방의 채무 불이행 등으로 인해 직접적인 재정적 손실이나 유동성 위기를 겪을 위험이 존재합니다.",
+        "severity": "medium"
+      },
+      {
+        "category": "거버넌스",
+        "description": "사이버공격, 보안 침해, 시스템 중단 등이 발생할 경우 기업 평판에 치명적인 타격을 입고 고객 이탈 및 재무적 손실로 이어질 수 있습니다.",
+        "severity": "medium"
+      },
+      {
+        "category": "거시",
+        "description": "주요 송금 및 영업 지역의 급격한 법률 변화, 거시경제 악화, 지정학적 리스크로 인해 사업 실적과 성장성이 부정적인 영향을 받을 수 있습니다.",
+        "severity": "medium"
+      },
+      {
+        "category": "고객집중도",
+        "description": "특정 국가 및 지역에 대한 송금 볼륨과 영업 의존도가 높아 해당 지역의 규제나 경제 상황 변화에 민감하게 반응할 수밖에 없습니다.",
+        "severity": "medium"
+      }
+    ],
+    "inversion_scenarios": [
+      "핵심 지급 파트너들의 연쇄 부도 및 자금 정산 실패로 인해 고객 자금 반환 의무를 이행하지 못하고 파산하는 시나리오",
+      "대규모 자금세탁방지(AML) 규제 위반이 적발되어 영업 정지 처분과 함께 천문학적인 벌금이 부과되는 시나리오",
+      "치열한 가격 경쟁과 신기술(스테이블코인 등) 적기 대응 실패로 고객 기반이 급감하고 마진이 붕괴되는 시나리오",
+      "치명적인 사이버 보안 브리치 발생으로 고객 정보가 대거 유출되고 플랫폼 신뢰도가 완전히 상실되는 시나리오"
+    ],
+    "exit_signals": [
+      "주요 지급 파트너 및 결제 프로세서와의 계약이 해지되거나 서비스 조건이 회사에 불리하게 급변하는 경우",
+      "규제 당국으로부터 자금세탁방지(AML) 또는 제재 법규 위반과 관련하여 중대한 조사나 제재를 받는 경우",
+      "수익성 개선 없이 고객 획득 비용(CAC)이 급증하고 매출 성장세가 뚜렷한 둔화세를 보이는 경우",
+      "핵심 경영진의 이탈이 가속화되면서 내부 회계 통제 및 거버넌스에 결함이 발생하는 경우"
+    ]
+  },
+  "wikipedia_summary": "",
+  "translated_at": {
+    "GoogleWebTranslator": "2026-12-23T02:28:55.011748+00:00"
+  }
+}
