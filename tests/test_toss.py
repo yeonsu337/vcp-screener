@@ -1,5 +1,7 @@
 """Toss read-only client against a fake server built from the public spec."""
 import sys
+from datetime import date
+from decimal import Decimal as D
 from pathlib import Path
 
 import pytest
@@ -91,3 +93,49 @@ def test_report_compares_with_screener():
     kr = {**ITEM, "symbol": "005930", "marketCountry": "KR", "profitLoss": {"rate": "0.1"}}
     line = toss.report([kr], history, 30)[0]
     assert "청산됨" in line and "손절" not in line
+
+
+NEW = {"strategy": "growth_hold", "market": "US", "first_detected": "2026-12-24", "exited": False}
+
+
+def test_only_new_rule_positions_are_sold():
+    loser = {**ITEM, "symbol": "OLD"}
+    sold = {**ITEM, "symbol": "OUT", "profitLoss": {"rate": "0.1"}}
+    fine = {**sold, "symbol": "FINE"}
+    history = {
+        "AAPL": NEW,
+        "OLD": {"exited": True, "exit_date": "2026-05-01", "exit_reasons": ["EX6"]},
+        "OUT": {**NEW, "exited": True, "exit_date": "2026-12-24", "exit_reasons": ["EX9 lag"]},
+        "FINE": NEW,
+    }
+    sells = toss.plan_sells([ITEM, loser, sold, fine], history, 30)
+    assert [s["item"]["symbol"] for s in sells] == ["AAPL", "OUT"]
+    assert "EX9 lag" in sells[1]["reason"]
+
+
+def test_buy_signals_skip_held_old_and_expired():
+    history = {
+        "AAPL": NEW,
+        "LOW": {**NEW, "rs_rating": 75},
+        "BRK-B": {**NEW, "rs_rating": 95},
+        "EDGE": {**NEW, "rs_rating": 71, "first_detected": "2026-12-20"},
+        "LATE": {**NEW, "first_detected": "2026-12-19"},
+        "OLD": {**NEW, "strategy": None},
+        "OUT": {**NEW, "exited": True},
+        "005930.KS": {**NEW, "market": "KR", "rs_rating": 80},
+    }
+    got = toss.buy_signals([ITEM], history, date(2026, 12, 24))
+    assert [s["symbol"] for s in got] == ["BRK.B", "005930", "LOW", "EDGE"]
+
+
+def test_buy_size_and_cash_shortage():
+    def sig(symbol, market="US"):
+        return {"symbol": symbol, "market": market, "entry": NEW}
+    slot, cash = {"USD": D(500), "KRW": D(700000)}, {"USD": D(600), "KRW": D(0)}
+    a, b, big, hk, none = toss.size_buys(
+        [sig("A"), sig("B"), sig("BIG"), sig("1113.HK", "HK"), sig("NONE")],
+        {"A": D(120), "B": D(100), "BIG": D(501)}, slot, cash)
+    assert (a["quantity"], a["short"]) == (4, 0)
+    assert (b["quantity"], b["short"]) == (5, 380)   # 600 - 480 leaves 120 for a 500 order
+    assert big["quantity"] == 0 and "종목당 금액" in big["note"]
+    assert "지원하지 않는" in hk["note"] and "시세" in none["note"]
