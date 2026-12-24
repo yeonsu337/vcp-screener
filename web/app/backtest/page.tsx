@@ -26,6 +26,7 @@ type HistoryEntry = {
   return_pct?: number;
   profit_signal_partial?: boolean;
   profit_signal_full?: boolean;
+  past_trades?: HistoryEntry[]; // earlier closed trades in the same ticker
 };
 
 function loadHistory(): Record<string, HistoryEntry> {
@@ -49,7 +50,10 @@ export default function BacktestPage() {
   const today = new Date().toISOString().slice(0, 10);
 
   const rows: BacktestRow[] = [];
-  for (const [ticker, h] of Object.entries(history)) {
+  const trades = Object.entries(history).flatMap(([ticker, h]) =>
+    [...(h.past_trades ?? []), h].map((t) => [ticker, t] as const),
+  );
+  for (const [ticker, h] of trades) {
     if (!h.detection_price || !h.current_price) continue;
     const days = daysBetween(h.first_detected, today);
     const ret = ((h.current_price - h.detection_price) / h.detection_price) * 100;
@@ -98,39 +102,28 @@ export default function BacktestPage() {
         </p>
         <details className="mt-3 text-xs">
           <summary className="cursor-pointer text-muted hover:text-accent">
-            Exit rules (Minervini · O'Neil · IBD standard)
+            매수·매도 규칙
           </summary>
           <div className="mt-2 p-3 bg-border/20 rounded text-text/80 leading-relaxed">
+            {/* 수치는 저장소의 config.json과 같아야 합니다 */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
-              <div>
-                <span className="text-red-300 font-mono text-[10px] px-1 py-0.5 rounded bg-red-500/20 border border-red-500/40 mr-1">EX1</span>
-                −8% 초기 손절 — Minervini ironclad (진입가 대비)
+              <div className="md:col-span-2">
+                <span className="font-semibold">매수</span> 상승 추세(Stage 2, RS ≥ 70) 목록에 새로 들어온 종목 중 이익 +25%, 매출 +15% 이상 성장. 최대 20종목, 업종당 5종목, 바이오 제외
               </div>
               <div>
-                <span className="text-orange-300 font-mono text-[10px] px-1 py-0.5 rounded bg-orange-500/20 border border-orange-500/40 mr-1">EX3</span>
-                RS &lt; 40 — relative strength collapse
+                <span className="text-red-300 font-mono text-[10px] px-1 py-0.5 rounded bg-red-500/20 border border-red-500/40 mr-1">EX2</span>
+                진입가 대비 −30% 비상 손절
               </div>
               <div>
-                <span className="text-red-300 font-mono text-[10px] px-1 py-0.5 rounded bg-red-500/20 border border-red-500/40 mr-1">EX4</span>
-                50일선 이탈 + 거래량 ≥ 1.5× SMA50 (O'Neil)
-              </div>
-              <div>
-                <span className="text-amber-300 font-mono text-[10px] px-1 py-0.5 rounded bg-amber-500/20 border border-amber-500/40 mr-1">EX5</span>
-                Peak −15% trailing (peak ≥ +10% 이후 작동)
+                <span className="text-amber-300 font-mono text-[10px] px-1 py-0.5 rounded bg-amber-500/20 border border-amber-500/40 mr-1">EX9</span>
+                3개월 시점에 현지 지수보다 10%p 넘게 뒤처지면 매도 (1회)
               </div>
               <div>
                 <span className="text-sky-300 font-mono text-[10px] px-1 py-0.5 rounded bg-sky-500/20 border border-sky-500/40 mr-1">EX8</span>
-                6개월마다 점검 — 추세 이탈 또는 이익 +25%·매출 +15% 성장 미달 시 매도 (한국·홍콩은 추세만)
-              </div>
-              <div>
-                <span className="text-red-200 font-mono text-[10px] px-1 py-0.5 rounded bg-red-600/30 border border-red-600/50 mr-1">EX7</span>
-                단일일 ≤ −10% 폭락 (gap-down/earnings miss)
-              </div>
-              <div className="md:col-span-2 mt-1 pt-1 border-t border-border/40">
-                <span className="text-yellow-400 font-semibold">⚡ Signals</span> Peak +20% / +25% 도달 — 표시만, 자동 exit 안 함 (10x 종목 보유 가능)
+                6개월마다 점검: 추세가 꺾이거나 실적 성장이 기준에 못 미치면 매도
               </div>
               <div className="md:col-span-2 mt-1 text-[11px] text-muted/80">
-                v1.3 변경: EX6(스크리너에 20일 안 보이면 매도) 삭제, EX8 추가. 바이오와 한 업종 5종목 초과는 신규 편입 제외
+                2026-12-24 이전 거래는 옛 규칙(EX1~EX7)으로 매매한 기록입니다.
               </div>
             </div>
           </div>

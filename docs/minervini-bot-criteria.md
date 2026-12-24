@@ -120,7 +120,7 @@
 | `F1_outperform_1y` | 1년 NASDAQ 대비 outperform | — | Relative strength 확인 (우리 자체 추가 — Minervini 책에는 없음) | ✗ (US만) |
 | `H4_ni_cagr_3y` | 순이익 3년 CAGR | ≥ 25% | CANSLIM Catalyst 확인 | ✗ (US만) |
 
-> **Soft-gate** (T2): 위 게이트 통과 + Stage 2 + RS ≥ 70 시 detection_history에서 last_seen 유지. v1.2 추가. EX6는 v1.3에서 삭제.
+> **Soft-gate** (T2)와 EX6는 v1.3에서 삭제. detection_history는 Stage 2 목록에 있는 동안 last_seen을 갱신.
 
 ### 3-1. 외부 미너비니 스크리너 vs 우리 봇 (v1.2 비교 — Task B 결과 요약)
 
@@ -290,7 +290,7 @@ base = (TT/8) × 0.5 + (VCP/8) × 0.3 + (RS/100) × 0.2
 | v1.0 | 2026-05-11 | 봇 persona spec + 3 worked samples (KEYS, VRT, MTZ) |
 | v1.1 | 2026-05-12 | 봇 pipeline (스크립트·UI·타입·cron) + STOP_OUT verdict + /minervini overview 페이지 + VNOM 노랑 박스 fix |
 | v1.2 | 2026-05-12 | (진행 중) 본 문서 신설, exit_reasons UI 명확화, soft-gate 룰 추가, Task B/C/E/F/G 예정 |
-| v1.3 | 2026-12-24 | EX6(장기 부재) 삭제, EX8(6개월 점검) 추가, 바이오 신규 편입 제외, 업종당 최대 5종목 |
+| v1.3 | 2026-12-24 | 편입 기준을 VCP 감지에서 "상승 추세 신규 진입 + 이익 25%·매출 15% 성장"으로 교체. EX1·EX3~EX7 삭제, EX2(비상 손절)·EX9(3개월 지수 대비)·EX8(6개월 점검) 추가. 바이오 제외, 업종당 5종목, 최대 20종목. 수치는 `config.json` |
 
 ---
 

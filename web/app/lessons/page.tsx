@@ -126,6 +126,8 @@ const EXIT_LABELS: Record<string, string> = {
   EX4_50dma_break: "EX4 — 50d MA break",
   EX5_trailing: "EX5 — Trailing stop",
   EX6_absent: "EX6 — Absent (rule removed)",
+  EX2_emergency_stop: "EX2 — Emergency stop",
+  EX9_quarter_lag: "EX9 — 3-month index lag",
   EX8_review: "EX8 — 6-month review",
   EX0_unknown: "Other",
 };

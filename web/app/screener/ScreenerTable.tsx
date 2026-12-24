@@ -630,6 +630,14 @@ function EntryWarnings({ r }: { r: Candidate }) {
     "ml-1.5 px-1 py-0.5 text-[9px] rounded font-semibold align-middle";
   return (
     <>
+      {r.growth_pass && (
+        <span
+          className={`${cls} bg-emerald-500/20 text-emerald-300`}
+          title="이익 +25%, 매출 +15% 이상 성장 (전년 동기 대비)"
+        >
+          실적 성장
+        </span>
+      )}
       {r.biotech_caution && (
         <span
           className={`${cls} bg-red-500/20 text-red-300`}

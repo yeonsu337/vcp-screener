@@ -116,6 +116,10 @@ def classify_exit_reason(reasons: list[str] | None) -> str:
     if not reasons:
         return "EX0_unknown"
     text = " ".join(r.lower() for r in reasons)
+    if "ex2" in text:
+        return "EX2_emergency_stop"
+    if "ex9" in text:
+        return "EX9_quarter_lag"
     if "ex8" in text:
         return "EX8_review"
     # Ordered: stop > rs > 50dma > drawdown(trailing) > absent

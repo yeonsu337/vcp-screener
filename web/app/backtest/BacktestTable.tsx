@@ -84,6 +84,20 @@ const EXIT_CODES: Array<{
     desc: "Single-session \u2264-10% drop (gap-down / earnings miss)",
   },
   {
+    match: (s) => /^ex2\b/i.test(s),
+    code: "EX2",
+    label: "비상 손절",
+    cls: "bg-red-500/20 text-red-300 border-red-500/40",
+    desc: "Emergency stop from entry price",
+  },
+  {
+    match: (s) => /^ex9\b/i.test(s),
+    code: "EX9",
+    label: "3개월 지수 대비 부진",
+    cls: "bg-amber-500/20 text-amber-300 border-amber-500/40",
+    desc: "Three-month check: too far behind the local index",
+  },
+  {
     match: (s) => /^ex8\b/i.test(s),
     code: "EX8",
     label: "6개월 점검",
@@ -243,7 +257,7 @@ export default function BacktestTable({ rows }: { rows: BacktestRow[] }) {
           {/* Mobile cards */}
           <div className="md:hidden space-y-3 mb-8">
             {sorted.map((r) => (
-              <div key={r.ticker} className="card p-4">
+              <div key={`${r.ticker}-${r.first_detected}`} className="card p-4">
                 <div className="flex items-start justify-between mb-2">
                   <div>
                     <Link
@@ -373,7 +387,7 @@ export default function BacktestTable({ rows }: { rows: BacktestRow[] }) {
               <tbody>
                 {sorted.map((r) => (
                   <tr
-                    key={r.ticker}
+                    key={`${r.ticker}-${r.first_detected}`}
                     className="border-t border-border hover:bg-border/20"
                   >
                     <td className="px-3 py-2">
