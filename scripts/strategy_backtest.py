@@ -237,28 +237,28 @@ def etf_curve(m: Market, target: pd.DataFrame) -> np.ndarray:
     return np.array(out)
 
 
-def monthly(m: Market, pick) -> pd.DataFrame:
-    """21거래일마다 pick(i)가 돌려주는 {ETF: 비중}으로 바꾼다."""
-    t = pd.DataFrame(0.0, index=m.cal, columns=ETFS)
+def monthly(m: Market, pick, offset: int = 0) -> pd.DataFrame:
+    """21거래일마다 pick(i)가 돌려주는 {ETF: 비중}으로 바꾼다. offset은 점검일을 미룬다."""
+    t = np.zeros((len(m.cal), len(ETFS)))
     first, now = m.cal.searchsorted(START) - 1, {}
     for i in range(first, len(m.cal)):
-        if (i - first) % 21 == 0:
+        if i == first or (i - first) % 21 == offset:
             now = pick(i)
         for k, x in now.items():
-            t.iat[i, ETFS.index(k)] = x
-    return t
+            t[i, ETFS.index(k)] = x
+    return pd.DataFrame(t, index=m.cal, columns=ETFS)
 
 
-def top(m: Market, assets: list[str], n: int):
-    """6개월 수익률 상위 n개를 같은 비중으로. 마이너스면 그 자리는 비운다."""
+def top(m: Market, assets: list[str], n: int, days: int = 126):
+    """days일 수익률 상위 n개를 같은 비중으로. 마이너스면 그 자리는 비운다."""
     def pick(i):
-        r = (m.etf_c[assets].iloc[i] / m.etf_c[assets].iloc[i - 126] - 1).nlargest(n)
+        r = (m.etf_c[assets].iloc[i] / m.etf_c[assets].iloc[i - days] - 1).nlargest(n)
         return {k: 1 / n for k, x in r.items() if x > 0}
     return pick
 
 
-def above_200(m: Market, assets: list[str]):
-    line = m.etf_c[assets].rolling(200).mean()
+def above_line(m: Market, assets: list[str], days: int = 200):
+    line = m.etf_c[assets].rolling(days).mean()
     return lambda i: {k: 1 / len(assets) for k in assets if m.etf_c[k].iloc[i] > line[k].iloc[i]}
 
 
@@ -276,7 +276,7 @@ def run_all(m: Market) -> dict[str, tuple[np.ndarray, list, list]]:
     out["cash"] = (single("SPY", c > m.spy200), [], [])
     out["inverse"] = (single("SH", down), [], [])
     out["sector"] = (etf_curve(m, monthly(m, top(m, SECTORS, 3))), [], [])
-    out["multi"] = (etf_curve(m, monthly(m, above_200(m, TREND_ASSETS))), [], [])
+    out["multi"] = (etf_curve(m, monthly(m, above_line(m, TREND_ASSETS))), [], [])
     out["momentum"] = (etf_curve(m, monthly(m, top(m, MOMENTUM_ASSETS, 2))), [], [])
     # 장투 절반, 인버스 전략 절반. 매일 비중을 맞춘다고 보고 재조정 비용은 넣지 않는다.
     r = lambda v: np.r_[v[0], v[1:] / v[:-1]] - 1
@@ -322,6 +322,21 @@ def evaluate(v: pd.Series, spy: pd.Series, windows: list, month_ago) -> dict:
             "windows": [period(v, a, b) for a, b in windows]}
 
 
+def robustness(m: Market, dates, spy: pd.Series, windows: list, month_ago) -> dict:
+    """점검일과 관찰 기간을 바꿔도 결과가 유지되는지 본다. 좋은 조합을 고르는 용도가 아니다."""
+    rules = {"momentum": [top(m, MOMENTUM_ASSETS, 2, d) for d in (63, 126, 189)],
+             "multi": [above_line(m, TREND_ASSETS, d) for d in (100, 150, 200)]}
+    out = {}
+    for key, picks in rules.items():
+        runs = [evaluate(pd.Series(etf_curve(m, monthly(m, pick, k)), index=dates), spy, windows, month_ago)
+                for pick in picks for k in range(0, 21, 3)]
+        out[key] = {"n": len(runs)}
+        for f in ("cagr", "mdd", "down_month_avg", "down_month_win"):
+            x = sorted(r[f] for r in runs)
+            out[key][f] = [x[0], round(float(np.median(x)), 2), x[-1]]
+    return out
+
+
 def main() -> None:
     p = argparse.ArgumentParser()
     p.add_argument("--data", required=True)
@@ -354,6 +369,9 @@ def main() -> None:
             entry.update(n_trades=len(closed), win=round(np.mean([t[3] > 0 for t in closed]) * 100),
                          trades=trades(closed[-15:][::-1]), open=trades(open_))
         out["strategies"][key] = entry
+    for key, x in robustness(m, dates, spy, windows, month_ago).items():
+        out["strategies"][key]["robust"] = x
+        print(key, x)
     OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     for k, x in out["strategies"].items():
         print(f"{k:8s} CAGR {x['cagr']:5.1f} MDD {x['mdd']:6.1f} Sh {x['sharpe']:5.2f} half {x['half']} | 하락월 {x['down_month_avg']:5.2f}% "
