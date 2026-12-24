@@ -26,6 +26,7 @@ type HistoryEntry = {
   return_pct?: number;
   profit_signal_partial?: boolean;
   profit_signal_full?: boolean;
+  strategy?: string; // set on entries made under the current rules
   past_trades?: HistoryEntry[]; // earlier closed trades in the same ticker
 };
 
@@ -55,8 +56,11 @@ export default function BacktestPage() {
   );
   for (const [ticker, h] of trades) {
     if (!h.detection_price || !h.current_price) continue;
-    const days = daysBetween(h.first_detected, today);
-    const ret = ((h.current_price - h.detection_price) / h.detection_price) * 100;
+    // A closed trade stops at its exit: neither its days nor its return move on.
+    const closed = h.exited && h.exit_price != null;
+    const days = daysBetween(h.first_detected, (closed && h.exit_date) || today);
+    const lastPrice = closed ? h.exit_price! : h.current_price;
+    const ret = ((lastPrice - h.detection_price) / h.detection_price) * 100;
     const lastSeenDays = daysBetween(h.last_seen, today);
     rows.push({
       ticker,
@@ -70,6 +74,7 @@ export default function BacktestPage() {
       detection_score: h.detection_score ?? 0,
       current_score: h.current_score ?? null,
       still_active: lastSeenDays <= 1,
+      new_rules: h.strategy === "growth_hold",
       exited: h.exited ?? false,
       exit_date: h.exit_date,
       exit_price: h.exit_price,
@@ -133,8 +138,8 @@ export default function BacktestPage() {
       <BacktestTable rows={rows} />
 
       <footer className="mt-10 pt-6 border-t border-border text-xs text-muted">
-        Returns are computed from detection date price to live price (falling
-        back to last close when markets are shut). Not investment advice. Past
+        Open positions are priced live (last close when markets are shut).
+        Closed trades use their exit price. Not investment advice. Past
         detection does not guarantee future performance.
       </footer>
     </main>
