@@ -94,10 +94,10 @@ STOP_PCT = -7.0
 TARGET1_PCT = 20.0
 POSITION_RISK_PCT = 1.5
 
-# STOP_OUT triggers for active tracking entries (spec §2-4 sell framework)
-STOP_OUT_INITIAL_LOSS = -8.0     # EX1 ironclad stop from entry
-STOP_OUT_TRAILING_FROM_PEAK = -15.0  # EX5 trailing after gain
-STOP_OUT_TRAILING_KICK_IN = 10.0  # trailing only activates after +10%
+# STOP_OUT trigger for active tracking entries: same number as run_daily.py EX2
+STOP_OUT_LOSS = -float(
+    json.loads((ROOT / "config.json").read_text(encoding="utf-8"))["stop_loss_pct"]
+)
 
 
 def _rule_passed(rules: dict, rid: str) -> bool:
@@ -470,7 +470,7 @@ def _lines_stop_out(row, sym, hist, reason_label) -> list[str]:
     return [
         f"청산 — {reason_label}, 현재 손익 {ret_s} (Peak {peak_s}).",
         f"진입 {first} @ {sym}{det_px:.2f} → 현재 {sym}{cur_px:.2f}.",
-        f"Stage {stage}, RS {rs}. Minervini ironclad 손절 룰 발화 — 협의 불가.",
+        f"Stage {stage}, RS {rs}. 비상 손절 규칙 도달.",
         f"전량 청산 후 새 진입 setup 형성 대기. 손실 누적 금지.",
     ]
 
@@ -532,24 +532,13 @@ def _check_stop_out(hist: dict) -> str | None:
     """Inspect a detection_history entry for STOP_OUT triggers.
 
     Returns a human-readable reason label, or None if no stop fires.
-    Aligned with run_daily.py exit rules: EX1 -8% from entry, EX5 trailing
-    -15% from peak (after peak ≥ +10%).
+    Aligned with run_daily.py EX2 (emergency stop from entry).
     """
     if hist.get("exited"):
         return None
     ret = hist.get("return_pct")
-    peak = hist.get("max_return_pct")
-
-    if ret is not None and ret <= STOP_OUT_INITIAL_LOSS:
-        return f"진입 후 {ret:+.1f}% (-8% 초기 손절선 도달)"
-
-    if (
-        peak is not None
-        and peak >= STOP_OUT_TRAILING_KICK_IN
-        and ret is not None
-        and (ret - peak) <= STOP_OUT_TRAILING_FROM_PEAK
-    ):
-        return f"Peak +{peak:.1f}%에서 {(ret - peak):.1f}% 후퇴 (Trailing -15% 발화)"
+    if ret is not None and ret <= STOP_OUT_LOSS:
+        return f"진입 후 {ret:+.1f}% ({STOP_OUT_LOSS:.0f}% 비상 손절선 도달)"
     return None
 
 

@@ -16,6 +16,7 @@ export type BacktestRow = {
   detection_score: number;
   current_score: number | null;
   still_active: boolean;
+  new_rules: boolean; // entered under the growth + long-hold rules
   exited?: boolean;
   exit_date?: string;
   exit_price?: number;
@@ -74,7 +75,7 @@ const EXIT_CODES: Array<{
     code: "EX6",
     label: "\uc7a5\uae30 \ubd80\uc7ac",
     cls: "bg-slate-500/20 text-slate-300 border-slate-500/40",
-    desc: "Absent from screener detected+soft-gate for \u2265 20 days",
+    desc: "Absent from screener detected+soft-gate for \u2265 20 days (rule removed)",
   },
   {
     match: (s) => /^ex7\b/i.test(s),
@@ -82,6 +83,27 @@ const EXIT_CODES: Array<{
     label: "\ub2e8\uc77c\uc77c \u221210% \ud3ed\ub77d",
     cls: "bg-red-600/30 text-red-200 border-red-600/50",
     desc: "Single-session \u2264-10% drop (gap-down / earnings miss)",
+  },
+  {
+    match: (s) => /^ex2\b/i.test(s),
+    code: "EX2",
+    label: "비상 손절",
+    cls: "bg-red-500/20 text-red-300 border-red-500/40",
+    desc: "Emergency stop from entry price",
+  },
+  {
+    match: (s) => /^ex9\b/i.test(s),
+    code: "EX9",
+    label: "3개월 지수 대비 부진",
+    cls: "bg-amber-500/20 text-amber-300 border-amber-500/40",
+    desc: "Three-month check: too far behind the local index",
+  },
+  {
+    match: (s) => /^ex8\b/i.test(s),
+    code: "EX8",
+    label: "6개월 점검",
+    cls: "bg-sky-500/20 text-sky-300 border-sky-500/40",
+    desc: "Six-month review: trend broken or earnings/revenue growth faded",
   },
 ];
 
@@ -101,15 +123,22 @@ function classifyExit(reason: string): {
 }
 
 type TabFilter = "all" | "active" | "exited";
+type RuleFilter = "new" | "old";
 
 export default function BacktestTable({ rows }: { rows: BacktestRow[] }) {
   const [tab, setTab] = useState<TabFilter>("all");
+  const [rule, setRule] = useState<RuleFilter>(
+    rows.some((r) => r.new_rules) ? "new" : "old",
+  );
   const tickers = useMemo(() => rows.map((r) => r.ticker), [rows]);
   const { quotes, asOf, loading } = useLivePrices(tickers);
 
   // Recompute with live prices where available
   const live = useMemo(() => {
     return rows.map((r) => {
+      if (r.exited && r.exit_price != null) {
+        return { ...r, live_price: r.exit_price, is_live: false };
+      }
       const q = quotes[r.ticker];
       const livePrice =
         q && q.price !== null && q.price !== undefined
@@ -126,19 +155,25 @@ export default function BacktestTable({ rows }: { rows: BacktestRow[] }) {
     });
   }, [rows, quotes]);
 
+  const inRule = useMemo(
+    () => live.filter((r) => r.new_rules === (rule === "new")),
+    [live, rule],
+  );
+  const newCount = live.filter((r) => r.new_rules).length;
+
   const filtered = useMemo(() => {
-    if (tab === "active") return live.filter((r) => !r.exited);
-    if (tab === "exited") return live.filter((r) => r.exited);
-    return live;
-  }, [live, tab]);
+    if (tab === "active") return inRule.filter((r) => !r.exited);
+    if (tab === "exited") return inRule.filter((r) => r.exited);
+    return inRule;
+  }, [inRule, tab]);
 
   const sorted = useMemo(
     () => [...filtered].sort((a, b) => b.return_pct - a.return_pct),
     [filtered],
   );
 
-  const exitedCount = live.filter((r) => r.exited).length;
-  const activeCount = live.filter((r) => !r.exited).length;
+  const exitedCount = inRule.filter((r) => r.exited).length;
+  const activeCount = inRule.filter((r) => !r.exited).length;
 
   const total = sorted.length;
   const winners = sorted.filter((r) => r.return_pct > 0).length;
@@ -153,6 +188,28 @@ export default function BacktestTable({ rows }: { rows: BacktestRow[] }) {
 
   return (
     <>
+      {/* Old and new rules are never averaged together */}
+      <div className="mb-3 flex gap-1 bg-border/30 rounded p-1 w-fit">
+        {(
+          [
+            { key: "new", label: `새 규칙 (${newCount})` },
+            { key: "old", label: `옛 규칙 (${live.length - newCount})` },
+          ] as const
+        ).map((t) => (
+          <button
+            key={t.key}
+            onClick={() => setRule(t.key)}
+            className={`px-3 py-1.5 text-sm rounded transition ${
+              rule === t.key
+                ? "bg-accent text-black font-semibold"
+                : "hover:bg-border/50 text-muted"
+            }`}
+          >
+            {t.label}
+          </button>
+        ))}
+      </div>
+
       {/* Summary stats */}
       <section className="grid grid-cols-2 md:grid-cols-6 gap-3 mb-3">
         <div className="card p-3">
@@ -194,7 +251,7 @@ export default function BacktestTable({ rows }: { rows: BacktestRow[] }) {
         <div className="flex gap-1 bg-border/30 rounded p-1 w-fit">
           {(
             [
-              { key: "all", label: `All (${live.length})` },
+              { key: "all", label: `All (${inRule.length})` },
               { key: "active", label: `Active (${activeCount})` },
               { key: "exited", label: `Exited (${exitedCount})` },
             ] as const
@@ -227,8 +284,7 @@ export default function BacktestTable({ rows }: { rows: BacktestRow[] }) {
       {sorted.length === 0 ? (
         <div className="card p-8 text-center text-muted">
           <p>
-            No detection history yet. Run the screener at least once to start
-            tracking.
+            아직 이 조건에 해당하는 거래가 없습니다.
           </p>
         </div>
       ) : (
@@ -236,7 +292,7 @@ export default function BacktestTable({ rows }: { rows: BacktestRow[] }) {
           {/* Mobile cards */}
           <div className="md:hidden space-y-3 mb-8">
             {sorted.map((r) => (
-              <div key={r.ticker} className="card p-4">
+              <div key={`${r.ticker}-${r.first_detected}`} className="card p-4">
                 <div className="flex items-start justify-between mb-2">
                   <div>
                     <Link
@@ -268,7 +324,7 @@ export default function BacktestTable({ rows }: { rows: BacktestRow[] }) {
                   </div>
                   <div>
                     <div className="text-muted">
-                      {r.is_live ? "Live" : "Close"}
+                      {r.exited ? "Exit" : r.is_live ? "Live" : "Close"}
                     </div>
                     <div className={`num ${r.is_live ? "" : "text-muted"}`}>
                       ${r.live_price.toFixed(2)}
@@ -366,7 +422,7 @@ export default function BacktestTable({ rows }: { rows: BacktestRow[] }) {
               <tbody>
                 {sorted.map((r) => (
                   <tr
-                    key={r.ticker}
+                    key={`${r.ticker}-${r.first_detected}`}
                     className="border-t border-border hover:bg-border/20"
                   >
                     <td className="px-3 py-2">

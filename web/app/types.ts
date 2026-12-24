@@ -53,6 +53,9 @@ export type Candidate = {
   extended_penalty?: number;          // vcp_quality halved if pct_to_pivot > +8%
   // Phase 2-3 demotion tracking
   detection_demoted_reason?: string;
+  growth_pass?: boolean;              // earnings and revenue growth above config minimums
+  biotech_caution?: boolean;          // industry is on config avoid_industries
+  entry_blocked_reason?: string;      // detected, but not entered (industry, sector or position cap)
   // Provenance (added by /api/search): how this Candidate was produced.
   // "cached"        → daily-scan results.json (full 42-rule eval)
   // "computed"      → on-demand price-only eval (no fundamentals)

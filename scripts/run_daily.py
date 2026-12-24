@@ -24,6 +24,7 @@ from screener import (  # noqa: E402
     run_screener, fetch_ohlcv, fetch_benchmark, load_config,
     BENCHMARK_TICKERS,
     compute_composite_v2_from_row,
+    fetch_fundamentals_us,
 )
 import pandas as pd  # noqa: E402
 
@@ -348,110 +349,172 @@ def fetch_ticker_financials(ticker: str) -> dict | None:
     }
 
 
-def _is_soft_gate(r: dict) -> bool:
-    """Trend-template-strong tickers that haven't formed a VCP pattern today
-    but are still in Stage 2 + RS≥70 + Primary ≥ market-specific threshold.
-    v1.2: market-aware — US uses 13 rules, non-US uses 10 (E7/F1/H4 dropped)."""
-    rules = r.get("rules") or {}
-    market = r.get("market")
-    ids = _soft_gate_ids(market)
-    passed = sum(1 for rid in ids if (rules.get(rid) or {}).get("passed"))
-    if passed < _soft_gate_threshold(market):
-        return False
-    if SOFT_GATE_REQUIRE_STAGE2 and (r.get("stage") or 0) != 2:
-        return False
-    if (r.get("rs_rating") or 0) < SOFT_GATE_REQUIRE_RS:
-        return False
-    return True
+def _lookup_classification(ticker: str) -> tuple[str, str]:
+    """(sector, industry) from yfinance. HK/KR rows carry neither."""
+    try:
+        info = yf.Ticker(ticker).info or {}
+        return info.get("sector") or "", info.get("industry") or ""
+    except Exception as e:
+        print(f"    [class {ticker}] lookup failed: {e}")
+        return "", ""
 
 
-def _update_detection_history(rows: list[dict], today: str) -> dict:
+def _is_avoided_industry(industry: str | None, config: dict) -> bool:
+    return bool(industry) and industry in config.get("avoid_industries", [])
+
+
+def _entry_block_reason(row: dict, history: dict, config: dict) -> str | None:
+    """Why this ticker must not become a new position today, or None.
+
+    An unknown sector or industry never blocks: HK/KR lookups can come back empty.
     """
-    Maintain first-detection history for permanent backtest tracking.
+    if _is_avoided_industry(row.get("industry"), config):
+        return f"avoided industry: {row['industry']}"
+    active = sum(1 for h in history.values() if not h.get("exited"))
+    if active >= config["max_active"]:
+        return f"position cap: {active} active (max {config['max_active']})"
+    cap = config.get("max_active_per_sector")
+    sector = row.get("sector")
+    if cap and sector:
+        held = sum(
+            1 for h in history.values()
+            if not h.get("exited") and h.get("sector") == sector
+        )
+        if held >= cap:
+            return f"sector cap: {held} active in {sector} (max {cap})"
+    return None
 
-    Design:
-      - First detection date = Day 1 (only set on hard-gate VCP detection).
-      - current_price is refreshed daily for ALL history tickers (even after
-        they drop out of the screener), so return_pct tracks the full holding
-        period from detection date.
-      - last_seen updated when ticker is in detected ∪ soft-gate (T2 — keep
-        Stage 2 winners alive across VCP-pattern noise days).
-      - soft_gate_streak counts consecutive runs in soft-gate (T3 re-entry).
 
-    Returns the updated history dict.
+def _growth_yoy(row: dict) -> tuple[float | None, float | None]:
+    """(earnings, revenue) growth in %, latest quarter vs a year earlier."""
+    rules = row.get("rules") or {}
+    eps = (rules.get("E1_eps_growth") or {}).get("value")
+    rev = (rules.get("E3_rev_growth") or {}).get("value")
+    return eps, rev
+
+
+def _fetch_growth_yoy(ticker: str) -> tuple[float | None, float | None]:
+    """Same as _growth_yoy for tickers without a scanned row (or HK/KR rows)."""
+    fund = fetch_fundamentals_us([ticker], delay=0).get(ticker) or {}
+    eps, rev = fund.get("earningsQuarterlyGrowth"), fund.get("revenueGrowth")
+    return (
+        None if eps is None else eps * 100,
+        None if rev is None else rev * 100,
+    )
+
+
+def _growth_ok(eps: float | None, rev: float | None, config: dict) -> bool:
+    return (
+        eps is not None and rev is not None
+        and eps >= config["min_eps_yoy_pct"] and rev >= config["min_rev_yoy_pct"]
+    )
+
+
+def _load_previous_uptrends() -> set[str] | None:
+    """Tickers in the last saved scan that were in Stage 2; None without one."""
+    try:
+        rows = json.loads((DATA_DIR / "results.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    return {r["ticker"] for r in rows if r.get("stage") == 2}
+
+
+def _update_detection_history(
+    rows: list[dict], today: str, config: dict, previous_uptrends: set[str] | None,
+) -> dict:
+    """
+    Maintain the position log behind /backtest.
+
+    Entry: a stock that newly joins the uptrend list (Stage 2, RS >= min_rs)
+    and has earnings and revenue growth above the config minimums. Stocks
+    already on the list are not chased: in the 11-year test, buying them any
+    day returned less than buying only on the day they joined. VCP detection
+    and the composite score do not affect entries.
+
+    Every scanned row gets `growth_pass`; a blocked entry gets
+    `entry_blocked_reason`. current_price is refreshed only while a position is
+    open. A stock bought again after an exit starts a new record, and the old
+    one moves to its `past_trades`.
     """
     history: dict = {}
     if HISTORY_PATH.exists():
-        try:
-            history = json.loads(HISTORY_PATH.read_text(encoding="utf-8"))
-        except Exception:
-            history = {}
+        history = json.loads(HISTORY_PATH.read_text(encoding="utf-8"))
 
-    detected = {r["ticker"]: r for r in rows if r.get("detected")}
-    soft_gate = {r["ticker"]: r for r in rows if (not r.get("detected")) and _is_soft_gate(r)}
+    uptrend = {r["ticker"]: r for r in rows if r.get("stage") == 2}
 
-    # Step 1: register new detections (first_detected = today, entry price)
-    for ticker, r in detected.items():
-        if ticker not in history:
-            history[ticker] = {
-                "first_detected": today,
-                "detection_price": r.get("current_price"),
-                "detection_score": r.get("score"),
-                "market": r.get("market", "US"),
-                "company": r.get("company", ""),
-            }
-        history[ticker]["last_seen"] = today
-        history[ticker]["current_score"] = r.get("score")
-        history[ticker]["rs_rating"] = r.get("rs_rating")
-        history[ticker]["stage"] = r.get("stage")
-        history[ticker]["soft_gate_streak"] = (history[ticker].get("soft_gate_streak") or 0) + 1
-
-    # Step 1b (T2): soft-gate touch — keep last_seen fresh, refresh RS/Stage,
-    # increment streak. Does NOT create a new history entry; only updates if
-    # the ticker was already detected before (active or exited).
-    for ticker, r in soft_gate.items():
-        if ticker not in history:
-            continue
-        history[ticker]["last_seen"] = today
-        history[ticker]["rs_rating"] = r.get("rs_rating")
-        history[ticker]["stage"] = r.get("stage")
-        history[ticker]["soft_gate_streak"] = (history[ticker].get("soft_gate_streak") or 0) + 1
-
-    # Reset streak for tickers neither detected nor in soft-gate this run.
-    in_view = set(detected.keys()) | set(soft_gate.keys())
+    # Active entries saved before sectors were recorded still count to the cap.
     for ticker, h in history.items():
-        if ticker not in in_view:
-            h["soft_gate_streak"] = 0
+        if not h.get("exited") and "sector" not in h:
+            h["sector"], h["industry"] = _lookup_classification(ticker)
 
-    # Step 2: refresh current_price + recent OHLCV for ALL active history tickers.
-    # OHLCV is needed for 50-day MA break detection (EX4).
+    # Step 1: new entries, strongest RS first in case a cap is reached.
+    if previous_uptrends is None:
+        print("  no previous scan: cannot tell which stocks are new, no entries")
+        joined = []
+    else:
+        joined = [r for t, r in uptrend.items() if t not in previous_uptrends]
+    for r in sorted(joined, key=lambda x: -(x.get("rs_rating") or 0)):
+        ticker = r["ticker"]
+        old = history.get(ticker)
+        if old and not old.get("exited"):
+            continue
+        if r.get("market", "US") != "US":
+            r["growth_pass"] = _growth_ok(*_fetch_growth_yoy(ticker), config)
+        if not r.get("growth_pass"):
+            continue
+        if not r.get("sector"):
+            r["sector"], r["industry"] = _lookup_classification(ticker)
+            r["biotech_caution"] = _is_avoided_industry(r["industry"], config)
+        blocked = _entry_block_reason(r, history, config)
+        if blocked:
+            r["entry_blocked_reason"] = blocked
+            print(f"  {ticker} not entered: {blocked}")
+            continue
+        entry = {
+            "first_detected": today,
+            "detection_price": r.get("current_price"),
+            "detection_score": r.get("score"),
+            "market": r.get("market", "US"),
+            "company": r.get("company", ""),
+            "sector": r.get("sector", ""),
+            "industry": r.get("industry", ""),
+            "strategy": STRATEGY,
+        }
+        if old:
+            past = old.pop("past_trades", [])
+            entry["past_trades"] = past + [old]
+        history[ticker] = entry
+
+    # Step 1b: refresh screener fields for tracked stocks still on the list.
+    for ticker, r in uptrend.items():
+        if ticker in history:
+            history[ticker]["last_seen"] = today
+            history[ticker]["current_score"] = r.get("score")
+            history[ticker]["rs_rating"] = r.get("rs_rating")
+            history[ticker]["stage"] = r.get("stage")
+
+    # Step 2: refresh prices for open positions. One year covers the 200-day MA.
     active_tickers = [t for t, h in history.items() if not h.get("exited")]
     active_ohlcv: dict[str, pd.DataFrame] = {}
     if active_tickers:
         print(f"\nRefreshing prices+OHLCV for {len(active_tickers)} active history tickers...")
-        active_ohlcv = fetch_ohlcv(active_tickers, period="6mo")
+        active_ohlcv = fetch_ohlcv(active_tickers, period="1y")
         updated = 0
         for t in active_tickers:
             df = active_ohlcv.get(t)
             if df is None or df.empty or "Close" not in df.columns:
                 continue
-            try:
-                close = df["Close"].dropna()
-                if len(close) > 0:
-                    history[t]["current_price"] = round(float(close.iloc[-1]), 2)
-                    updated += 1
-            except Exception:
-                pass
+            close = df["Close"].dropna()
+            if len(close) > 0:
+                history[t]["current_price"] = round(float(close.iloc[-1]), 2)
+                updated += 1
         print(f"  {updated}/{len(active_tickers)} prices refreshed")
 
     # Step 2b: update peak return tracking + profit-taking signals (display only)
     _update_peak_metrics(history)
 
-    # Step 3: check exit rules for active tickers (T2-aware EX6)
-    _check_exits(history, detected, soft_gate, today, active_ohlcv)
-
-    # Step 3b (T3): re-enter previously exited tickers that have rebuilt strength.
-    _check_reentry(history, soft_gate, detected, today)
+    # Step 3: check exit rules for open positions
+    _check_exits(history, today, active_ohlcv, config)
 
     HISTORY_PATH.write_text(
         json.dumps(history, ensure_ascii=False, indent=2), encoding="utf-8"
@@ -459,77 +522,9 @@ def _update_detection_history(rows: list[dict], today: str) -> dict:
     return history
 
 
-def _check_reentry(
-    history: dict,
-    soft_gate: dict,
-    detected: dict,
-    today: str,
-) -> None:
-    """T3: un-exit a ticker if it has been in detected or soft-gate for
-    RE_ENTRY_STREAK_DAYS consecutive runs. Preserves max_return_pct and
-    first_detected (audit trail); records re_entry_date + reason."""
-    re_entered = 0
-    for ticker, h in history.items():
-        if not h.get("exited"):
-            continue
-        if ticker not in detected and ticker not in soft_gate:
-            continue
-        streak = h.get("soft_gate_streak") or 0
-        if streak < RE_ENTRY_STREAK_DAYS:
-            continue
-        # Un-exit
-        h["exited"] = False
-        h.pop("exit_date", None)
-        h.pop("exit_price", None)
-        prev_reasons = h.pop("exit_reasons", None)
-        h["re_entry_date"] = today
-        h["re_entry_reason"] = (
-            f"soft-gate streak {streak}d · Stage 2 + RS≥70"
-            + (f" (was: {', '.join(prev_reasons)})" if prev_reasons else "")
-        )
-        re_entered += 1
-    if re_entered:
-        print(f"  {re_entered} tickers re-entered (T3)")
-
-
-# ---- Exit / signal thresholds (Minervini + O'Neil / IBD standard) ----------
-EXIT_INITIAL_STOP_PCT = -8.0       # O'Neil/Minervini "ironclad" -7~-8% stop
-EXIT_TRAILING_FROM_PEAK_PCT = -15.0  # protective trailing stop (after some gain)
-EXIT_TRAILING_KICK_IN_PCT = 10.0   # trailing only kicks in once peak gain ≥ +10%
-EXIT_50DMA_VOLUME_MULT = 1.5       # 50d MA break must coincide with vol ≥ 1.5× SMA50
-EXIT_RS_BELOW = 40                 # RS Rating collapse
-EXIT_ABSENT_DAYS = 20              # 20 consecutive days not in detected/soft-gate
-EXIT_SINGLE_DAY_DROP_PCT = -10.0   # single-session catastrophic drop (gap-down / earnings miss)
-
-# ---- Soft-gate "still tracked" (T2) — keeps Stage 2 winners alive when VCP
-# pattern temporarily breaks but the trend is intact. Aligned with
-# `web/app/screener/[ticker]/page.tsx` PRIMARY_IDS.
-# v1.2: market-aware — E7/F1/H4 are US-only (yfinance fundamentals
-# unavailable for KR/HK). Non-US uses 10-rule gate at 9-pass minimum.
-SOFT_GATE_PRIMARY_IDS = [
-    "A1_ud_vol_ratio", "B1_price_above_150_200", "B2_sma150_gt_sma200",
-    "B3_sma50_gt_150_200", "B4_price_above_sma50", "B5_sma200_rising_5mo",
-    "B6_30pct_above_52w_low", "B7_within_25pct_high", "R1_rs_70",
-    "L1_liquidity_gate", "E7_roe", "F1_outperform_1y", "H4_ni_cagr_3y",
-]
-SOFT_GATE_US_ONLY = {"E7_roe", "F1_outperform_1y", "H4_ni_cagr_3y"}
-SOFT_GATE_MIN_PASSED_US = 12
-SOFT_GATE_MIN_PASSED_NON_US = 9
-SOFT_GATE_REQUIRE_STAGE2 = True
-SOFT_GATE_REQUIRE_RS = 70
-
-
-def _soft_gate_ids(market: str | None) -> list[str]:
-    if (market or "US") == "US":
-        return SOFT_GATE_PRIMARY_IDS
-    return [rid for rid in SOFT_GATE_PRIMARY_IDS if rid not in SOFT_GATE_US_ONLY]
-
-
-def _soft_gate_threshold(market: str | None) -> int:
-    return SOFT_GATE_MIN_PASSED_US if (market or "US") == "US" else SOFT_GATE_MIN_PASSED_NON_US
-
-# ---- Re-entry (T3) — exited tickers can re-enter when they regain strength
-RE_ENTRY_STREAK_DAYS = 3           # must be in soft-gate this many runs in a row
+STRATEGY = "growth_hold"           # tag on entries made under the current rules
+QUARTER_CHECK_DAYS = 91            # EX9: one check against the index after ~3 months
+REVIEW_INTERVAL_DAYS = 182         # EX8: re-check trend + growth every ~6 months held
 
 # Display-only signals (do NOT trigger exit — let 10-baggers run)
 PROFIT_SIGNAL_PCT_PARTIAL = 20.0   # +20% — "partial take signal"
@@ -556,145 +551,119 @@ def _update_peak_metrics(history: dict) -> None:
         h["profit_signal_full"] = h.get("max_return_pct", 0) >= PROFIT_SIGNAL_PCT_FULL
 
 
-def _check_single_day_drop(df: "pd.DataFrame") -> tuple[bool, dict]:
+def _review_position(
+    ticker: str, h: dict, df: "pd.DataFrame | None", config: dict,
+) -> tuple[bool | None, str]:
+    """EX8 six-month review: (keep, detail).
+
+    keep is None when prices or fundamentals are unavailable, so a failed
+    download postpones the review instead of selling the position. HK/KR
+    fundamentals are often missing for good, so those fall back to trend alone.
     """
-    EX7 — single-session catastrophic drop (≤ -10% close-to-close).
-    Catches earnings-miss gap-downs that would otherwise stay "detected" until
-    EX1 (-8% from entry) or EX5 (trailing) eventually fire from a stale signal.
-    """
-    if df is None or df.empty or len(df) < 2 or "Close" not in df.columns:
-        return False, {}
-    try:
-        close = df["Close"].dropna()
-        if len(close) < 2:
-            return False, {}
-        prev = float(close.iloc[-2])
-        last = float(close.iloc[-1])
-        if prev <= 0:
-            return False, {}
-        pct = (last - prev) / prev * 100
-        return (pct <= EXIT_SINGLE_DAY_DROP_PCT), {
-            "prev": round(prev, 2),
-            "last": round(last, 2),
-            "pct": round(pct, 2),
-        }
-    except Exception:
-        return False, {}
+    if df is None or df.empty or "Close" not in df.columns:
+        return None, "no prices"
+    close = df["Close"].dropna()
+    if len(close) < 200:
+        return None, "under 200 closes"
+    last = float(close.iloc[-1])
+    sma50 = float(close.iloc[-50:].mean())
+    sma200 = float(close.iloc[-200:].mean())
+    if not (last > sma200 and sma50 > sma200):
+        return False, f"trend broken (close {last:.2f}, SMA50 {sma50:.2f}, SMA200 {sma200:.2f})"
+    eps, rev = _fetch_growth_yoy(ticker)
+    if eps is None or rev is None:
+        if h.get("market", "US") != "US":
+            return True, "trend intact, no fundamentals"
+        return None, "no fundamentals"
+    detail = f"earnings YoY {eps:.0f}%, revenue YoY {rev:.0f}%"
+    if not _growth_ok(eps, rev, config):
+        return False, f"growth faded ({detail})"
+    return True, f"trend intact, {detail}"
 
 
-def _check_50dma_break(df: pd.DataFrame) -> tuple[bool, dict]:
-    """
-    Returns (broken, meta).
-    Break = today's close < 50d SMA AND today's volume > 1.5× 50d avg volume.
-    Source: O'Neil/Minervini "circuit breaker" sell signal.
-    """
-    if df is None or df.empty or len(df) < 50 or "Close" not in df.columns or "Volume" not in df.columns:
-        return False, {}
-    try:
-        close = df["Close"].dropna()
-        vol = df["Volume"].dropna()
-        if len(close) < 50 or len(vol) < 50:
-            return False, {}
-        sma50 = float(close.iloc[-50:].mean())
-        sma50_vol = float(vol.iloc[-50:].mean())
-        last_close = float(close.iloc[-1])
-        last_vol = float(vol.iloc[-1])
-        broke = last_close < sma50
-        heavy_vol = sma50_vol > 0 and last_vol >= EXIT_50DMA_VOLUME_MULT * sma50_vol
-        return (broke and heavy_vol), {
-            "close": round(last_close, 2),
-            "sma50": round(sma50, 2),
-            "vol_ratio": round(last_vol / sma50_vol, 2) if sma50_vol > 0 else None,
-        }
-    except Exception:
-        return False, {}
+def _lag_vs_index(h: dict, bench: "pd.Series | None") -> float | None:
+    """Return since entry minus the local index's, in %p; None without data."""
+    if bench is None or bench.empty or h.get("return_pct") is None:
+        return None
+    at_entry = bench[bench.index <= pd.Timestamp(h["first_detected"])]
+    if at_entry.empty:
+        return None
+    index_ret = (float(bench.iloc[-1]) / float(at_entry.iloc[-1]) - 1) * 100
+    return h["return_pct"] - index_ret
 
 
 def _check_exits(
     history: dict,
-    detected: dict,
-    soft_gate: dict,
     today: str,
-    ohlcv_map: dict[str, "pd.DataFrame"] | None = None,
+    ohlcv_map: dict[str, "pd.DataFrame"],
+    config: dict,
 ) -> None:
     """
-    Mark tickers as exited if any auto-exit criterion fires.
-    Auto exits (frozen on hit):
-      EX1  Initial stop -8% from detection
-      EX3  RS Rating < 40
-      EX4  50d MA break + heavy volume (≥1.5× SMA50 vol)
-      EX5  Trailing stop -15% from peak (only after peak gain ≥ +10%)
-      EX6  Absent ≥ 20 days from both detected AND soft-gate (T1+T2 —
-           Stage 2 + RS≥70 + Primary 12+ tickers stay in regardless of
-           VCP-pattern noise; only true trend breakdown triggers EX6)
+    Close positions that hit a sell rule:
+      EX2  Emergency stop: down stop_loss_pct from entry
+      EX9  Three-month check, once: behind the local index by more than
+           three_month_lag_pct (null in config turns it off)
+      EX8  Six-month review: trend broken or earnings/revenue growth faded
 
-    Profit-taking signals (+20% / +25%) are display-only — do NOT exit
-    so 10-bagger candidates can keep running.
+    The short-term exits (EX1 -8%, EX3 RS, EX4 50-day MA, EX5 trailing, EX6
+    absence, EX7 one-day drop) were removed: in the 11-year test they sold
+    long-term holdings too early. Old records still carry those codes.
+
+    Rules run only on tickers whose prices were refreshed today, so a failed
+    download never closes a position at a stale price.
     """
-    in_view = set(detected.keys()) | set(soft_gate.keys())
     exit_count = 0
+    benchmarks: dict[str, "pd.Series | None"] = {}
+    lag_limit = config.get("three_month_lag_pct")
+    today_dt = datetime.strptime(today, "%Y-%m-%d")
+
+    def days_since(day: str) -> int:
+        return (today_dt - datetime.strptime(day, "%Y-%m-%d")).days
+
     for ticker, h in history.items():
-        if h.get("exited"):
+        df = ohlcv_map.get(ticker)
+        if h.get("exited") or df is None or df.empty or h.get("return_pct") is None:
             continue
         reasons: list[str] = []
+        ret = h["return_pct"]
+        entered = h.get("re_entry_date") or h["first_detected"]
 
-        det_px = h.get("detection_price")
-        cur_px = h.get("current_price")
-        ret = None
-        if det_px and cur_px:
-            ret = ((cur_px - det_px) / det_px) * 100
+        if ret <= -config["stop_loss_pct"]:
+            reasons.append(f"EX2 emergency stop -{config['stop_loss_pct']}% (ret {ret:.1f}%)")
 
-        # EX1: -8% initial stop (Minervini/O'Neil ironclad rule)
-        if ret is not None and ret <= EXIT_INITIAL_STOP_PCT:
-            reasons.append(f"EX1 stop -{abs(EXIT_INITIAL_STOP_PCT):.0f}% (ret {ret:.1f}%)")
+        # Only for entries under the current rules: older ones have passed the
+        # three-month mark without ever being checked at it.
+        if (
+            not reasons and lag_limit is not None
+            and h.get("strategy") == STRATEGY
+            and "quarter_check" not in h
+            and days_since(entered) >= QUARTER_CHECK_DAYS
+        ):
+            market = h.get("market", "US")
+            if market not in benchmarks:
+                benchmarks[market] = fetch_benchmark(market, period="1y")
+            lag = _lag_vs_index(h, benchmarks[market])
+            if lag is None:
+                print(f"    [3-month {ticker}] postponed: no index data")
+            else:
+                h["quarter_check"] = today
+                if lag < -lag_limit:
+                    reasons.append(f"EX9 3-month check: {lag:.1f}%p vs index")
 
-        # EX5: trailing -15% from peak (only after some cushion built up)
-        peak = h.get("max_return_pct")
-        if peak is not None and peak >= EXIT_TRAILING_KICK_IN_PCT and ret is not None:
-            drawdown_from_peak = ret - peak
-            if drawdown_from_peak <= EXIT_TRAILING_FROM_PEAK_PCT:
-                reasons.append(
-                    f"EX5 trailing {drawdown_from_peak:.1f}% from peak +{peak:.1f}%"
-                )
-
-        # EX4: 50d MA break + heavy volume
-        if ohlcv_map is not None and ticker in ohlcv_map:
-            broke, meta = _check_50dma_break(ohlcv_map[ticker])
-            if broke:
-                reasons.append(
-                    f"EX4 50d MA break (close {meta.get('close')} < SMA50 {meta.get('sma50')}, vol {meta.get('vol_ratio')}×)"
-                )
-
-        # EX7: single-day catastrophic drop (≤ -10% close-to-close)
-        if ohlcv_map is not None and ticker in ohlcv_map:
-            crashed, meta7 = _check_single_day_drop(ohlcv_map[ticker])
-            if crashed:
-                reasons.append(
-                    f"EX7 single-day {meta7.get('pct')}% drop ({meta7.get('prev')}→{meta7.get('last')})"
-                )
-
-        # EX3: RS rating collapse
-        rs = h.get("rs_rating")
-        if rs is not None and rs < EXIT_RS_BELOW:
-            reasons.append(f"EX3 RS {rs} < {EXIT_RS_BELOW}")
-
-        # EX6: extended absence — only fires when ticker is absent from BOTH
-        # the hard-gate (detected) and the soft-gate (Stage 2 + RS≥70 + 12+
-        # primary rules). last_seen is now refreshed by soft-gate touches, so
-        # a Stage 2 winner with no VCP pattern stays alive.
-        last_seen = h.get("last_seen", "")
-        if last_seen and ticker not in in_view:
-            days_absent = (
-                datetime.strptime(today, "%Y-%m-%d")
-                - datetime.strptime(last_seen, "%Y-%m-%d")
-            ).days
-            if days_absent >= EXIT_ABSENT_DAYS:
-                reasons.append(f"EX6 absent {days_absent}d (no detected/soft-gate)")
+        if not reasons and days_since(h.get("last_review") or entered) >= REVIEW_INTERVAL_DAYS:
+            keep, detail = _review_position(ticker, h, df, config)
+            if keep is None:
+                print(f"    [review {ticker}] postponed: {detail}")
+            elif keep:
+                h["last_review"] = today
+                h["last_review_note"] = detail
+            else:
+                reasons.append(f"EX8 6-month review: {detail}")
 
         if reasons:
             h["exited"] = True
             h["exit_date"] = today
-            h["exit_price"] = cur_px
+            h["exit_price"] = h["current_price"]
             h["exit_reasons"] = reasons
             exit_count += 1
 
@@ -793,6 +762,8 @@ def main():
         r["a1_pts"] = v2["a1_pts"]
         r["qualifies_strict"] = v2["qualifies_strict"]
         r["extended_penalty"] = v2["extended_penalty"]
+        r["biotech_caution"] = _is_avoided_industry(r.get("industry"), config)
+        r["growth_pass"] = _growth_ok(*_growth_yoy(r), config)
 
     # ---- Phase 2-3: Trend Template 8/8 hard precondition for `detected` ----
     # Detection previously relied on stage==2 alone, which permitted stocks where
@@ -858,11 +829,6 @@ def main():
         print(f"    {m}: {c['detected']} detected / {c['total']} total")
     print(f"{'='*50}")
 
-    # Write results.json
-    (DATA_DIR / "results.json").write_text(
-        json.dumps(rows, ensure_ascii=False, indent=2), encoding="utf-8"
-    )
-
     # Update detection history for backtest tracking
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
@@ -890,7 +856,15 @@ def main():
     (SNAPSHOT_DIR / f"{today}.json").write_text(
         json.dumps(snapshot, ensure_ascii=False, indent=2), encoding="utf-8"
     )
-    history = _update_detection_history(rows, today)
+    history = _update_detection_history(
+        rows, today, config, _load_previous_uptrends()
+    )
+
+    # Write results.json (after history, which adds entry_blocked_reason to rows)
+    (DATA_DIR / "results.json").write_text(
+        json.dumps(rows, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+
     history_detected = sum(1 for v in history.values() if v.get("first_detected"))
     print(f"\nDetection history: {history_detected} tickers tracked")
 

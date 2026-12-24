@@ -667,7 +667,8 @@
     "re_entry_date": "2026-10-02",
     "re_entry_reason": "soft-gate streak 3d · Stage 2 + RS≥70 (was: EX5 trailing -15.7% from peak +73.5%)",
     "exit_date": "2026-11-06",
-    "exit_price": 456.46,
+    "exit_price": 346.45,
+    "exit_price_note": "corrected 2026-12-24: was 456.46, a stale October price; 346.45 is the 2026-11-06 close",
     "exit_reasons": [
       "EX6 absent 20d (no detected/soft-gate)"
     ]
