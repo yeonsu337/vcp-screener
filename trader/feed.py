@@ -2,9 +2,12 @@
 from __future__ import annotations
 
 import sys
+import time
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
+
+import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import toss  # noqa: E402
@@ -34,9 +37,31 @@ def find_session(calendar: dict, now: datetime) -> tuple[date, datetime, datetim
     return None
 
 
+class PooledReader(toss.TossReader):
+    """연결을 재사용한다. 요청마다 새로 연결하면 이 PC에서 약 1초씩 걸려 시초 돌파를 놓친다."""
+
+    def __init__(self, *args, **kw):
+        super().__init__(*args, **kw)
+        self._http = requests.Session()
+        self._http.mount("https://", requests.adapters.HTTPAdapter(pool_maxsize=10))
+
+    def _send(self, method: str, path: str, **kw) -> requests.Response:
+        for attempt in range(6):
+            res = self._http.request(method, toss.BASE + path, timeout=15, allow_redirects=False, **kw)
+            if res.status_code != 429 or attempt == 5:
+                return res
+            try:
+                wait = float(res.headers.get("Retry-After", ""))
+            except ValueError:
+                wait = 2 ** attempt
+            time.sleep(min(max(wait, 0.2), 30))
+        raise AssertionError("unreachable")
+
+
 class Feed:
     def __init__(self):
-        self.api, self._accounts = toss.connect()
+        reader, self._accounts = toss.connect()
+        self.api = PooledReader(reader._id, reader._secret)
 
     def session(self, now: datetime):
         return find_session(self.api.get("/api/v1/market-calendar/US"), now)
