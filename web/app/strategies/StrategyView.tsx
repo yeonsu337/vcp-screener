@@ -1,6 +1,6 @@
 "use client";
 
-import { Fragment, useRef, useState } from "react";
+import { Fragment, useEffect, useRef, useState } from "react";
 import { GROUPS, STRATEGIES } from "./strategies";
 
 type Point = [string, number];
@@ -49,13 +49,20 @@ function rebase(points: Point[], from: string): Point[] {
 function Chart({ name, main, bench }: { name: string; main: Point[]; bench: Point[] }) {
   const svg = useRef<SVGSVGElement>(null);
   const [at, setAt] = useState<number | null>(null);
-  const W = 720, H = 260, L = 48, R = 12, T = 12, B = 26;
+  const [W, setW] = useState(720);
+  useEffect(() => {
+    // 좁은 화면에서 축 글자가 함께 줄지 않도록 실제 너비로 그린다.
+    const seen = new ResizeObserver(([e]) => setW(Math.max(280, Math.round(e.contentRect.width))));
+    seen.observe(svg.current!);
+    return () => seen.disconnect();
+  }, []);
+  const H = 260, L = 48, R = 12, T = 12, B = 26;
   const benchAt = new Map(bench);
   const values = [...main, ...bench].map((p) => p[1]).concat(0);
   const lo = Math.min(...values), hi = Math.max(...values), pad = (hi - lo || 1) * 0.06;
   const x = (i: number) => L + (i / Math.max(main.length - 1, 1)) * (W - L - R);
   const y = (v: number) => T + ((hi + pad - v) / (hi - lo + 2 * pad)) * (H - T - B);
-  const raw = (hi - lo || 1) / 4, mag = 10 ** Math.floor(Math.log10(raw));
+  const raw = (hi - lo || 1) / 6, mag = 10 ** Math.floor(Math.log10(raw));
   const step = [1, 2, 5, 10].map((k) => k * mag).find((s) => s >= raw)!;
   const ticks: number[] = [];
   for (let v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) ticks.push(v);
@@ -77,7 +84,7 @@ function Chart({ name, main, bench }: { name: string; main: Point[]; bench: Poin
           <span><i className="inline-block w-4 h-0.5 align-middle mr-2" style={{ background: BENCH }} />SPY <b className="num">{pct(benchAt.get(main[i][0]))}</b></span>
         )}
       </div>
-      <svg ref={svg} viewBox={`0 0 ${W} ${H}`} className="w-full h-auto touch-pan-y" role="img"
+      <svg ref={svg} viewBox={`0 0 ${W} ${H}`} className="w-full h-[260px] touch-pan-y" role="img"
         aria-label={`${name}와 SPY의 누적 수익률`} onPointerMove={move} onPointerLeave={() => setAt(null)}>
         {ticks.map((v) => (
           <g key={v}>

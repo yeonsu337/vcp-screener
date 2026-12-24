@@ -1,9 +1,6 @@
 name: Strategy backtest
 
 on:
-  push:
-    branches: [claude/strategy-backtest]
-    paths: ["scripts/strategy_backtest.py", ".github/workflows/strategy-backtest.yml"]
   workflow_run:
     workflows: ["Daily VCP Screen"]
     types: [completed]
