@@ -45,7 +45,8 @@ def load(path: str) -> pd.DataFrame | None:
 
 def load_etfs(cal: pd.DatetimeIndex) -> tuple[pd.DataFrame, pd.DataFrame]:
     import yfinance as yf
-    d = yf.download(ETFS, start=cal[0], auto_adjust=True, progress=False)
+    # 병렬로 받으면 yfinance 캐시가 잠겨 일부 종목이 빠질 때가 있다.
+    d = yf.download(ETFS, start=cal[0], auto_adjust=True, progress=False, threads=False)
     opens, closes = (d[k].reindex(cal)[ETFS] for k in ("Open", "Close"))
     late = [t for t in ETFS if closes[t].iloc[-5:].isna().all()]
     if late:

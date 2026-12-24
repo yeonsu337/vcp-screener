@@ -96,6 +96,10 @@ export default function BacktestPage() {
         <Link href="/tracking" className="text-muted hover:text-accent">
           My Tracking
         </Link>
+        <span className="text-border">/</span>
+        <Link href="/strategies" className="text-accent hover:underline">
+          전략별 백테스트
+        </Link>
       </nav>
 
       <header className="mb-6">
