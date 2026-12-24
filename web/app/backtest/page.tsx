@@ -119,8 +119,8 @@ export default function BacktestPage() {
                 Peak −15% trailing (peak ≥ +10% 이후 작동)
               </div>
               <div>
-                <span className="text-slate-300 font-mono text-[10px] px-1 py-0.5 rounded bg-slate-500/20 border border-slate-500/40 mr-1">EX6</span>
-                장기 부재 ≥ 20일 (detected + soft-gate 모두 부재 시)
+                <span className="text-sky-300 font-mono text-[10px] px-1 py-0.5 rounded bg-sky-500/20 border border-sky-500/40 mr-1">EX8</span>
+                6개월마다 점검 — 추세 이탈 또는 이익 +25%·매출 +15% 성장 미달 시 매도 (한국·홍콩은 추세만)
               </div>
               <div>
                 <span className="text-red-200 font-mono text-[10px] px-1 py-0.5 rounded bg-red-600/30 border border-red-600/50 mr-1">EX7</span>
@@ -130,7 +130,7 @@ export default function BacktestPage() {
                 <span className="text-yellow-400 font-semibold">⚡ Signals</span> Peak +20% / +25% 도달 — 표시만, 자동 exit 안 함 (10x 종목 보유 가능)
               </div>
               <div className="md:col-span-2 mt-1 text-[11px] text-muted/80">
-                v1.2 변경: EX6 absent 10일 → 20일, soft-gate (Stage 2 + RS≥70 + Primary 12+) 종목은 last_seen 유지로 false exit 방지
+                v1.3 변경: EX6(스크리너에 20일 안 보이면 매도) 삭제, EX8 추가. 바이오와 한 업종 5종목 초과는 신규 편입 제외
               </div>
             </div>
           </div>

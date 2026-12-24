@@ -625,6 +625,31 @@ function RuleFilterPanel({
 
 // --- Main table ---
 
+function EntryWarnings({ r }: { r: Candidate }) {
+  const cls =
+    "ml-1.5 px-1 py-0.5 text-[9px] rounded font-semibold align-middle";
+  return (
+    <>
+      {r.biotech_caution && (
+        <span
+          className={`${cls} bg-red-500/20 text-red-300`}
+          title="임상·허가 발표로 하루에 급락할 수 있어 신규 편입에서 제외합니다"
+        >
+          ⚠ 바이오
+        </span>
+      )}
+      {r.entry_blocked_reason?.startsWith("sector cap") && (
+        <span
+          className={`${cls} bg-amber-500/20 text-amber-300`}
+          title={r.entry_blocked_reason}
+        >
+          업종 한도
+        </span>
+      )}
+    </>
+  );
+}
+
 export default function ScreenerTable({
   rows,
   meta,
@@ -826,6 +851,7 @@ export default function ScreenerTable({
                       VCP
                     </span>
                   )}
+                  <EntryWarnings r={r} />
                 </div>
                 <div className="text-xs text-muted line-clamp-1">
                   {r.company}
@@ -987,6 +1013,7 @@ export default function ScreenerTable({
                       VCP
                     </span>
                   )}
+                  <EntryWarnings r={r} />
                   {(() => {
                     const p = countByCategory(r.rules, PRIMARY_IDS);
                     return p.passed >= 12 ? (

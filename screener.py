@@ -37,6 +37,8 @@ DEFAULT_CONFIG = {
     "min_rs": 70,
     "max_single_day_drop_pct": 10.0,
     "drawdown_lookback_days": 5,
+    "avoid_industries": ["Biotechnology"],
+    "max_active_per_sector": 5,
     "markets": {
         "US": {"enabled": True, "exchanges": ["NASDAQ", "NYSE"]},
         "HK": {"enabled": False},

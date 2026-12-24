@@ -74,7 +74,7 @@ const EXIT_CODES: Array<{
     code: "EX6",
     label: "\uc7a5\uae30 \ubd80\uc7ac",
     cls: "bg-slate-500/20 text-slate-300 border-slate-500/40",
-    desc: "Absent from screener detected+soft-gate for \u2265 20 days",
+    desc: "Absent from screener detected+soft-gate for \u2265 20 days (rule removed)",
   },
   {
     match: (s) => /^ex7\b/i.test(s),
@@ -82,6 +82,13 @@ const EXIT_CODES: Array<{
     label: "\ub2e8\uc77c\uc77c \u221210% \ud3ed\ub77d",
     cls: "bg-red-600/30 text-red-200 border-red-600/50",
     desc: "Single-session \u2264-10% drop (gap-down / earnings miss)",
+  },
+  {
+    match: (s) => /^ex8\b/i.test(s),
+    code: "EX8",
+    label: "6개월 점검",
+    cls: "bg-sky-500/20 text-sky-300 border-sky-500/40",
+    desc: "Six-month review: trend broken or earnings/revenue growth faded",
   },
 ];
 
