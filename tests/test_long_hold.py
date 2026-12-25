@@ -61,7 +61,7 @@ def run(tmp_path, monkeypatch):
         )
         monkeypatch.setattr(rd, "fetch_benchmark", lambda m, period: index)
         monkeypatch.setattr(rd, "_lookup_classification", lambda t: ("", ""))
-        prev = None if previous is None else set(previous)
+        prev = {} if previous is None else {m: list(previous) for m in ("US", "KR", "HK")}
         return rd._update_detection_history(rows, today, CONFIG, prev)
     return _run
 
@@ -81,6 +81,14 @@ def test_enters_only_growing_stocks_that_newly_joined_the_uptrend(run):
 
 def test_no_entries_without_a_previous_scan(run):
     assert run([row("NEW")], {}, previous=None) == {}
+
+
+def test_market_missing_from_a_scan_keeps_its_list(tmp_path, monkeypatch):
+    monkeypatch.setattr(rd, "UPTRENDS_PATH", tmp_path / "lists.json")
+    assert rd._load_previous_uptrends() == {}
+    rd._save_uptrends([row("A"), row("K", market="KR")], {})
+    rd._save_uptrends([row("B"), row("C", stage=1)], rd._load_previous_uptrends())
+    assert rd._load_previous_uptrends() == {"US": ["B"], "KR": ["K"]}
 
 
 def test_biotech_is_not_entered(run):
