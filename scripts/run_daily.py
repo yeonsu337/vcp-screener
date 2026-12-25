@@ -36,6 +36,7 @@ CHARTS_DIR = DATA_DIR / "charts"
 FIN_DIR = DATA_DIR / "financials"
 SNAPSHOT_DIR = DATA_DIR / "score_snapshots"
 HISTORY_PATH = DATA_DIR / "detection_history.json"
+UPTRENDS_PATH = DATA_DIR / "uptrend_lists.json"
 DATA_DIR.mkdir(parents=True, exist_ok=True)
 CHARTS_DIR.mkdir(parents=True, exist_ok=True)
 FIN_DIR.mkdir(parents=True, exist_ok=True)
@@ -410,17 +411,29 @@ def _growth_ok(eps: float | None, rev: float | None, config: dict) -> bool:
     )
 
 
-def _load_previous_uptrends() -> set[str] | None:
-    """Tickers in the last saved scan that were in Stage 2; None without one."""
+def _load_previous_uptrends() -> dict[str, list[str]]:
+    """{market: Stage 2 tickers in that market's last non-empty scan}."""
     try:
-        rows = json.loads((DATA_DIR / "results.json").read_text(encoding="utf-8"))
-    except (OSError, ValueError):
-        return None
-    return {r["ticker"] for r in rows if r.get("stage") == 2}
+        return json.loads(UPTRENDS_PATH.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {}
+
+
+def _save_uptrends(rows: list[dict], previous: dict[str, list[str]]) -> None:
+    """Remember today's lists. A market whose scan came back empty (the KR
+    listing often does) keeps its older list; otherwise every stock in it would
+    look new on the next good day."""
+    current = dict(previous)
+    for market in {r.get("market", "US") for r in rows}:
+        current[market] = sorted(
+            r["ticker"] for r in rows
+            if r.get("market", "US") == market and r.get("stage") == 2
+        )
+    UPTRENDS_PATH.write_text(json.dumps(current, indent=2), encoding="utf-8")
 
 
 def _update_detection_history(
-    rows: list[dict], today: str, config: dict, previous_uptrends: set[str] | None,
+    rows: list[dict], today: str, config: dict, previous_uptrends: dict[str, list[str]],
 ) -> dict:
     """
     Maintain the position log behind /backtest.
@@ -448,11 +461,11 @@ def _update_detection_history(
             h["sector"], h["industry"] = _lookup_classification(ticker)
 
     # Step 1: new entries, strongest RS first in case a cap is reached.
-    if previous_uptrends is None:
-        print("  no previous scan: cannot tell which stocks are new, no entries")
-        joined = []
-    else:
-        joined = [r for t, r in uptrend.items() if t not in previous_uptrends]
+    # A market without an earlier list has nothing to compare with: no entries.
+    joined = [
+        r for t, r in uptrend.items()
+        if t not in previous_uptrends.get(r.get("market", "US"), [t])
+    ]
     for r in sorted(joined, key=lambda x: -(x.get("rs_rating") or 0)):
         ticker = r["ticker"]
         old = history.get(ticker)
@@ -856,9 +869,9 @@ def main():
     (SNAPSHOT_DIR / f"{today}.json").write_text(
         json.dumps(snapshot, ensure_ascii=False, indent=2), encoding="utf-8"
     )
-    history = _update_detection_history(
-        rows, today, config, _load_previous_uptrends()
-    )
+    previous_uptrends = _load_previous_uptrends()
+    history = _update_detection_history(rows, today, config, previous_uptrends)
+    _save_uptrends(rows, previous_uptrends)
 
     # Write results.json (after history, which adds entry_blocked_reason to rows)
     (DATA_DIR / "results.json").write_text(
