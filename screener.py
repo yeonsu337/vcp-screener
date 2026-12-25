@@ -78,6 +78,7 @@ _NON_COMMON = re.compile(
     re.IGNORECASE,
 )
 
+US_UNIVERSE_PATH = PROJ_DIR / "web" / "public" / "data" / "us_universe.json"
 US_RS_MIN_PRICE, US_RS_MIN_VOLUME = 5.0, 200_000        # stocks RS is ranked against
 US_ENTRY_MIN_PRICE, US_ENTRY_MIN_VOLUME = 10.0, 500_000  # stocks that can be candidates
 
@@ -106,6 +107,27 @@ def fetch_us_symbols(exchanges: list[str]) -> dict[str, str]:
         resp.raise_for_status()
         out.update(_parse_symbol_directory(resp.text, exch))
     return out
+
+
+def refresh_us_universe(exchanges: list[str]) -> dict[str, str]:
+    """Rebuild us_universe.json: {yahoo_ticker: company} for liquid common stocks.
+
+    Runs weekly on its own (scripts/refresh_us_universe.py). Checking all ~5,000
+    listings inside the daily run made Yahoo refuse the earnings requests that
+    follow, so the daily run downloads only the ~2,600 stocks saved here.
+    """
+    names = fetch_us_symbols(exchanges)
+    ohlcv = fetch_ohlcv(sorted(names), period="6mo")
+    if len(ohlcv) < len(names) * 0.7:
+        raise RuntimeError(f"only {len(ohlcv)} of {len(names)} price histories downloaded")
+    liquid = {
+        t: names[t] for t, df in sorted(ohlcv.items())
+        if _is_liquid(df, US_RS_MIN_PRICE, US_RS_MIN_VOLUME)
+    }
+    US_UNIVERSE_PATH.write_text(
+        json.dumps(liquid, ensure_ascii=False, indent=0), encoding="utf-8"
+    )
+    return liquid
 
 
 def _is_liquid(df: pd.DataFrame, min_price: float, min_volume: float) -> bool:
@@ -1739,13 +1761,11 @@ def detect_vcp(ticker: str, df: pd.DataFrame, lookback: int = 90) -> VCPResult:
 # =============================================================================
 
 
-def _run_market_us(cfg: dict, min_rs: int, vcp_only: bool) -> list[dict]:
-    """US pipeline: every NASDAQ/NYSE common stock, screened from prices."""
-    exchanges = cfg.get("exchanges", ["NASDAQ", "NYSE"])
-
-    print("  [US 1/5] Symbol directory...")
-    names = fetch_us_symbols(exchanges)
-    print(f"          {len(names)} common stocks listed")
+def _run_market_us(min_rs: int, vcp_only: bool) -> list[dict]:
+    """US pipeline: liquid NASDAQ/NYSE common stocks, screened from prices."""
+    print("  [US 1/5] Saved universe...")
+    names = json.loads(US_UNIVERSE_PATH.read_text(encoding="utf-8"))
+    print(f"          {len(names)} liquid common stocks")
 
     print("  [US 2/5] Downloading 2y OHLCV...")
     ohlcv = fetch_ohlcv(sorted(names), period="2y")
@@ -1789,6 +1809,12 @@ def _run_market_us(cfg: dict, min_rs: int, vcp_only: bool) -> list[dict]:
 
     print(f"  [US 6/7] Fetching fundamentals for {len(survivors)} survivors...")
     fundamentals = fetch_fundamentals_us(survivors, ohlcv=ohlcv, delay=1.0)
+
+    # `sector` comes with every successful lookup. Without earnings nothing can be
+    # entered, and saving today's list would hide the stocks that joined it.
+    answered = sum(1 for f in fundamentals.values() if f.get("sector"))
+    if answered < len(survivors) * 0.5:
+        raise RuntimeError(f"fundamentals for only {answered} of {len(survivors)} stocks")
 
     print("  [US 7/7] VCP detection + Rule eval + Composite Score...")
     rows: list[dict] = []
@@ -1976,7 +2002,7 @@ def run_screener(
         print(f"\n{'='*50}")
         print("  MARKET: US")
         print(f"{'='*50}")
-        rows = _run_or_skip("US", _run_market_us, us_cfg, min_rs, vcp_only)
+        rows = _run_or_skip("US", _run_market_us, min_rs, vcp_only)
         detected = sum(1 for r in rows if r.get("detected"))
         print(f"  [US] {detected} VCP detected / {len(rows)} total")
         all_rows.extend(rows)

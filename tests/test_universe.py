@@ -60,3 +60,16 @@ def test_one_market_failing_does_not_stop_the_scan(capsys):
         raise RuntimeError("down")
     assert sc._run_or_skip("US", boom) == []
     assert "::warning::US scan skipped: down" in capsys.readouterr().out
+
+
+def test_us_scan_is_skipped_when_earnings_are_refused(tmp_path, monkeypatch, capsys):
+    days = pd.bdate_range(end="2026-12-24", periods=300)
+    close = pd.Series(range(100, 400), index=days, dtype=float)
+    df = pd.DataFrame({"Close": close, "Volume": 1e6})
+    (tmp_path / "u.json").write_text('{"A": "A Inc.", "B": "B Inc."}')
+    monkeypatch.setattr(sc, "US_UNIVERSE_PATH", tmp_path / "u.json")
+    monkeypatch.setattr(sc, "fetch_ohlcv", lambda ts, period: {t: df for t in ts})
+    monkeypatch.setattr(sc, "fetch_benchmark", lambda m: None)
+    monkeypatch.setattr(sc, "fetch_fundamentals_us", lambda ts, **k: {t: {"sector": None} for t in ts})
+    assert sc._run_or_skip("US", sc._run_market_us, 0, False) == []
+    assert "fundamentals for only 0 of 2" in capsys.readouterr().out
