@@ -1,32 +1,32 @@
 {
   "$schema": "minervini-bot.v1",
   "ticker": "1038.HK",
-  "generated_at": "2026-12-24T02:43:45.136554+00:00",
-  "source_results_date": "2026-12-24",
-  "verdict": "AVOID",
-  "verdict_kr": "회피",
-  "confidence": 0.2,
+  "generated_at": "2026-12-25T02:40:54.749159+00:00",
+  "source_results_date": "2026-12-25",
+  "verdict": "BUY_AT_PIVOT",
+  "verdict_kr": "매수 대기 (Pivot 돌파 시)",
+  "confidence": 0.82,
   "lines": [
-    "회피 — Stage 0 (≠2).",
-    "베이스 깊이 —, 마지막 수축 —, VDU —.",
-    "Minervini Trend Template 8/8 — 진입 조건 미충족.",
-    "신호 없음. 다른 종목 우선 검토."
+    "매수 대기 — Stage 2 진입, pivot HK$74.50 근접(-4.16%).",
+    "13주 베이스 7.6% → 7.5% 수축, VDU 0.87× 진행.",
+    "Trend Template 8/8 통과, RS 86, RS 라인 신고가 -4.9%.",
+    "HK$74.50 돌파 시 매수·-7% 손절(HK$69.28)·+20%(HK$89.40) 절반 익절."
   ],
   "action": {
-    "entry_type": "none",
-    "entry_price": null,
-    "stop_price": null,
-    "stop_pct": null,
-    "target1_price": null,
-    "target1_pct": null,
-    "trailing_rule": null,
+    "entry_type": "pivot_breakout",
+    "entry_price": 74.5,
+    "stop_price": 69.28,
+    "stop_pct": -7.0,
+    "target1_price": 89.4,
+    "target1_pct": 20.0,
+    "trailing_rule": "close_below_sma50_on_volume",
     "position_risk_pct": 1.5
   },
   "framework": {
     "trend_template_score": "8/8",
-    "vcp_quality_score": "2/8",
+    "vcp_quality_score": "4/8",
     "rs_rating": 86,
-    "stage": 0,
+    "stage": 2,
     "base_count": 1,
     "late_base_warning": false,
     "market_regime": "neutral"
@@ -44,6 +44,8 @@
     "R2_rs_80"
   ],
   "key_failures": [
+    "P2_last_contraction (7.52% vs 6.5%)",
+    "P3_vol_dryup (0.87× vs 0.6×)",
     "P6_monotonic_decreasing (수축 단조 감소 위반)",
     "H4_ni_cagr_3y (NI CAGR 미달)"
   ],
