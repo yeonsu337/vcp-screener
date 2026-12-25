@@ -1,15 +1,15 @@
 """
 VCP Screener — Multi-market Trend Template + VCP pattern detection.
 
-Supports: US (NASDAQ/NYSE via Finviz), HK (Hang Seng via Wikipedia),
-KR (KOSPI/KOSDAQ via FinanceDataReader).
+Supports: US (NASDAQ/NYSE via the Nasdaq Trader symbol directory), HK (Hang Seng via Wikipedia),
+KR (KOSPI/KOSDAQ via the FinanceDataReader listing cache).
 
 Config: config.json at project root.
 
 Pipeline per market:
   1. Fetch universe + broad RS denominator
   2. yfinance OHLCV 2y download (chunked)
-  3. Trend Template filter (Finviz prefilter for US; Python-based for HK/KR)
+  3. Trend Template filter (computed from prices in every market)
   4. IBD RS Rating percentile (per-market)
   5. VCP detection + scoring
   6. Tag with market field
@@ -19,13 +19,13 @@ import io
 import json
 import re
 from dataclasses import dataclass, asdict
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 import requests
 import yfinance as yf
-from finvizfinance.screener.overview import Overview
 from scipy.signal import find_peaks
 
 PROJ_DIR = Path(__file__).parent
@@ -62,69 +62,57 @@ def load_config() -> dict:
 
 
 # =============================================================================
-# Finviz filters (US only)
+# US universe — Nasdaq Trader symbol directory
 # =============================================================================
+# Finviz blocks this pipeline's requests, which left US scans empty or ranked
+# RS against ~250 pre-screened stocks instead of the whole market. The
+# directory below is Nasdaq's own public list of every NASDAQ and NYSE symbol.
 
-TREND_TEMPLATE_FILTERS = {
-    "Country": "USA",
-    "Industry": "Stocks only (ex-Funds)",
-    "Price": "Over $10",
-    "Average Volume": "Over 500K",
-    "50-Day Simple Moving Average": "SMA50 above SMA200",
-    "200-Day Simple Moving Average": "Price above SMA200",
-    "20-Day Simple Moving Average": "SMA20 above SMA50",
-    "52-Week High/Low": "0-10% below High",
-    "Performance": "Quarter Up",
-}
+NASDAQ_LISTED_URL = "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt"
+OTHER_LISTED_URL = "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
 
-BROAD_UNIVERSE_FILTERS = {
-    "Country": "USA",
-    "Industry": "Stocks only (ex-Funds)",
-    "Price": "Over $5",
-    "Average Volume": "Over 200K",
-}
+# Listings that are not US common stock.
+_NON_COMMON = re.compile(
+    r"warrant|(?<!common )\bunits?\b|\brights?\b|preferred|preference|depositary|\bADS\b|\bADR\b"
+    r"|notes? due|debentures?|\bbonds?\b|\bETN\b|\bfund\b|\d%",
+    re.IGNORECASE,
+)
+
+US_RS_MIN_PRICE, US_RS_MIN_VOLUME = 5.0, 200_000        # stocks RS is ranked against
+US_ENTRY_MIN_PRICE, US_ENTRY_MIN_VOLUME = 10.0, 500_000  # stocks that can be candidates
 
 
-def _finviz_screener(
-    base_filters: dict, exchanges: list[str] | None = None
-) -> pd.DataFrame:
-    """
-    Run Finviz screener. If exchanges given (e.g. ["NASDAQ", "NYSE"]),
-    makes one call per exchange and unions (Finviz only allows one Exchange value).
-    """
-    targets = exchanges if exchanges else [None]
-    frames: list[pd.DataFrame] = []
-    for exch in targets:
-        screener = Overview()
-        filters = dict(base_filters)
-        if exch:
-            filters["Exchange"] = exch
-        try:
-            screener.set_filter(filters_dict=filters)
-            df = screener.screener_view(verbose=0)
-            if df is not None and not df.empty:
-                frames.append(df)
-        except Exception as e:
-            label = f" {exch}" if exch else ""
-            print(f"  [finviz{label}] {e}")
-    if not frames:
-        return pd.DataFrame()
-    return (
-        pd.concat(frames, ignore_index=True)
-        .drop_duplicates(subset=["Ticker"])
-        .reset_index(drop=True)
+def _parse_symbol_directory(text: str, exchange: str) -> dict[str, str]:
+    """{yahoo_ticker: company} for common stocks on `exchange` (NASDAQ or NYSE)."""
+    df = pd.read_csv(io.StringIO(text), sep="|", dtype=str, keep_default_na=False)
+    if exchange == "NYSE":
+        df = df[df["Exchange"] == "N"].rename(columns={"ACT Symbol": "Symbol"})
+    # The file's last line is a timestamp with blank flags; "N" drops it too.
+    df = df[(df["Test Issue"] == "N") & (df["ETF"] == "N")]
+    df = df[~df["Security Name"].str.contains(_NON_COMMON)]
+    df = df[df["Symbol"].str.fullmatch(r"[A-Z]+(\.[A-Z])?")]
+    return {
+        sym.replace(".", "-"): name.split(" - ")[0].strip()
+        for sym, name in zip(df["Symbol"], df["Security Name"])
+    }
+
+
+def fetch_us_symbols(exchanges: list[str]) -> dict[str, str]:
+    """{yahoo_ticker: company}. Raises if the directory cannot be read."""
+    urls = {"NASDAQ": NASDAQ_LISTED_URL, "NYSE": OTHER_LISTED_URL}
+    out: dict[str, str] = {}
+    for exch in exchanges:
+        resp = requests.get(urls[exch], timeout=60)
+        resp.raise_for_status()
+        out.update(_parse_symbol_directory(resp.text, exch))
+    return out
+
+
+def _is_liquid(df: pd.DataFrame, min_price: float, min_volume: float) -> bool:
+    return bool(
+        df["Close"].iloc[-1] > min_price
+        and df["Volume"].iloc[-63:].mean() > min_volume
     )
-
-
-def fetch_us_prefilter(exchanges: list[str] | None = None) -> pd.DataFrame:
-    return _finviz_screener(TREND_TEMPLATE_FILTERS, exchanges)
-
-
-def fetch_us_broad(exchanges: list[str] | None = None) -> list[str]:
-    df = _finviz_screener(BROAD_UNIVERSE_FILTERS, exchanges)
-    if df.empty:
-        return []
-    return sorted(df["Ticker"].tolist())
 
 
 # =============================================================================
@@ -173,38 +161,53 @@ def fetch_hk_universe() -> tuple[list[str], dict[str, str]]:
 _KR_SUFFIX = {"KOSPI": ".KS", "KOSDAQ": ".KQ"}
 
 
+KR_LISTING_URL = (
+    "https://raw.githubusercontent.com/FinanceData/fdr_krx_data_cache/"
+    "refs/heads/master/data/listing/krx/{day}.csv"
+)
+KR_MIN_VOLUME = 100_000
+KR_MIN_PRICE = 1000
+KR_MIN_LISTED = 300  # fewer liquid stocks than this means a half-filled file
+
+
+def _filter_kr_listing(df: pd.DataFrame, indices: list[str]) -> dict[str, str]:
+    """{yahoo_ticker: company} for liquid stocks on the given indices."""
+    price = pd.to_numeric(df["Close"], errors="coerce")
+    volume = pd.to_numeric(df["Volume"], errors="coerce")
+    df = df[(volume > KR_MIN_VOLUME) & (price > KR_MIN_PRICE)]
+    df = df[df["Code"].str.isdigit()]
+    out: dict[str, str] = {}
+    for idx in indices:
+        part = df[df["MarketId"] == {"KOSPI": "STK", "KOSDAQ": "KSQ"}[idx]]
+        for code, name in zip(part["Code"], part["Name"]):
+            out[f"{code.zfill(6)}{_KR_SUFFIX[idx]}"] = name
+    return out
+
+
 def fetch_kr_universe(
     indices: list[str] | None = None,
 ) -> tuple[list[str], dict[str, str]]:
-    """Returns (yfinance_tickers, {ticker: company_name})."""
-    if indices is None:
-        indices = ["KOSPI", "KOSDAQ"]
-    try:
-        import FinanceDataReader as fdr
-    except ImportError:
-        print("  [kr] FinanceDataReader not installed (pip install finance-datareader)")
-        return [], {}
-    tickers: list[str] = []
-    names: dict[str, str] = {}
-    for idx in indices:
-        try:
-            df = fdr.StockListing(idx)
-        except Exception as e:
-            print(f"  [kr {idx}] listing failed: {e}")
+    """Returns (yfinance_tickers, {ticker: company_name}).
+
+    Reads the listing file FinanceDataReader itself uses, but for the last
+    completed session. fdr.StockListing() always takes today's file, whose
+    volumes are blank until trading data arrives, and the volume filter then
+    removed every stock.
+    """
+    indices = indices or ["KOSPI", "KOSDAQ"]
+    today = datetime.now(timezone(timedelta(hours=9))).date()
+    for back in range(1, 11):
+        day = today - timedelta(days=back)
+        resp = requests.get(KR_LISTING_URL.format(day=day), timeout=60)
+        if resp.status_code == 404:
             continue
-        sfx = _KR_SUFFIX.get(idx, ".KS")
-        if "Volume" in df.columns:
-            df = df[df["Volume"] > 100_000]
-        if "Close" in df.columns:
-            df = df[df["Close"] > 1000]
-        for _, row in df.iterrows():
-            code = str(row.get("Code", "")).strip()
-            if not code or not code.isdigit():
-                continue
-            t = f"{code.zfill(6)}{sfx}"
-            tickers.append(t)
-            names[t] = str(row.get("Name", ""))
-    return sorted(set(tickers)), names
+        resp.raise_for_status()
+        listing = pd.read_csv(io.StringIO(resp.content.decode("utf-8-sig")), dtype=str)
+        names = _filter_kr_listing(listing, indices)
+        if len(names) >= KR_MIN_LISTED:
+            print(f"  [kr] listing of {day}")
+            return sorted(names), names
+    raise RuntimeError("no usable KRX listing in the last 10 days")
 
 
 # =============================================================================
@@ -1423,6 +1426,9 @@ def fetch_fundamentals_us(
             ticker_obj = yf.Ticker(t)
             info = ticker_obj.info or {}
             d: dict = {
+                "sector": info.get("sector"),
+                "industry": info.get("industry"),
+                "country": info.get("country"),
                 "earningsQuarterlyGrowth": info.get("earningsQuarterlyGrowth"),
                 "revenueGrowth": info.get("revenueGrowth"),
                 "heldPercentInstitutions": info.get("heldPercentInstitutions"),
@@ -1734,27 +1740,33 @@ def detect_vcp(ticker: str, df: pd.DataFrame, lookback: int = 90) -> VCPResult:
 
 
 def _run_market_us(cfg: dict, min_rs: int, vcp_only: bool) -> list[dict]:
-    """US pipeline using Finviz prefilter."""
+    """US pipeline: every NASDAQ/NYSE common stock, screened from prices."""
     exchanges = cfg.get("exchanges", ["NASDAQ", "NYSE"])
 
-    print("  [US 1/5] Finviz Trend Template prefilter...")
-    pf = fetch_us_prefilter(exchanges)
-    if pf.empty:
-        print("  [US] Finviz returned no rows.")
-        return []
-    tt_tickers = pf["Ticker"].tolist()
-    print(f"          {len(tt_tickers)} passed Trend Template")
+    print("  [US 1/5] Symbol directory...")
+    names = fetch_us_symbols(exchanges)
+    print(f"          {len(names)} common stocks listed")
 
-    print("  [US 2/5] Broad universe (RS denominator)...")
-    broad = fetch_us_broad(exchanges)
-    if not broad:
-        broad = tt_tickers
-    universe = sorted(set(broad) | set(tt_tickers))
-    print(f"          {len(universe)} in RS universe")
-
-    print("  [US 3/5] Downloading 2y OHLCV...")
-    ohlcv = fetch_ohlcv(universe, period="2y")
+    print("  [US 2/5] Downloading 2y OHLCV...")
+    ohlcv = fetch_ohlcv(sorted(names), period="2y")
     print(f"          {len(ohlcv)} with history")
+    if len(ohlcv) < len(names) * 0.7:
+        # A thin download would distort every RS rank; keep the US list unchanged.
+        raise RuntimeError(f"only {len(ohlcv)} of {len(names)} price histories downloaded")
+
+    ohlcv = {
+        t: df for t, df in ohlcv.items()
+        if _is_liquid(df, US_RS_MIN_PRICE, US_RS_MIN_VOLUME)
+    }
+    print(f"          {len(ohlcv)} in RS universe")
+
+    print("  [US 3/5] Trend Template filter...")
+    tt_tickers = [
+        t for t, df in ohlcv.items()
+        if _is_liquid(df, US_ENTRY_MIN_PRICE, US_ENTRY_MIN_VOLUME)
+        and passes_trend_template(df)
+    ]
+    print(f"          {len(tt_tickers)} passed Trend Template")
 
     print("  [US 4/5] RS Rating...")
     rs = compute_rs_scores(ohlcv)
@@ -1781,7 +1793,8 @@ def _run_market_us(cfg: dict, min_rs: int, vcp_only: bool) -> list[dict]:
     print("  [US 7/7] VCP detection + Rule eval + Composite Score...")
     rows: list[dict] = []
     for t in survivors:
-        if t not in ohlcv:
+        info = fundamentals.get(t, {})
+        if info.get("country") not in (None, "United States"):
             continue
         r = detect_vcp(t, ohlcv[t])
         if vcp_only and not r.detected:
@@ -1823,14 +1836,9 @@ def _run_market_us(cfg: dict, min_rs: int, vcp_only: bool) -> list[dict]:
         d["rules"] = rules_to_dict(rules)
         d["rules_passed"] = passed
         d["rules_total"] = total
-        meta = pf[pf["Ticker"] == t]
-        if not meta.empty:
-            m = meta.iloc[0]
-            d["company"] = str(m.get("Company", ""))
-            d["sector"] = str(m.get("Sector", ""))
-            d["industry"] = str(m.get("Industry", ""))
-        else:
-            d["company"] = d["sector"] = d["industry"] = ""
+        d["company"] = names[t]
+        d["sector"] = info.get("sector") or ""
+        d["industry"] = info.get("industry") or ""
         rows.append(d)
     return rows
 
@@ -1926,6 +1934,16 @@ def _run_market_intl(
 # =============================================================================
 
 
+def _run_or_skip(market: str, step, *args) -> list:
+    """One market's data source failing must not stop the others or the exits.
+    `::warning::` puts the failure on the GitHub Actions run page."""
+    try:
+        return step(*args)
+    except Exception as e:
+        print(f"::warning::{market} scan skipped: {e}")
+        return []
+
+
 def run_screener(
     min_rs: int | None = None, vcp_only: bool = True
 ) -> tuple[pd.DataFrame, dict]:
@@ -1958,7 +1976,7 @@ def run_screener(
         print(f"\n{'='*50}")
         print("  MARKET: US")
         print(f"{'='*50}")
-        rows = _run_market_us(us_cfg, min_rs, vcp_only)
+        rows = _run_or_skip("US", _run_market_us, us_cfg, min_rs, vcp_only)
         detected = sum(1 for r in rows if r.get("detected"))
         print(f"  [US] {detected} VCP detected / {len(rows)} total")
         all_rows.extend(rows)
@@ -1985,7 +2003,7 @@ def run_screener(
         print("  MARKET: KR (KOSPI/KOSDAQ)")
         print(f"{'='*50}")
         indices = kr_cfg.get("indices", ["KOSPI", "KOSDAQ"])
-        kr_tickers, kr_names = fetch_kr_universe(indices)
+        kr_tickers, kr_names = _run_or_skip("KR", fetch_kr_universe, indices) or ([], {})
         print(f"  [KR] {len(kr_tickers)} tickers from {indices}")
         rows = _run_market_intl("KR", kr_tickers, kr_names, min_rs, vcp_only)
         detected = sum(1 for r in rows if r.get("detected"))
