@@ -1,0 +1,47 @@
+# Temporary: read-only trial of the new universe on a throwaway branch.
+name: Universe check
+on:
+  push:
+    branches: [claude/full-universe-check]
+permissions:
+  contents: read
+jobs:
+  universe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -q -r requirements.txt
+      - run: python scripts/refresh_us_universe.py
+      - uses: actions/upload-artifact@v4
+        with: {name: u, path: web/public/data/us_universe.json}
+  check:
+    needs: universe
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -q -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with: {name: u, path: web/public/data}
+      - run: time python scripts/run_daily.py
+      - run: |
+          python - <<'P'
+          import json
+          from collections import Counter
+          r = json.load(open("web/public/data/results.json"))
+          old = json.loads(__import__("subprocess").check_output(["git", "show", "HEAD:web/public/data/results.json"]))
+          print("CHK markets", Counter(x["market"] for x in r), "stage2", Counter(x["market"] for x in r if x["stage"] == 2))
+          print("CHK growth", Counter(x["market"] for x in r if x.get("growth_pass")), "no industry", sum(not x["industry"] for x in r if x["market"] == "US"))
+          a = {x["ticker"]: x for x in r if x["market"] == "US"}; b = {x["ticker"]: x for x in old if x["market"] == "US"}
+          print("CHK old US", len(b), "kept", len(a.keys() & b.keys()), "lost", sorted(b.keys() - a.keys()))
+          print("CHK rs old->new", [(t, b[t]["rs_rating"], a[t]["rs_rating"]) for t in sorted(a.keys() & b.keys())][:25])
+          h = json.load(open("web/public/data/detection_history.json"))
+          print("CHK active", [(k, v["current_price"], v.get("return_pct")) for k, v in h.items() if not v.get("exited")])
+          P
