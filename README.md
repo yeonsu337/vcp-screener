@@ -79,6 +79,6 @@ vcp-screener/
 
 ## 한계
 
-- Finviz 공식 API 없음 → 스크래핑 기반. Finviz 레이아웃 변경 시 `finvizfinance` 업데이트 필요
+- 미국 종목 목록은 Nasdaq Trader 심볼 디렉터리, 한국은 FinanceDataReader의 KRX 목록 캐시에서 받음
 - yfinance 실시간 아님 (15분 지연)
 - VCP "tennis ball action"은 로직에 포함 안 됨 (pullback 깊이만 측정)

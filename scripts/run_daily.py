@@ -411,25 +411,34 @@ def _growth_ok(eps: float | None, rev: float | None, config: dict) -> bool:
     )
 
 
+# Raise this when the way a universe is built changes. Lists made the old way
+# are then ignored, so stocks that merely became visible are not bought as new;
+# entries resume on the second run.
+UNIVERSE_VERSION = 2
+
+
 def _load_previous_uptrends() -> dict[str, list[str]]:
     """{market: Stage 2 tickers in that market's last non-empty scan}."""
     try:
-        return json.loads(UPTRENDS_PATH.read_text(encoding="utf-8"))
+        saved = json.loads(UPTRENDS_PATH.read_text(encoding="utf-8"))
     except FileNotFoundError:
         return {}
+    return saved["markets"] if saved.get("version") == UNIVERSE_VERSION else {}
 
 
 def _save_uptrends(rows: list[dict], previous: dict[str, list[str]]) -> None:
-    """Remember today's lists. A market whose scan came back empty (the KR
-    listing often does) keeps its older list; otherwise every stock in it would
-    look new on the next good day."""
+    """Remember today's lists. A market whose scan came back empty keeps its
+    older list; otherwise every stock in it would look new on the next good day."""
     current = dict(previous)
     for market in {r.get("market", "US") for r in rows}:
         current[market] = sorted(
             r["ticker"] for r in rows
             if r.get("market", "US") == market and r.get("stage") == 2
         )
-    UPTRENDS_PATH.write_text(json.dumps(current, indent=2), encoding="utf-8")
+    UPTRENDS_PATH.write_text(
+        json.dumps({"version": UNIVERSE_VERSION, "markets": current}, indent=2),
+        encoding="utf-8",
+    )
 
 
 def _update_detection_history(
