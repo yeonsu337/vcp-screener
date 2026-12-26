@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T02:40:52.868931+00:00",
+  "updated_at": "2026-12-26T02:28:13.811274+00:00",
   "us": {
     "sentiment": [
       {
@@ -12,10 +12,6 @@
         "source": "Yahoo Finance ^VIX",
         "asof": "2026-12-24",
         "series": [
-          {
-            "time": "2025-12-24",
-            "value": 13.47
-          },
           {
             "time": "2025-12-26",
             "value": 13.6
@@ -17744,7 +17740,7 @@
           },
           {
             "time": "2026-12-24",
-            "value": 106.064
+            "value": 106.06
           }
         ],
         "signal": "bearish",
@@ -24351,12 +24347,12 @@
       {
         "id": "kr_usdkrw",
         "name": "USD/KRW 환율",
-        "value": 1333.02,
-        "prev": 1336.25,
-        "change_pct": -0.24,
+        "value": 1336.25,
+        "prev": 1336.33,
+        "change_pct": -0.01,
         "unit": "₩",
         "source": "Yahoo Finance KRW=X",
-        "asof": "2026-12-25",
+        "asof": "2026-12-24",
         "series": [
           {
             "time": "2025-12-26",
@@ -25393,10 +25389,6 @@
           {
             "time": "2026-12-24",
             "value": 1336.25
-          },
-          {
-            "time": "2026-12-25",
-            "value": 1333.02
           }
         ],
         "signal": "neutral",

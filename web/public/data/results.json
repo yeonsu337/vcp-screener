@@ -637,7 +637,7 @@
       "H1_short_float": {
         "name": "Short Float ≤ 5%",
         "passed": true,
-        "value": 2.57,
+        "value": 2.86,
         "threshold": 5.0,
         "note": ""
       },
@@ -1000,7 +1000,7 @@
       "H1_short_float": {
         "name": "Short Float ≤ 5%",
         "passed": false,
-        "value": 18.44,
+        "value": 14.06,
         "threshold": 5.0,
         "note": ""
       },
@@ -2414,7 +2414,7 @@
       "H1_short_float": {
         "name": "Short Float ≤ 5%",
         "passed": false,
-        "value": 7.54,
+        "value": 6.23,
         "threshold": 5.0,
         "note": ""
       },
@@ -2770,7 +2770,7 @@
       "H1_short_float": {
         "name": "Short Float ≤ 5%",
         "passed": false,
-        "value": 20.66,
+        "value": 22.51,
         "threshold": 5.0,
         "note": ""
       },
@@ -2809,353 +2809,6 @@
     "extended_penalty": 0.0,
     "biotech_caution": false,
     "growth_pass": true
-  },
-  {
-    "ticker": "CON",
-    "detected": false,
-    "stage": 2,
-    "stage_name": "Advancing",
-    "num_contractions": 3,
-    "contractions": [
-      7.24,
-      7.37,
-      7.82
-    ],
-    "last_contraction_pct": 7.82,
-    "base_days": 90,
-    "base_depth_pct": 7.82,
-    "pivot_price": 45.0,
-    "current_price": 45.61,
-    "pct_to_pivot": 1.36,
-    "volume_dryup_ratio": 1.09,
-    "vcp_quality": 0.0,
-    "score": 66.7,
-    "contraction_ranges": [
-      {
-        "start": "2026-09-16",
-        "end": "2026-10-01",
-        "high": 36.65,
-        "low": 34.0,
-        "depth_pct": 7.24
-      },
-      {
-        "start": "2026-11-05",
-        "end": "2026-11-19",
-        "high": 44.15,
-        "low": 40.9,
-        "depth_pct": 7.37
-      },
-      {
-        "start": "2026-12-07",
-        "end": "2026-12-17",
-        "high": 45.0,
-        "low": 41.48,
-        "depth_pct": 7.82
-      }
-    ],
-    "pivot_date": "2026-12-07",
-    "shakeout_dates": [],
-    "dryup_ranges": [
-      {
-        "start": "2026-08-26",
-        "end": "2026-09-02"
-      },
-      {
-        "start": "2026-11-13",
-        "end": "2026-11-23"
-      }
-    ],
-    "rs_rating": 85,
-    "market": "US",
-    "rs_line_pct_from_high": -1.56,
-    "rules": {
-      "A1_ud_vol_ratio": {
-        "name": "U/D Volume Ratio ≥ 1.0 (50d)",
-        "passed": true,
-        "value": 1.196,
-        "threshold": 1.0,
-        "note": ""
-      },
-      "B1_price_above_150_200": {
-        "name": "Price > SMA150 & SMA200",
-        "passed": true,
-        "value": 1.2875,
-        "threshold": 1.0,
-        "note": ""
-      },
-      "B2_sma150_gt_sma200": {
-        "name": "SMA150 > SMA200",
-        "passed": true,
-        "value": 1.0982,
-        "threshold": 1.0,
-        "note": ""
-      },
-      "B3_sma50_gt_150_200": {
-        "name": "SMA50 > SMA150 & SMA200",
-        "passed": true,
-        "value": 1.1926,
-        "threshold": 1.0,
-        "note": ""
-      },
-      "B4_price_above_sma50": {
-        "name": "Price > SMA50",
-        "passed": true,
-        "value": 1.0796,
-        "threshold": 1.0,
-        "note": ""
-      },
-      "B5_sma200_rising_5mo": {
-        "name": "200d SMA rising 4-5 months",
-        "passed": true,
-        "value": 99.0,
-        "threshold": 99.0,
-        "note": ""
-      },
-      "B6_30pct_above_52w_low": {
-        "name": "≥ 30% above 52W low",
-        "passed": true,
-        "value": 137.0,
-        "threshold": 30.0,
-        "note": ""
-      },
-      "B7_within_25pct_high": {
-        "name": "Within 25% of 52W high",
-        "passed": true,
-        "value": 0.0,
-        "threshold": -25.0,
-        "note": ""
-      },
-      "B8_within_10pct_high": {
-        "name": "Within 10% of 52W high (bonus)",
-        "passed": true,
-        "value": 0.0,
-        "threshold": -10.0,
-        "note": ""
-      },
-      "B9_stage2": {
-        "name": "Weinstein Stage 2 (Advancing)",
-        "passed": true,
-        "value": 2.0,
-        "threshold": 2.0,
-        "note": ""
-      },
-      "B10_higher_highs_lows": {
-        "name": "Higher Highs / Higher Lows (3+ pairs)",
-        "passed": false,
-        "value": 0.0,
-        "threshold": 3.0,
-        "note": ""
-      },
-      "R1_rs_70": {
-        "name": "RS Rating ≥ 70 (Minervini gate)",
-        "passed": true,
-        "value": 85.0,
-        "threshold": 70.0,
-        "note": ""
-      },
-      "R2_rs_80": {
-        "name": "RS Rating ≥ 80 (CANSLIM Leader)",
-        "passed": true,
-        "value": 85.0,
-        "threshold": 80.0,
-        "note": ""
-      },
-      "R3_rs_90": {
-        "name": "RS Rating ≥ 90 (Strong leader)",
-        "passed": false,
-        "value": 85.0,
-        "threshold": 90.0,
-        "note": ""
-      },
-      "V1_atr_contraction": {
-        "name": "ATR Contraction (50d/250d < 0.85)",
-        "passed": false,
-        "value": 1.368,
-        "threshold": 0.85,
-        "note": ""
-      },
-      "V2_short_term_tightening": {
-        "name": "Near-term volatility tightening (30d/60d < 1.0)",
-        "passed": true,
-        "value": 0.853,
-        "threshold": 1.0,
-        "note": ""
-      },
-      "L1_liquidity_gate": {
-        "name": "Daily $ volume ≥ market threshold",
-        "passed": true,
-        "value": 45235769.0,
-        "threshold": 20000000.0,
-        "note": ""
-      },
-      "L2_liquidity_50m": {
-        "name": "Daily $ volume ≥ 2.5× threshold (institutional)",
-        "passed": false,
-        "value": 45235769.0,
-        "threshold": 50000000.0,
-        "note": ""
-      },
-      "L3_share_volume": {
-        "name": "Avg shares ≥ 400K (50d)",
-        "passed": true,
-        "value": 1070694.0,
-        "threshold": 400000.0,
-        "note": ""
-      },
-      "L4_price_floor": {
-        "name": "Price ≥ $12 (Minervini floor)",
-        "passed": true,
-        "value": 45.61,
-        "threshold": 12.0,
-        "note": ""
-      },
-      "P1_tightening": {
-        "name": "Progressive tightening (n≥3)",
-        "passed": true,
-        "value": 3.0,
-        "threshold": 3.0,
-        "note": ""
-      },
-      "P2_last_contraction": {
-        "name": "Last contraction < 6.5%",
-        "passed": false,
-        "value": 7.82,
-        "threshold": 6.5,
-        "note": ""
-      },
-      "P3_vol_dryup": {
-        "name": "Volume dry-up < 0.6× SMA50",
-        "passed": false,
-        "value": 1.09,
-        "threshold": 0.6,
-        "note": ""
-      },
-      "P4_base_count": {
-        "name": "Base count ≤ 2 (early base)",
-        "passed": false,
-        "value": 3.0,
-        "threshold": 2.0,
-        "note": "proxy from 6m return"
-      },
-      "P6_monotonic_decreasing": {
-        "name": "Contractions monotonic ≤0.75× prior",
-        "passed": false,
-        "value": 1.04,
-        "threshold": 0.75,
-        "note": ""
-      },
-      "E1_eps_growth": {
-        "name": "EPS QoQ YoY > 18%",
-        "passed": true,
-        "value": 36.5,
-        "threshold": 18.0,
-        "note": ""
-      },
-      "E3_rev_growth": {
-        "name": "Sales YoY > 25%",
-        "passed": false,
-        "value": 8.6,
-        "threshold": 25.0,
-        "note": ""
-      },
-      "E7_roe": {
-        "name": "ROE ≥ 17% (Minervini)",
-        "passed": true,
-        "value": 47.22,
-        "threshold": 17.0,
-        "note": ""
-      },
-      "E10_inst_ownership": {
-        "name": "Institutional own. ≥ 5%",
-        "passed": true,
-        "value": 92.51,
-        "threshold": 5.0,
-        "note": ""
-      },
-      "E5_op_inc_growing": {
-        "name": "Operating Income 4Q QoQ growing",
-        "passed": true,
-        "value": null,
-        "threshold": null,
-        "note": ""
-      },
-      "E8_annual_eps_growth": {
-        "name": "Annual EPS YoY ≥ 25%",
-        "passed": false,
-        "value": -10.96,
-        "threshold": 25.0,
-        "note": ""
-      },
-      "E9_eps_breakout": {
-        "name": "EPS breakout (>8Q max)",
-        "passed": true,
-        "value": null,
-        "threshold": null,
-        "note": ""
-      },
-      "F1_outperform_1y": {
-        "name": "1Y return > NASDAQ",
-        "passed": true,
-        "value": 126.26,
-        "threshold": 0.0,
-        "note": ""
-      },
-      "F2_outperform_6m": {
-        "name": "6M return > NASDAQ",
-        "passed": true,
-        "value": 52.07,
-        "threshold": 0.0,
-        "note": ""
-      },
-      "F3_outperform_1m": {
-        "name": "1M return > NASDAQ",
-        "passed": false,
-        "value": -0.67,
-        "threshold": 0.0,
-        "note": ""
-      },
-      "H1_short_float": {
-        "name": "Short Float ≤ 5%",
-        "passed": true,
-        "value": 4.1,
-        "threshold": 5.0,
-        "note": ""
-      },
-      "H2_cfps_to_eps": {
-        "name": "CFPS / EPS ≥ 1.20 (cash quality)",
-        "passed": true,
-        "value": 1.206,
-        "threshold": 1.2,
-        "note": ""
-      },
-      "H3_net_margin_high": {
-        "name": "TTM Net Margin = 5Y high",
-        "passed": false,
-        "value": null,
-        "threshold": null,
-        "note": ""
-      },
-      "H4_ni_cagr_3y": {
-        "name": "3Y Net Income CAGR ≥ 25%",
-        "passed": false,
-        "value": -0.06,
-        "threshold": 25.0,
-        "note": ""
-      }
-    },
-    "rules_passed": 26,
-    "rules_total": 39,
-    "company": "Concentra Group Holdings Parent Inc",
-    "sector": "Healthcare",
-    "industry": "Medical Care Facilities",
-    "score_v1": 71.4,
-    "fundamentals_score": 17.89,
-    "fundamentals_basis": "computed",
-    "a1_pts": 0.78,
-    "qualifies_strict": true,
-    "extended_penalty": 0.0,
-    "biotech_caution": false,
-    "growth_pass": false
   },
   {
     "ticker": "SN",
@@ -3472,7 +3125,7 @@
       "H1_short_float": {
         "name": "Short Float ≤ 5%",
         "passed": false,
-        "value": 11.74,
+        "value": 9.69,
         "threshold": 5.0,
         "note": ""
       },
@@ -4824,7 +4477,7 @@
       "E10_inst_ownership": {
         "name": "Institutional own. ≥ 5%",
         "passed": true,
-        "value": 100.68,
+        "value": 100.69,
         "threshold": 5.0,
         "note": ""
       },
@@ -4873,7 +4526,7 @@
       "H1_short_float": {
         "name": "Short Float ≤ 5%",
         "passed": false,
-        "value": 7.48,
+        "value": 8.74,
         "threshold": 5.0,
         "note": ""
       },
@@ -4901,6 +4554,353 @@
     "fundamentals_score": 17.0,
     "fundamentals_basis": "computed",
     "a1_pts": 2.37,
+    "qualifies_strict": true,
+    "extended_penalty": 0.0,
+    "biotech_caution": false,
+    "growth_pass": false
+  },
+  {
+    "ticker": "CON",
+    "detected": false,
+    "stage": 2,
+    "stage_name": "Advancing",
+    "num_contractions": 3,
+    "contractions": [
+      7.24,
+      7.37,
+      7.82
+    ],
+    "last_contraction_pct": 7.82,
+    "base_days": 90,
+    "base_depth_pct": 7.82,
+    "pivot_price": 45.0,
+    "current_price": 45.61,
+    "pct_to_pivot": 1.36,
+    "volume_dryup_ratio": 1.09,
+    "vcp_quality": 0.0,
+    "score": 66.7,
+    "contraction_ranges": [
+      {
+        "start": "2026-09-16",
+        "end": "2026-10-01",
+        "high": 36.65,
+        "low": 34.0,
+        "depth_pct": 7.24
+      },
+      {
+        "start": "2026-11-05",
+        "end": "2026-11-19",
+        "high": 44.15,
+        "low": 40.9,
+        "depth_pct": 7.37
+      },
+      {
+        "start": "2026-12-07",
+        "end": "2026-12-17",
+        "high": 45.0,
+        "low": 41.48,
+        "depth_pct": 7.82
+      }
+    ],
+    "pivot_date": "2026-12-07",
+    "shakeout_dates": [],
+    "dryup_ranges": [
+      {
+        "start": "2026-08-26",
+        "end": "2026-09-02"
+      },
+      {
+        "start": "2026-11-13",
+        "end": "2026-11-23"
+      }
+    ],
+    "rs_rating": 85,
+    "market": "US",
+    "rs_line_pct_from_high": -1.56,
+    "rules": {
+      "A1_ud_vol_ratio": {
+        "name": "U/D Volume Ratio ≥ 1.0 (50d)",
+        "passed": true,
+        "value": 1.196,
+        "threshold": 1.0,
+        "note": ""
+      },
+      "B1_price_above_150_200": {
+        "name": "Price > SMA150 & SMA200",
+        "passed": true,
+        "value": 1.2875,
+        "threshold": 1.0,
+        "note": ""
+      },
+      "B2_sma150_gt_sma200": {
+        "name": "SMA150 > SMA200",
+        "passed": true,
+        "value": 1.0982,
+        "threshold": 1.0,
+        "note": ""
+      },
+      "B3_sma50_gt_150_200": {
+        "name": "SMA50 > SMA150 & SMA200",
+        "passed": true,
+        "value": 1.1926,
+        "threshold": 1.0,
+        "note": ""
+      },
+      "B4_price_above_sma50": {
+        "name": "Price > SMA50",
+        "passed": true,
+        "value": 1.0796,
+        "threshold": 1.0,
+        "note": ""
+      },
+      "B5_sma200_rising_5mo": {
+        "name": "200d SMA rising 4-5 months",
+        "passed": true,
+        "value": 99.0,
+        "threshold": 99.0,
+        "note": ""
+      },
+      "B6_30pct_above_52w_low": {
+        "name": "≥ 30% above 52W low",
+        "passed": true,
+        "value": 137.0,
+        "threshold": 30.0,
+        "note": ""
+      },
+      "B7_within_25pct_high": {
+        "name": "Within 25% of 52W high",
+        "passed": true,
+        "value": 0.0,
+        "threshold": -25.0,
+        "note": ""
+      },
+      "B8_within_10pct_high": {
+        "name": "Within 10% of 52W high (bonus)",
+        "passed": true,
+        "value": 0.0,
+        "threshold": -10.0,
+        "note": ""
+      },
+      "B9_stage2": {
+        "name": "Weinstein Stage 2 (Advancing)",
+        "passed": true,
+        "value": 2.0,
+        "threshold": 2.0,
+        "note": ""
+      },
+      "B10_higher_highs_lows": {
+        "name": "Higher Highs / Higher Lows (3+ pairs)",
+        "passed": false,
+        "value": 0.0,
+        "threshold": 3.0,
+        "note": ""
+      },
+      "R1_rs_70": {
+        "name": "RS Rating ≥ 70 (Minervini gate)",
+        "passed": true,
+        "value": 85.0,
+        "threshold": 70.0,
+        "note": ""
+      },
+      "R2_rs_80": {
+        "name": "RS Rating ≥ 80 (CANSLIM Leader)",
+        "passed": true,
+        "value": 85.0,
+        "threshold": 80.0,
+        "note": ""
+      },
+      "R3_rs_90": {
+        "name": "RS Rating ≥ 90 (Strong leader)",
+        "passed": false,
+        "value": 85.0,
+        "threshold": 90.0,
+        "note": ""
+      },
+      "V1_atr_contraction": {
+        "name": "ATR Contraction (50d/250d < 0.85)",
+        "passed": false,
+        "value": 1.368,
+        "threshold": 0.85,
+        "note": ""
+      },
+      "V2_short_term_tightening": {
+        "name": "Near-term volatility tightening (30d/60d < 1.0)",
+        "passed": true,
+        "value": 0.853,
+        "threshold": 1.0,
+        "note": ""
+      },
+      "L1_liquidity_gate": {
+        "name": "Daily $ volume ≥ market threshold",
+        "passed": true,
+        "value": 45235769.0,
+        "threshold": 20000000.0,
+        "note": ""
+      },
+      "L2_liquidity_50m": {
+        "name": "Daily $ volume ≥ 2.5× threshold (institutional)",
+        "passed": false,
+        "value": 45235769.0,
+        "threshold": 50000000.0,
+        "note": ""
+      },
+      "L3_share_volume": {
+        "name": "Avg shares ≥ 400K (50d)",
+        "passed": true,
+        "value": 1070694.0,
+        "threshold": 400000.0,
+        "note": ""
+      },
+      "L4_price_floor": {
+        "name": "Price ≥ $12 (Minervini floor)",
+        "passed": true,
+        "value": 45.61,
+        "threshold": 12.0,
+        "note": ""
+      },
+      "P1_tightening": {
+        "name": "Progressive tightening (n≥3)",
+        "passed": true,
+        "value": 3.0,
+        "threshold": 3.0,
+        "note": ""
+      },
+      "P2_last_contraction": {
+        "name": "Last contraction < 6.5%",
+        "passed": false,
+        "value": 7.82,
+        "threshold": 6.5,
+        "note": ""
+      },
+      "P3_vol_dryup": {
+        "name": "Volume dry-up < 0.6× SMA50",
+        "passed": false,
+        "value": 1.09,
+        "threshold": 0.6,
+        "note": ""
+      },
+      "P4_base_count": {
+        "name": "Base count ≤ 2 (early base)",
+        "passed": false,
+        "value": 3.0,
+        "threshold": 2.0,
+        "note": "proxy from 6m return"
+      },
+      "P6_monotonic_decreasing": {
+        "name": "Contractions monotonic ≤0.75× prior",
+        "passed": false,
+        "value": 1.04,
+        "threshold": 0.75,
+        "note": ""
+      },
+      "E1_eps_growth": {
+        "name": "EPS QoQ YoY > 18%",
+        "passed": true,
+        "value": 36.5,
+        "threshold": 18.0,
+        "note": ""
+      },
+      "E3_rev_growth": {
+        "name": "Sales YoY > 25%",
+        "passed": false,
+        "value": 8.6,
+        "threshold": 25.0,
+        "note": ""
+      },
+      "E7_roe": {
+        "name": "ROE ≥ 17% (Minervini)",
+        "passed": true,
+        "value": 47.22,
+        "threshold": 17.0,
+        "note": ""
+      },
+      "E10_inst_ownership": {
+        "name": "Institutional own. ≥ 5%",
+        "passed": true,
+        "value": 92.51,
+        "threshold": 5.0,
+        "note": ""
+      },
+      "E5_op_inc_growing": {
+        "name": "Operating Income 4Q QoQ growing",
+        "passed": true,
+        "value": null,
+        "threshold": null,
+        "note": ""
+      },
+      "E8_annual_eps_growth": {
+        "name": "Annual EPS YoY ≥ 25%",
+        "passed": false,
+        "value": -10.96,
+        "threshold": 25.0,
+        "note": ""
+      },
+      "E9_eps_breakout": {
+        "name": "EPS breakout (>8Q max)",
+        "passed": true,
+        "value": null,
+        "threshold": null,
+        "note": ""
+      },
+      "F1_outperform_1y": {
+        "name": "1Y return > NASDAQ",
+        "passed": true,
+        "value": 126.26,
+        "threshold": 0.0,
+        "note": ""
+      },
+      "F2_outperform_6m": {
+        "name": "6M return > NASDAQ",
+        "passed": true,
+        "value": 52.07,
+        "threshold": 0.0,
+        "note": ""
+      },
+      "F3_outperform_1m": {
+        "name": "1M return > NASDAQ",
+        "passed": false,
+        "value": -0.67,
+        "threshold": 0.0,
+        "note": ""
+      },
+      "H1_short_float": {
+        "name": "Short Float ≤ 5%",
+        "passed": false,
+        "value": 5.27,
+        "threshold": 5.0,
+        "note": ""
+      },
+      "H2_cfps_to_eps": {
+        "name": "CFPS / EPS ≥ 1.20 (cash quality)",
+        "passed": true,
+        "value": 1.206,
+        "threshold": 1.2,
+        "note": ""
+      },
+      "H3_net_margin_high": {
+        "name": "TTM Net Margin = 5Y high",
+        "passed": false,
+        "value": null,
+        "threshold": null,
+        "note": ""
+      },
+      "H4_ni_cagr_3y": {
+        "name": "3Y Net Income CAGR ≥ 25%",
+        "passed": false,
+        "value": -0.06,
+        "threshold": 25.0,
+        "note": ""
+      }
+    },
+    "rules_passed": 25,
+    "rules_total": 39,
+    "company": "Concentra Group Holdings Parent Inc",
+    "sector": "Healthcare",
+    "industry": "Medical Care Facilities",
+    "score_v1": 71.4,
+    "fundamentals_score": 17.89,
+    "fundamentals_basis": "computed",
+    "a1_pts": 0.78,
     "qualifies_strict": true,
     "extended_penalty": 0.0,
     "biotech_caution": false,
@@ -5549,7 +5549,7 @@
       "H1_short_float": {
         "name": "Short Float ≤ 5%",
         "passed": false,
-        "value": 16.61,
+        "value": 16.56,
         "threshold": 5.0,
         "note": ""
       },
@@ -6964,7 +6964,7 @@
       "H1_short_float": {
         "name": "Short Float ≤ 5%",
         "passed": false,
-        "value": 10.33,
+        "value": 11.76,
         "threshold": 5.0,
         "note": ""
       },
@@ -9457,7 +9457,7 @@
       "H1_short_float": {
         "name": "Short Float ≤ 5%",
         "passed": false,
-        "value": 19.65,
+        "value": 22.24,
         "threshold": 5.0,
         "note": ""
       },
@@ -10178,7 +10178,7 @@
       "H1_short_float": {
         "name": "Short Float ≤ 5%",
         "passed": false,
-        "value": 18.35,
+        "value": 16.29,
         "threshold": 5.0,
         "note": ""
       },
@@ -11835,7 +11835,7 @@
       "E10_inst_ownership": {
         "name": "Institutional own. ≥ 5%",
         "passed": true,
-        "value": 69.5,
+        "value": 69.51,
         "threshold": 5.0,
         "note": ""
       },
@@ -12225,7 +12225,7 @@
       "H1_short_float": {
         "name": "Short Float ≤ 5%",
         "passed": false,
-        "value": 7.51,
+        "value": 8.5,
         "threshold": 5.0,
         "note": ""
       },
@@ -13282,7 +13282,7 @@
       "H1_short_float": {
         "name": "Short Float ≤ 5%",
         "passed": true,
-        "value": 3.18,
+        "value": 3.33,
         "threshold": 5.0,
         "note": ""
       },
@@ -13630,7 +13630,7 @@
       "H1_short_float": {
         "name": "Short Float ≤ 5%",
         "passed": false,
-        "value": 18.97,
+        "value": 20.25,
         "threshold": 5.0,
         "note": ""
       },
@@ -13966,7 +13966,7 @@
       "H1_short_float": {
         "name": "Short Float ≤ 5%",
         "passed": false,
-        "value": 10.74,
+        "value": 8.91,
         "threshold": 5.0,
         "note": ""
       },
@@ -14612,7 +14612,7 @@
       "H1_short_float": {
         "name": "Short Float ≤ 5%",
         "passed": false,
-        "value": 6.63,
+        "value": 6.7,
         "threshold": 5.0,
         "note": ""
       },
@@ -15612,7 +15612,7 @@
       "H1_short_float": {
         "name": "Short Float ≤ 5%",
         "passed": false,
-        "value": 9.41,
+        "value": 8.69,
         "threshold": 5.0,
         "note": ""
       },
@@ -16627,7 +16627,7 @@
       "H1_short_float": {
         "name": "Short Float ≤ 5%",
         "passed": true,
-        "value": 3.49,
+        "value": 3.08,
         "threshold": 5.0,
         "note": ""
       },
@@ -19437,7 +19437,7 @@
       "H1_short_float": {
         "name": "Short Float ≤ 5%",
         "passed": false,
-        "value": 7.3,
+        "value": 7.5,
         "threshold": 5.0,
         "note": ""
       },
@@ -21159,7 +21159,7 @@
       "E10_inst_ownership": {
         "name": "Institutional own. ≥ 5%",
         "passed": true,
-        "value": 73.9,
+        "value": 73.91,
         "threshold": 5.0,
         "note": ""
       },
@@ -22510,7 +22510,7 @@
       "E10_inst_ownership": {
         "name": "Institutional own. ≥ 5%",
         "passed": true,
-        "value": 111.06,
+        "value": 110.9,
         "threshold": 5.0,
         "note": ""
       },
@@ -24323,7 +24323,7 @@
       "H1_short_float": {
         "name": "Short Float ≤ 5%",
         "passed": false,
-        "value": 15.21,
+        "value": 14.88,
         "threshold": 5.0,
         "note": ""
       },
@@ -24671,7 +24671,7 @@
       "H1_short_float": {
         "name": "Short Float ≤ 5%",
         "passed": false,
-        "value": 5.98,
+        "value": 6.82,
         "threshold": 5.0,
         "note": ""
       },
@@ -25018,7 +25018,7 @@
       "H1_short_float": {
         "name": "Short Float ≤ 5%",
         "passed": false,
-        "value": 6.21,
+        "value": 8.02,
         "threshold": 5.0,
         "note": ""
       },
@@ -25366,7 +25366,7 @@
       "H1_short_float": {
         "name": "Short Float ≤ 5%",
         "passed": false,
-        "value": 17.92,
+        "value": 21.31,
         "threshold": 5.0,
         "note": ""
       },
@@ -26407,7 +26407,7 @@
       "H1_short_float": {
         "name": "Short Float ≤ 5%",
         "passed": false,
-        "value": 11.64,
+        "value": 9.05,
         "threshold": 5.0,
         "note": ""
       },
@@ -26969,7 +26969,7 @@
       "H1_short_float": {
         "name": "Short Float ≤ 5%",
         "passed": false,
-        "value": 5.15,
+        "value": 5.23,
         "threshold": 5.0,
         "note": ""
       },
@@ -27273,7 +27273,7 @@
       "E10_inst_ownership": {
         "name": "Institutional own. ≥ 5%",
         "passed": true,
-        "value": 91.67,
+        "value": 91.68,
         "threshold": 5.0,
         "note": ""
       },
@@ -27625,7 +27625,7 @@
       "E10_inst_ownership": {
         "name": "Institutional own. ≥ 5%",
         "passed": true,
-        "value": 87.53,
+        "value": 87.39,
         "threshold": 5.0,
         "note": ""
       },
@@ -28024,7 +28024,7 @@
       "H1_short_float": {
         "name": "Short Float ≤ 5%",
         "passed": false,
-        "value": 13.03,
+        "value": 11.89,
         "threshold": 5.0,
         "note": ""
       },
@@ -28531,8 +28531,8 @@
     "rules_passed": 17,
     "rules_total": 23,
     "company": "삼성E&A",
-    "sector": "Industrials",
-    "industry": "Engineering & Construction",
+    "sector": "",
+    "industry": "",
     "score_v1": 71.7,
     "fundamentals_score": 0.0,
     "fundamentals_basis": "fallback_kr_hk",
@@ -28540,7 +28540,7 @@
     "qualifies_strict": true,
     "extended_penalty": 0.0,
     "biotech_caution": false,
-    "growth_pass": true
+    "growth_pass": false
   },
   {
     "ticker": "2319.HK",
@@ -29024,8 +29024,8 @@
     "rules_passed": 17,
     "rules_total": 23,
     "company": "지니언스",
-    "sector": "Technology",
-    "industry": "Software - Infrastructure",
+    "sector": "",
+    "industry": "",
     "score_v1": 74.2,
     "fundamentals_score": 0.0,
     "fundamentals_basis": "fallback_kr_hk",
@@ -29033,7 +29033,7 @@
     "qualifies_strict": false,
     "extended_penalty": 0.0,
     "biotech_caution": false,
-    "growth_pass": true
+    "growth_pass": false
   },
   {
     "ticker": "0669.HK",
@@ -30702,8 +30702,8 @@
     "rules_passed": 14,
     "rules_total": 23,
     "company": "NHN",
-    "sector": "Communication Services",
-    "industry": "Electronic Gaming & Multimedia",
+    "sector": "",
+    "industry": "",
     "score_v1": 70.5,
     "fundamentals_score": 0.0,
     "fundamentals_basis": "fallback_kr_hk",
@@ -30711,7 +30711,7 @@
     "qualifies_strict": true,
     "extended_penalty": 0.0,
     "biotech_caution": false,
-    "growth_pass": true
+    "growth_pass": false
   },
   {
     "ticker": "053800.KQ",
@@ -33674,8 +33674,8 @@
     "rules_passed": 13,
     "rules_total": 23,
     "company": "HMM",
-    "sector": "Industrials",
-    "industry": "Marine Shipping",
+    "sector": "",
+    "industry": "",
     "score_v1": 62.8,
     "fundamentals_score": 0.0,
     "fundamentals_basis": "fallback_kr_hk",
@@ -33683,7 +33683,7 @@
     "qualifies_strict": false,
     "extended_penalty": 0.0,
     "biotech_caution": false,
-    "growth_pass": true
+    "growth_pass": false
   },
   {
     "ticker": "1177.HK",
@@ -34202,8 +34202,8 @@
     "rules_passed": 12,
     "rules_total": 23,
     "company": "파수AI",
-    "sector": "Technology",
-    "industry": "Software - Infrastructure",
+    "sector": "",
+    "industry": "",
     "score_v1": 73.2,
     "fundamentals_score": 0.0,
     "fundamentals_basis": "fallback_kr_hk",
@@ -34211,7 +34211,7 @@
     "qualifies_strict": false,
     "extended_penalty": 0.0,
     "biotech_caution": false,
-    "growth_pass": true
+    "growth_pass": false
   },
   {
     "ticker": "0823.HK",

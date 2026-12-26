@@ -4,12 +4,12 @@
   "market": "US",
   "sector": "Consumer Cyclical",
   "industry": "Furnishings, Fixtures & Appliances",
-  "generated_at": "2026-12-19T01:24:15.166771+00:00",
+  "generated_at": "2026-12-26T02:29:38.774556+00:00",
   "primary_passed": 13,
   "primary_total": 13,
   "llm_status": "ok",
   "yf_metadata": {
-    "market_cap": 35653431296,
+    "market_cap": 34654363648,
     "shares_outstanding": 140911501,
     "employees": 4143,
     "country": "United States",
@@ -17,35 +17,36 @@
     "beta": 1.057
   },
   "category_a_business": {
-    "overview": "SharkNinja는 Shark와 Ninja 브랜드를 통해 혁신적인 소형 가전제품을 개발·판매하는 글로벌 제품 디자인 및 기술 기업입니다.",
+    "overview": "SharkNinja는 혁신적인 소형 가전제품을 개발 및 판매하는 글로벌 제품 디자인 및 기술 기업입니다.",
     "milestones": [
-      "1994: 기업 설립 (Mark Rosenzweig)",
-      "2008: Mark Barrocas 사장(현 CEO) 합류",
-      "2017: SharkNinja 법인 설립",
+      "1994: 기업 설립",
+      "2008: Mark Barrocas 현 CEO 합류",
+      "2017: 법인 재설립",
       "2023: 독립 상장 기업으로 거래 시작",
-      "2026: 미국 내 청소기 및 소형 주방가전 부문 선두 지위 공고화"
+      "2024: 글로벌 시장 확대 및 신제품 카테고리 진출 가속화"
     ],
-    "business_model": "혁신적인 소형 가전제품을 자체 설계하여 온·오프라인 채널을 통해 판매하여 수익을 창출합니다.",
+    "business_model": "소형 가전제품을 직접 설계 및 제조하여 온오프라인 채널을 통해 판매합니다.",
     "revenue_streams": [
-      "청소 가전 제품 판매",
-      "요리 및 음료 가전 제품 판매",
-      "식품 준비 가전 제품 판매",
-      "뷰티 및 홈 환경 가전 제품 판매"
+      "청소 및 바닥 관리 가전 판매",
+      "요리 및 음료 가전 판매",
+      "식품 준비 가전 판매",
+      "뷰티 및 홈 인바이런먼트 가전 판매"
     ],
-    "value_chain_position": "Midstream / 자체 제품 디자인·엔지니어링 역량을 바탕으로 위탁 생산을 거쳐 글로벌 유통망에 공급",
+    "value_chain_position": "Midstream / 제품 디자인, 엔지니어링, 마케팅을 총괄하며 제조 및 유통을 관리",
     "products": [
-      "무선 및 로봇 청소기",
+      "코드형 및 무선 청소기",
       "에어프라이어 및 멀티쿠커",
       "블렌더 및 아이스크림 메이커",
-      "헤어케어 및 공기청정기"
+      "헤어케어 및 공기청정기",
+      "조리기구 및 식기류"
     ],
     "channels": [
-      "전통적 오프라인 유통 채널",
+      "전통적 오프라인 소매 채널",
       "이커머스 채널",
       "유통업체",
-      "직접 소비자 판매(D2C) 채널"
+      "직접 소비자(D2C) 채널"
     ],
-    "key_customers": "다양한 소매업체 및 유통 파트너를 통한 분산된 고객층 확보로 특정 고객 집중도 낮음"
+    "key_customers": "특정 소수 고객에 대한 과도한 의존도가 낮고 광범위한 글로벌 소비자층을 보유함"
   },
   "category_b_financials": {
     "roe": 0.3,
@@ -132,127 +133,137 @@
     "roe_pct": 30.34
   },
   "category_c_market": {
-    "tam_estimate_usd_b": "약 80~100 billion USD (글로벌 소형 가전 및 홈 어플라이언스 시장 기준, 회사 10-K 사업보고서 및 글로벌 산업 리서치 종합 estimate)",
-    "tam_cagr_pct": "4% ~ 6% (글로벌 소형 가전 시장의 꾸준한 라이프스타일 프리미엄화 및 신흥국 수요 성장 근거)",
+    "tam_estimate_usd_b": "약 $100B ~ $120B (글로벌 소형 가전 및 홈 어플라이언스 시장 기준, 회사 10-K 및 업계 글로벌 리포트 추정)",
+    "tam_cagr_pct": "4% ~ 6% (글로벌 소형 가전 시장의 지속적인 프리미엄화 및 스마트홈 트렌드 반영)",
     "growth_drivers": [
-      "지속적이고 파괴적인 혁신(Disruptive Innovation)을 통한 신제품 카테고리 확장",
-      "‘Always-on’ 소비자 피드백 분석을 통한 신속한 제품 개선 및 출시",
-      "Shark(청소기) 및 Ninja(주방가전) 브랜드의 글로벌 침투율 및 국제(International) 부문 확산",
-      "프리미엄 성능과 합리적 가격을 동시에 제공하는 매력적인 가치(Compelling Value) 제안"
+      "‘Always-on’ 소비자 인사이트 분석을 통한 신제품 및 신규 카테고리(뷰티, 홈 에어 등)의 지속적인 확장",
+      "글로벌(International) 시장에서의 침투율 확대 및 유통망 다변화",
+      "고가와 저가 경쟁사 모두로부터 시장 점유율을 빼앗아오는 'Compelling Value' 전략",
+      "빠른 제품 개발 및 반복(Rapid Iteration) 주기를 통한 제품 수명 주기 연장 및 원가 절감"
     ],
-    "market_share_pct": "미국 내 Floorcare(Shark) 및 소형 주방가전(Ninja) 부문 1위 (구체적 전사 점유율은 미공개이나 각 카테고리별 선두권, estimate 10~20% 내외)",
+    "market_share_pct": "미국 청소기(Floorcare) 부문 1위, 미국 소형 주방 가전(Small Kitchen Appliances) 판매 1위 (Circana 기준, 구체적 글로벌 전체 점유율은 미공개이나 주요 카테고리에서 선도적 지위 확보)",
     "competitors": [
       {
         "name": "Dyson",
-        "differentiation": "프리미엄 디자인과 하이엔드 무선 청소기·헤어케어 기술 중심의 고가 포지셔닝"
+        "differentiation": "프리미엄 디자인 및 공기청정·헤어케어 등 고가 하이엔드 시장에서의 강력한 브랜드 충성도"
       },
       {
-        "name": "Keurig Dr Pepper / Breville",
-        "differentiation": "커피 및 음료 제조 가전 분야에서의 강력한 브랜드 충성도와 전문성"
+        "name": "Keurig Dr Pepper / De'Longhi",
+        "differentiation": "커피 및 음료 제조 가전 전문성에 기반한 특정 카테고리 깊은 고객층 확보"
       },
       {
         "name": "iRobot",
-        "differentiation": "로봇 청소기 틈새시장에 집중된 기술력 및 인지도"
+        "differentiation": "로봇청소기 분야의 선구적 기술력과 특화된 내비게이션 알고리즘"
       },
       {
-        "name": "Tefal / SEB Group",
-        "differentiation": "광범위한 글로벌 유통망과 대중적인 소형 주방가전 라인업"
+        "name": "Breville / Instant Brands",
+        "differentiation": "프리미엄 주방 가전 및 멀티쿠커 등 주방 세그먼트 내 강력한 경쟁력"
       }
     ],
     "porter_five_forces": {
-      "new_entrants": "medium - 강력한 브랜드 인지도와 특허 포트폴리오가 존재하나, 소형 가전 특성상 제조 아웃소싱을 통한 신규 진입 장벽이 낮음",
-      "substitutes": "low - 일상 가사 노동을 직접 대체하는 기능성 소형 가전 특성상 직접적인 대체재 위협은 제한적",
-      "buyer_power": "high - 대형 유통업체(Retailer)들의 교섭력이 높고, 소비자가 가격 비교 및 리뷰를 통해 쉽게 타 브랜드로 전환 가능",
-      "supplier_power": "medium - 글로벌 제조 및 공급망 다변화를 이루고 있으나, 특정 부품 및 원자재 가격 변동에 영향받음",
-      "rivalry": "high - 고가와 저가 경쟁사 모두로부터 점유율 경쟁이 치열하며, 빠른 제품 주기와 마케팅 경쟁이 지속됨"
+      "new_entrants": "medium - 강력한 브랜드 인지도와 글로벌 유통망, 특허 포트폴리오 진입 장벽이 높으나, OEM/ODM 생태계를 통한 소형 가전 진입은 비교적 용이함.",
+      "substitutes": "low - 일상적인 가사 노동(청소, 조리, 식품 준비)을 대체할 실질적인 비가전 수단이 제한적임.",
+      "buyer_power": "medium_to_high - 주요 리테일러(대형 유통사)들의 교섭력이 존재하나, Shark와 Ninja의 독보적인 소비자 수요(5-star 리뷰)로 인해 브랜드의 바이어 통제력도 높은 편임.",
+      "supplier_power": "medium - 글로벌 제조 및 공급망 협력 관계를 다변화하고 있으나, 원자재 가격 및 물류비 변동에 일부 영향 받음.",
+      "rivalry": "high - 전통적인 글로벌 가전 대기업 및 신흥 다이렉트 투 컨슈머(D2C) 브랜드들과의 가격 및 혁신 경쟁이 치열함."
     },
     "competitive_advantages": [
-      "Shark와 Ninja 등 빌리언달러 브랜드 파워 및 5스타 소비자 리뷰 기반의 높은 신뢰도",
-      "글로벌하고 애자일한 엔지니어링 역량을 바탕으로 한 빠른 제품 개발 및 출시 주기",
-      "소비자 불만을 정확히 해결하는 ‘Always-on’ 인사이트 수집 및 솔루션 중심 마케팅",
-      "프리미엄 성능을 합리적 가격(Compelling Value)에 제공하여 상/하위 가격대 경쟁사로부터 동시 점유율 약탈"
+      "Shark와 Ninja 두 개의 빌리언 달러(Billion-dollar) 브랜드 포트폴리오와 5-star 소비자 리뷰 기반의 압도적인 신뢰도",
+      "'Always-on' 접근법을 활용한 실시간 소비자 피드백 수집 및 신속한 제품 개발(Rapid Iteration) 능력",
+      "고가 브랜드 대비 뛰어난 가성비를 제공하면서도 동등한 성능을 내는 'Compelling Value' 포지셔닝",
+      "청소, 주방, 뷰티, 홈 에어 등 다양한 카테고리로 성공적으로 확장해 온 파괴적 혁신(Disruptive Innovation) 트랙 레코드"
     ],
     "competitive_weaknesses": [
-      "주요 매출 및 시장 지위가 미국(Domestic) 시장에 편중되어 있어 글로벌 다변화 지속 필요",
-      "빠른 혁신 주기를 유지하기 위해 지속적인 R&D 및 마케팅 비용 투자가 필수적",
-      "유행에 민감하고 모방 제품이 빠르게 출시되는 소형 가전 특성상 지적재산권(IP) 보호 리스크 존재"
+      "북미(Domestic) 시장 의존도가 상대적으로 높아 국제(International) 시장 다변화 및 점유율 확대가 지속적으로 요구됨",
+      "빠른 혁신 주기를 유지하기 위해 지속적이고 대규모의 R&D 및 마케팅 비용 투자가 수반되어야 함",
+      "모방 제품 및 저가 공세(특히 중국 등 신흥 제조사)로부터의 지속적인 지식재산권(IP) 보호 부담"
     ]
   },
   "category_d_thesis": {
-    "rs_rating": 92,
-    "score": 75.0,
-    "vcp_quality": 10.1,
+    "rs_rating": 88,
+    "score": 65.1,
+    "vcp_quality": 0.0,
     "stage": 2,
     "stage_name": "Advancing",
-    "peg_ratio": 2.61,
-    "trailing_pe": 42.453022,
-    "forward_pe": 32.001804,
-    "ev_to_ebitda": 29.26,
-    "price_to_sales": 4.9135513,
+    "peg_ratio": 2.58,
+    "trailing_pe": 41.26342,
+    "forward_pe": 31.133177,
+    "ev_to_ebitda": 28.45,
+    "price_to_sales": 4.7758656,
     "stop_loss_pct": -7.0,
-    "outperform_1y_vs_nasdaq": 108.51,
-    "outperform_6m_vs_nasdaq": 81.28,
-    "outperform_1m_vs_nasdaq": 10.99,
+    "outperform_1y_vs_nasdaq": 109.65,
+    "outperform_6m_vs_nasdaq": 69.93,
+    "outperform_1m_vs_nasdaq": 1.3,
     "lynch_category": "Stalwart",
     "moat_type": "Intangible Assets",
     "moat_evidence": [
-      "Shark와 Ninja라는 2개의 강력한 10억 달러 규모 글로벌 브랜드 구축",
-      "소비자 리뷰 분석을 활용한 '항시 가동(always-on)' 접근법으로 독점적 지식재산권 확보",
-      "미국 내 청소기 1위(Shark) 및 소형 주방가전 1위(Ninja)의 시장 지배력"
+      "Shark와 Ninja라는 2개의 빌리언 달러 브랜드 보유 및 5스타 평가 획득",
+      "소비자 피드백을 실시간 반영하는 'Always-on' 접근법을 통한 독점적 기술 및 IP 창출",
+      "광범위한 카테고리(청소, 주방, 뷰티 등)에서 미국 내 시장 점유율 1위 달성"
     ],
     "moat_durability_years": "5~10년",
-    "new_trigger": "글로벌 시장 및 신규 카테고리(뷰티·홈)로의 공격적 확장",
-    "bull_case": "지속적인 파괴적 혁신과 해외 시장 점유율 확대로 3년 내 연평균 20% 이상 매출 성장 및 높은 ROE 유지 (80자 이내)",
-    "base_case": "핵심 시장에서의 견고한 지위를 바탕으로 안정적인 마진과 두 자릿수 매출 성장을 지속하며, 신제품 출시가 성공적으로 안착함.",
-    "bear_case": "소비 심리 위축 및 경쟁 심화로 마케팅 비용이 증가하고, 신제품의 카테고리 확장 속도가 둔화되어 수익성에 타격을 입음.",
+    "new_trigger": "글로벌 시장 확장 가속화 및 뷰티/홈 인바이런먼트 등 신제품 카탈리스트",
+    "bull_case": "지속적인 파괴적 혁신과 해외 시장 점유율 확대로 3년 순이익 고성장세 유지 (매출 성장률 21% 이상 견조 유지)",
+    "base_case": "Shark와 Ninja의 강력한 브랜드 파워를 바탕으로 미국 내 1위 지위를 수성하는 한편, 신제품 출시와 국제 시장 확장을 통해 안정적인 3Y NI CAGR(44.5%)의 흐름을 이어가며 ROE 30%대의 높은 자본 효율성을 증명함.",
+    "bear_case": "소비재 경기 침체 및 원가 상승으로 마진이 압박받고, 신제품 카테고리 확장 실패 및 경쟁사의 미투 제품 공세로 성장 모멘텀이 둔화될 경우 높은 FwdPE(31.x)에 대한 밸류에이션 부담이 부각될 수 있음.",
     "key_metrics_to_watch": [
-      "매출 성장률 및 영업이익률(OPM)",
-      "해외 시장(International) 매출 비중",
-      "신규 카테고리(뷰티 및 홈 환경) 시장 점유율",
-      "PEG 및 FwdPE 밸류에이션 추이"
+      "국제(International) 부문 매출 성장률",
+      "영업이익률(OPM) 및 순이익률(NPM) 추이",
+      "신제품 카테고리별 시장 점유율(Circana 등 데이터)",
+      "재고 회전율 및 현금흐름 창출 능력"
     ]
   },
   "category_e_risks": {
     "top_risks": [
       {
         "category": "경쟁",
-        "description": "소셜 미디어와 이커머스의 확산으로 진입 장벽이 낮아져 소규모 경쟁사들도 빠르게 신제품을 출시할 수 있으며, 이는 당사 제품에 대한 수요를 분산시키고 경쟁을 심화시킬 수 있습니다.",
-        "severity": "high"
-      },
-      {
-        "category": "고객집중도",
-        "description": "Shark와 Ninja 브랜드 이미지 및 평판은 당사 성장의 핵심이나, 제품 결함, 리콜, 부정적 리뷰 또는 소셜 미디어를 통한 악재 확산 시 소비자 신뢰가 급격히 하락하여 실적에 악영향을 미칠 수 있습니다.",
+        "description": "이커머스의 활성화로 소규모 경쟁사들의 진입 장벽이 낮아져, 혁신적인 신제품을 빠르게 출시하는 경쟁사들로 인해 당사 제품에 대한 수요가 분산될 위험이 있습니다.",
         "severity": "high"
       },
       {
         "category": "거버넌스",
-        "description": "JS Global 및 그 계열사에 대한 브랜드 라이선스 부여 및 독립적 제조·유통 허용으로 인해, 이들이 품질 기준을 준수하지 못할 경우 당사의 평판과 지식재산권이 심각한 타격을 입을 수 있습니다.",
+        "description": "Shark 및 Ninja 브랜드와 지식재산권을 JS Global 및 그 계열사에 라이선스하고 있어, 이들이 품질 기준을 위반하거나 계약을 불이행할 경우 당사의 평판과 재무 상태에 심각한 악영향을 미칠 수 있습니다.",
+        "severity": "high"
+      },
+      {
+        "category": "고객집중도",
+        "description": "북미, 유럽 등 주요 시장에서 기존 소비자 유지 및 신규 소비자로의 확장에 실패하거나, 핵심 시장에서의 점유율을 유지하지 못할 경우 성장이 둔화될 수 있습니다.",
         "severity": "medium"
       },
       {
         "category": "경쟁",
-        "description": "신제품 개발 및 상용화 과정에서 예상치 못한 지연이 발생하거나 시장 수용 실패, 혹은 경쟁사의 혁신 제품 출시로 인해 기존 제품의 매출까지 감소할 위험이 존재합니다.",
+        "description": "지속적인 혁신 신제품과 라인업 확장을 상용화하지 못할 경우, 급변하는 소비자 수요를 충족시키지 못해 시장 경쟁력이 저하될 수 있습니다.",
+        "severity": "high"
+      },
+      {
+        "category": "규제",
+        "description": "제품 결함, 리콜, 위조품 유통, 불공정 노동 관행 등으로 인해 브랜드 신뢰도가 급격히 하락하고 규제적 또는 법적 리스크에 직면할 수 있습니다.",
+        "severity": "medium"
+      },
+      {
+        "category": "재무",
+        "description": "브랜드 가치 유지와 신제품 개발을 위해 마케팅 및 연구개발에 막대한 투자를 집행하고 있으나, 이러한 투자가 기대만큼의 매출 성장이나 수익성 개선으로 이어지지 않을 수 있습니다.",
         "severity": "medium"
       },
       {
         "category": "거시",
-        "description": "과거의 높은 매출 성장세가 미래에도 지속된다는 보장이 없으며, 급변하는 소비자 기대에 부응하는 신제품 개발이나 신규 시장 진입이 실패할 경우 사업 성장이 둔화될 수 있습니다.",
+        "description": "소셜 미디어와 전통 매체를 통해 확산되는 부정적인 정보나 제품 리뷰에 신속하게 대응하지 못할 경우, 소비자 신뢰와 매출에 즉각적인 타격을 입을 수 있습니다.",
         "severity": "medium"
       }
     ],
     "inversion_scenarios": [
-      "핵심 브랜드(Shark, Ninja)의 대규모 제품 결함 및 리콜 사태가 발생하고, 소셜 미디어를 통해 부정적 인식이 확산되어 소비자 신뢰가 완전히 붕괴되는 경우",
-      "JS Global 등 라이선스 파트너의 품질 관리 실패 및 계약 위반으로 인해 브랜드 가치가 심각하게 훼손되고 법적 분쟁에 휘말리는 경우",
-      "이커머스 진입 장벽 하락으로 진출한 수많은 소규모 혁신 경쟁사들에게 시장 점유율을 대거 빼앗기고 신제품 출시마저 연달아 실패하는 경우"
+      "핵심 파트너사인 JS Global의 품질 관리 실패 및 심각한 브랜드 오용으로 인해 Shark와 Ninja 브랜드의 평판이 회복 불가능하게 실추되는 시나리오",
+      "소셜 미디어를 통한 대규모 제품 결함 및 안전성 논란 확산으로 대규모 리콜이 발생하고 소비자 소송이 이어져 유동성 위기에 빠지는 시나리오",
+      "경쟁사들의 급격한 침투와 혁신 제품 공세로 핵심 시장(북미·유럽)에서의 시장 점유율이 급감하고 과거의 성장 공식이 완전히 무너지는 시나리오"
     ],
     "exit_signals": [
-      "주요 제품군에서의 시장 점유율 하락세가 2분기 연속 지속되는 경우",
-      "대규모 제품 리콜 또는 안전성 이슈로 인해 핵심 브랜드 평판에 회복하기 어려운 타격이 발생한 경우",
-      "라이선스 파트너(JS Global 등)와의 중대한 법적 분쟁이나 품질 통제 실패가 가시화되는 경우"
+      "핵심 시장인 북미 및 유럽 지역에서의 시장 점유율이 연속으로 하락하며 유의미한 신제품 매출 성장세가 꺾이는 경우",
+      "JS Global과의 라이선스 및 품질 관리 관련 분쟁이 공식 소송이나 계약 파기로 이어져 해외 시장 확장 전략에 차질이 생기는 경우",
+      "대규모 제품 리콜 사태 발생 및 소셜 미디어를 통한 부정적 여론 확산으로 브랜드 가치가 영구적으로 훼손되는 경우"
     ]
   },
   "wikipedia_summary": "SharkNinja, Inc. is an American product design and technology company based in Needham, Massachusetts. It was founded in 1994 by Mark Rosenzweig and led by CEO Mark Barrocas, who joined the company in 2008 as president. The company's name is formed by combining its two primary brands: Shark and Ninja.",
   "translated_at": {
-    "GoogleWebTranslator": "2026-12-25T02:42:38.852290+00:00"
+    "GoogleWebTranslator": "2026-12-26T02:32:32.631418+00:00"
   }
 }
